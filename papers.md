@@ -35,8 +35,7 @@ Bibtex:
  editor = {Al-Hussein, Mohamed},
  booktitle = {Proceedings of the 36th International Symposium on Automation and Robotics in Construction (ISARC)},
  year = {2019},
- doi = {10.22260/ISARC2019/0031},
- file = {Stinner, Yang et al 2019 - Generating Generic Data Sets (2):D\:\\Sciebo\\Institut\\Citavi 6\\Projects\\fst_all\\Citavi Attachments\\Stinner, Yang et al 2019 - Generating Generic Data Sets (2).pdf:pdf}
+ doi = {10.22260/ISARC2019/0031}
 }
 ```
 
