@@ -517,7 +517,7 @@
 ## Medium/position 1/2
 
 | Medium/position 1 english | Medium/position 2 english | BUDO |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | air |  | AIR |
 | air | compressed air | AIR+COMP |
 | air | exhaust air single room | AIR+SEH |
@@ -629,7 +629,7 @@
 ## Signal type 1/2
 
 | Signal type 1 english | Signal type 2 english | BUDO |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | alarm |  | ALA |
 | allocation |  | ALL |
 | button |  | BT |

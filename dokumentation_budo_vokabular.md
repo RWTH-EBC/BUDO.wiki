@@ -517,7 +517,7 @@
 ## Medium/position + Spezifikation 1
 
 | Medium/position | Medium/position Spezifikation 1 | BUDO |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Abgas |  | GAS&#46;EHA |
 | Benzin |  | GASO |
 | Betriebswasser |  | PRW |
@@ -629,7 +629,7 @@
 ## Signaltyp + Spezifikation 1
 
 | Signaltyp | Signaltyp Spezifikation 1 | BUDO |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Alarm |  | ALA |
 | Anlagensignal |  | ES |
 | Anlagensignal | Heizkennlinie Exponent | ES+HCC&#46;EXP |
