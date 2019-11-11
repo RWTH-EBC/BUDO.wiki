@@ -4,7 +4,14 @@ Some of the wiki parts link to the Modelica library Aixlib (https://github.com/R
 
 | Page | About |
 |---|---|
-| [Basics](https://github.com/RWTH-EBC/BUDO/wiki/Basics)| What you have to know about BUDO and starting with it|
-| [Contribute to BUDO](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)| Make your own contribution to BUDO|
+| [Basics](https://github.com/RWTH-EBC/BUDO/wiki/Basics)| What you have to know about BUDO and starting with it |
+| [Installation BUDO Creator](https://github.com/RWTH-EBC/BUDO/wiki/Basics)| How to use and install BUDO Creator for full functionality. Without installation of database, the tool works, but is not updatable.|
+| [Documentation of BUDO vocabulary in standard categories](https://github.com/RWTH-EBC/BUDO/wiki/Basics)| Which entities you can describe with BUDO vocabulary in standard categories and at which position.|
+| [Documentation of BUDO vocabulary in free categories](https://github.com/RWTH-EBC/BUDO/wiki/Basics)| Which entities you can describe with BUDO vocabulary in free categories and at which position.|
+
+
+
+
+| [Contribute to BUDO](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)| Make your own contribution to BUDO |
 | [Workflow with GIT](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)| What to consider when developing new or improving existing naming spaces |
 | [How to ...](https://github.com/RWTH-EBC/AixLib/wiki/How-to-...) | Diverse helpful tutorials |

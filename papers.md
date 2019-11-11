@@ -10,6 +10,8 @@ We show in [Holistic tool chain](#holistic-tool-chain) how you can integrate BUD
 
 - Stinner, Florian; Neißer-Deiters, Paul; Baranski, Marc; Müller, Dirk (2019): Aikido: Structuring data point identifiers of technical building equipment by machine learning. In: CISBAT 2019 - International Conference Climate Resilient Cities Energy Efficiency & Renewables in the Digital Era.
 
+
+Bibtex:
 ```
 @incollection{Stinner.2019b,
  author = {Stinner, Florian and Nei{\ss}er-Deiters, Paul and Baranski, Marc and M{\"u}ller, Dirk},
@@ -23,6 +25,7 @@ We show in [Holistic tool chain](#holistic-tool-chain) how you can integrate BUD
 
 - Stinner, Florian; Yang, Yingying; Schreiber, Thomas; Bode, Gerrit; Baranski, Marc; Müller, Dirk (2019): Generating Generic Data Sets for Machine Learning Applications in Building Services Using Standardized Time Series Data. In: Mohamed Al-Hussein (Hg.): Proceedings of the 36th International Symposium on Automation and Robotics in Construction (ISARC). 36th International Symposium on Automation and Robotics in Construction. Banff, AB, Canada, 5/21/2019 - 5/24/2019: International Association for Automation and Robotics in Construction (IAARC) (Proceedings of the International Symposium on Automation and Robotics in Construction (IAARC)).
 
+Bibtex:
 ```
 @inproceedings{Stinner.2019c,
  author = {Stinner, Florian and Yang, Yingying and Schreiber, Thomas and Bode, Gerrit and Baranski, Marc and M{\"u}ller, Dirk},
@@ -41,6 +44,7 @@ We show in [Holistic tool chain](#holistic-tool-chain) how you can integrate BUD
 
 - Bode, Gerrit; Stinner, Florian; Baranski, Marc; Brümmendorf, Erik; Cai, Xiaoye; Kümpel, Alexander et al. (2019): From plans to programs: A holistic toolchain for building data applications. In: CISBAT 2019 - International Conference Climate Resilient Cities Energy Efficiency & Renewables in the Digital Era.
 
+Bibtex:
 ```
 @incollection{Bode.2019b,
  author = {Bode, Gerrit and Stinner, Florian and Baranski, Marc and Br{\"u}mmendorf, Erik and Cai, Xiaoye and K{\"u}mpel, Alexander and Schraven, Markus and Schreiber, Thomas and Stoffel, Phillip and Storek, Thomas and M{\"u}ller, Dirk},
@@ -49,4 +53,3 @@ We show in [Holistic tool chain](#holistic-tool-chain) how you can integrate BUD
  year = {2019}
 }
 ```
-
