@@ -1,6 +1,6 @@
 # Beispiele von VDI 3814 übersetzt in BUDO Schema
 
-In dieser Tabelle sind einige Beispiele für das 
+In dieser Tabelle sind einige Beispiele für das BUDO Schema angewendet auf die VDI 3814 zu finden:
 
 | VDI 3814 | BUDO 1 | BUDO 2 | BUDO 3 | BUDO 4 | BUDO 5 |
 | --- | --- | --- | --- | --- | --- |
