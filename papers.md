@@ -11,6 +11,7 @@ We show in [Holistic tool chain](#holistic-tool-chain) how you can integrate BUD
 ## Automatic translation tool
 
 - Stinner F, Neißer-Deiters P, Baranski M, Müller D. Aikido: Structuring data point identifiers of technical building equipment by machine learning. J. Phys.: Conf. Ser. 2019;1343:12039. https://doi.org/10.1088/1742-6596/1343/1/012039.
+- URL PDF: https://iopscience.iop.org/article/10.1088/1742-6596/1343/1/012039/pdf
 
 Bibtex:
 ```
@@ -30,6 +31,7 @@ Bibtex:
 ## Automatic simulation models
 
 - Stinner F, Yang Y, Schreiber T, Bode G, Baranski M, Müller D. Generating Generic Data Sets for Machine Learning Applications in Building Services Using Standardized Time Series Data. In: Al-Hussein M, editor. Proceedings of the 36th International Symposium on Automation and Robotics in Construction (ISARC). International Association for Automation and Robotics in Construction (IAARC); 2019.
+- URL PDF: https://www.iaarc.org/publications/fulltext/ISARC_2019_Paper_59.pdf
 
 Bibtex:
 ```
@@ -61,6 +63,7 @@ Bibtex:
 ## Holistic tool chain
 
 - Bode G, Stinner F, Baranski M, Brümmendorf E, Cai X, Kümpel A et al. From plans to programs: A holistic toolchain for building data applications. J. Phys.: Conf. Ser. 2019;1343:12117. https://doi.org/10.1088/1742-6596/1343/1/012117.
+- URL PDF: https://iopscience.iop.org/article/10.1088/1742-6596/1343/1/012117/pdf
 
 Bibtex:
 ```
