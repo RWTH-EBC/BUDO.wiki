@@ -4,26 +4,32 @@ In [Automatic translation](#automatic-translation), a tool and algorithm is desc
 
 In [Automatic simulation models](#automatic-simulation-models), we decribe a toolchain how to produce automatic simulation models out of BUDO labels. We outline how to integrate time series data and static data of the models.
 
+In [Application Virtual Laboratory](#application-virtual-laboratory), we decribe a toolchain how to introduce virtual simulation Modelica based sensors inside existing buildings.
+
 We show in [Holistic tool chain](#holistic-tool-chain) how you can integrate BUDO in a holistic toolchain for model predictive control.
 
 ## Automatic translation tool
 
-- Stinner, Florian; Neißer-Deiters, Paul; Baranski, Marc; Müller, Dirk (2019): Aikido: Structuring data point identifiers of technical building equipment by machine learning. In: CISBAT 2019 - International Conference Climate Resilient Cities Energy Efficiency & Renewables in the Digital Era.
-
+- Stinner F, Neißer-Deiters P, Baranski M, Müller D. Aikido: Structuring data point identifiers of technical building equipment by machine learning. J. Phys.: Conf. Ser. 2019;1343:12039. https://doi.org/10.1088/1742-6596/1343/1/012039.
 
 Bibtex:
 ```
-@incollection{Stinner.2019b,
+@article{Stinner.2019b,
  author = {Stinner, Florian and Nei{\ss}er-Deiters, Paul and Baranski, Marc and M{\"u}ller, Dirk},
+ year = {2019},
  title = {Aikido: Structuring data point identifiers of technical building equipment by machine learning},
- booktitle = {CISBAT 2019 - International Conference Climate Resilient Cities Energy Efficiency {\&} Renewables in the Digital Era},
- year = {2019}
+ url = {https://iopscience.iop.org/article/10.1088/1742-6596/1343/1/012039/pdf},
+ pages = {012039},
+ volume = {1343},
+ issn = {1742-6588},
+ journal = {Journal of Physics: Conference Series},
+ doi = {10.1088/1742-6596/1343/1/012039}
 }
 ```
 
 ## Automatic simulation models
 
-- Stinner, Florian; Yang, Yingying; Schreiber, Thomas; Bode, Gerrit; Baranski, Marc; Müller, Dirk (2019): Generating Generic Data Sets for Machine Learning Applications in Building Services Using Standardized Time Series Data. In: Mohamed Al-Hussein (Hg.): Proceedings of the 36th International Symposium on Automation and Robotics in Construction (ISARC). 36th International Symposium on Automation and Robotics in Construction. Banff, AB, Canada, 5/21/2019 - 5/24/2019: International Association for Automation and Robotics in Construction (IAARC) (Proceedings of the International Symposium on Automation and Robotics in Construction (IAARC)).
+- Stinner F, Yang Y, Schreiber T, Bode G, Baranski M, Müller D. Generating Generic Data Sets for Machine Learning Applications in Building Services Using Standardized Time Series Data. In: Al-Hussein M, editor. Proceedings of the 36th International Symposium on Automation and Robotics in Construction (ISARC). International Association for Automation and Robotics in Construction (IAARC); 2019.
 
 Bibtex:
 ```
@@ -39,16 +45,32 @@ Bibtex:
 }
 ```
 
+## Application Virtual Laboratory
+
+- Stinner F, Baranski M, Yang Y, Müller D. Anwendung eines Virtuellen Labors zur Integration von virtuellen Sensoren in Bestandsgebäude. In: DKV-Tagung 2018; 2018.
+
+@incollection{Stinner.2018b,
+ author = {Stinner, Florian and Baranski, Marc and Yang, Yingying and M{\"u}ller, Dirk},
+ title = {Anwendung eines Virtuellen Labors zur Integration von virtuellen Sensoren in Bestandsgeb{\"a}ude},
+ booktitle = {DKV-Tagung 2018},
+ year = {2018}
+}
+
 ## Holistic tool chain
 
-- Bode, Gerrit; Stinner, Florian; Baranski, Marc; Brümmendorf, Erik; Cai, Xiaoye; Kümpel, Alexander et al. (2019): From plans to programs: A holistic toolchain for building data applications. In: CISBAT 2019 - International Conference Climate Resilient Cities Energy Efficiency & Renewables in the Digital Era.
+- Bode G, Stinner F, Baranski M, Brümmendorf E, Cai X, Kümpel A et al. From plans to programs: A holistic toolchain for building data applications. J. Phys.: Conf. Ser. 2019;1343:12117. https://doi.org/10.1088/1742-6596/1343/1/012117.
 
 Bibtex:
 ```
-@incollection{Bode.2019b,
+@article{Bode.2019b,
  author = {Bode, Gerrit and Stinner, Florian and Baranski, Marc and Br{\"u}mmendorf, Erik and Cai, Xiaoye and K{\"u}mpel, Alexander and Schraven, Markus and Schreiber, Thomas and Stoffel, Phillip and Storek, Thomas and M{\"u}ller, Dirk},
+ year = {2019},
  title = {From plans to programs: A holistic toolchain for building data applications},
- booktitle = {CISBAT 2019 - International Conference Climate Resilient Cities Energy Efficiency {\&} Renewables in the Digital Era},
- year = {2019}
+ url = {https://iopscience.iop.org/article/10.1088/1742-6596/1343/1/012117/pdf},
+ pages = {012117},
+ volume = {1343},
+ issn = {1742-6588},
+ journal = {Journal of Physics: Conference Series},
+ doi = {10.1088/1742-6596/1343/1/012117}
 }
 ```

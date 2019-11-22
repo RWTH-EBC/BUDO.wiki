@@ -8,6 +8,7 @@
   * [Documentation of BUDO vocabulary in free categories (English)](https://github.com/RWTH-EBC/BUDO/wiki/Documentation-free-categories)
   * [Documentation of BUDO vocabulary in standard categories (German)](https://github.com/RWTH-EBC/BUDO/wiki/Dokumentation-BUDO-Vokabular)
   * [Documentation of BUDO vocabulary in free categories (German)](https://github.com/RWTH-EBC/BUDO/wiki/Dokumentation-freie-Kategorien)
+  * [Examples of VDI 3814](https://github.com/RWTH-EBC/BUDO/wiki/Beispiele-VDI-3814)
 * [Papers using BUDO](https://github.com/RWTH-EBC/BUDO/wiki/Papers)
 * [Considered standards/recommendations](https://github.com/RWTH-EBC/BUDO/wiki/Considered-standards)
 * [Contribute to BUDO](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)

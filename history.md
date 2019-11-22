@@ -1,4 +1,14 @@
 # changes
+
+## 2019-10-27
+
+* delete category_assignment of `control unit` to `System`
+* delete category_assignment of `direct digital control` to `System`
+* delete category_assignment of `programmable logic controllers` to `System`
+* delete parent_children of `fieldbus module` to `direct digital control`
+* delete parent_children of `variable` to `volume flow controller`
+* delete category_assignment of `volume flow controller` to `System`
+
 ## 2019-10-27
 
 * delete category_assignment of `storage` to `Medium`
@@ -40,3 +50,4 @@
 * delete parent_children connection of `recirculation` to `gas`
 * delete parent_children connection of `supply` to `gas`
 * delete parent_children connection of `supply and extract` to `gas`
+
