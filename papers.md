@@ -49,12 +49,14 @@ Bibtex:
 
 - Stinner F, Baranski M, Yang Y, Müller D. Anwendung eines Virtuellen Labors zur Integration von virtuellen Sensoren in Bestandsgebäude. In: DKV-Tagung 2018; 2018.
 
+```
 @incollection{Stinner.2018b,
  author = {Stinner, Florian and Baranski, Marc and Yang, Yingying and M{\"u}ller, Dirk},
  title = {Anwendung eines Virtuellen Labors zur Integration von virtuellen Sensoren in Bestandsgeb{\"a}ude},
  booktitle = {DKV-Tagung 2018},
  year = {2018}
 }
+```
 
 ## Holistic tool chain
 
