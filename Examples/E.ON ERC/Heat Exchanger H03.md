@@ -1,6 +1,6 @@
-# Heat Exchanger H03
+# Heat exchanger H03
 
-![Image of Heat Exchanger H03 and all datapoints inside](./Ressources/H03_.Heat_Exchanger_NT_HT.png "Image of Heat Exchanger H03")
+![Image of heat exchanger H03 and all datapoints inside](./Ressources/H03_.Heat_Exchanger_NT_HT.png "Image of heat exchanger H03")
 
 
 | Number | Name (old) | Name (new) | BUDO |
