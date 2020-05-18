@@ -3,7 +3,7 @@
   * [Intension](https://github.com/RWTH-EBC/BUDO/wiki/Intension)
   * [Installation BUDO Creator](https://github.com/RWTH-EBC/BUDO/wiki/Installation-BUDO-creator)
   * [Usage of BUDO Creator](https://github.com/RWTH-EBC/BUDO/wiki/Usage-BUDO-creator)
-  * [Examples of BUDO with images](Examples_)
+  * [Examples of BUDO with images](Examples)
 * [Documentation](https://github.com/RWTH-EBC/BUDO/wiki/Documentation)
   * [Documentation of BUDO vocabulary in standard categories (English)](https://github.com/RWTH-EBC/BUDO/wiki/Documentation-BUDO-vocabulary)
   * [Documentation of BUDO vocabulary in free categories (English)](https://github.com/RWTH-EBC/BUDO/wiki/Documentation-free-categories)
