@@ -1,6 +1,6 @@
 # Heat pump K12
 
-![Image of heat pump K12 and all datapoints inside](./Ressources/K12_.Heat_pump.png)
+![Image of heat pump K12 and all datapoints inside](./Resources/EON_ERC/K12_.Heat_pump.png)
 
 | Number | Name (old) | Name (new) | BUDO |
 | --- | --- | --- | --- |
