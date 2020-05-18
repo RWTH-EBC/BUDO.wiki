@@ -15,7 +15,7 @@ The considered standards in operations, technology and research are:
 | English Name | Short Title | Country | Language | Year (last change) | Source | last checked | Vocabulary | Categories |
 | --------------------------- |:-----------:| -------:|---------:|-------------------:|-------:|-------------:|-------:|-------:| 
 | TÜV South | TÜV | Germany | German | 2019 | [Link](https://www.tuev-sued.de/uploads/images/1524569113848022070872/tuev-sued-handlungsleitfaden-gebaeudeautomation.pdf) | 10.08.2019 | -- | ++ |
-| Festo | Festo | Germany/USA/Suisse | German/English | 2018 | trade secret | 10.08.2019 | ++ | ++ |
+| Festo | Festo | Germany | German | 2018 | trade secret | 10.08.2019 | ++ | ++ |
 
 ## building automation
 
@@ -97,8 +97,8 @@ The considered standards in operations, technology and research are:
 | University Hospital Cologne | Cologne_2 | Germany | German | 2017 | [Link](https://www.evergabe.nrw.de/VMPSatellite/public/company/project/CXS0YY4YY6B/de/documents/serviceDescription/2013077_FLB_4-9_TGA-Empfehlungen.zip;jsessionid=SMGJr1asDFBxFCH7DoZUw4q+) | 10.08.2019 | -- | ++ |
 | University Hospital Zurich | Zurich_3 | Suisse | German | 2018 | [Link](http://www.usz.ch/Documents/baurichtlinien/2018/RL_DIM_SPS-MSRL-ASM_Adressierungskonzept_20180618_v1.0.pdf) | 10.08.2019 | ++ | ++ |
 | Harvard Medical School | Harvard_1 | USA | English | 2017 | [Link](https://campusplanning.hms.harvard.edu/sites/g/files/mcu791/files/slide-images/Facilities-PDF/HMS_DS_PACKAGE_170527_01.compressed.pdf) | 10.08.2019 | -- | ++ |
-| Harvard Medical School | Harvard_2 | Germany/USA/Suisse | German/English | 2017 | [Link](https://hms.harvard.edu/sites/default/files/Campus%20Planning%20and%20Facilities/Division%2025.pdf) | 10.08.2019 | -- | ++ |
-| University of Texas MD Anderson Cancer Center | MD Anderson | Germany/USA/Suisse | German/English | 2013 | [Link](https://www.mdanderson.org/documents/about-md-anderson/about-us/doing-business/owners-design-guidelines/design-guideline-elements/z20-owner-standards-&-other-requirements/Z2011-M_Equipment_Naming_Convention_and_Acronyms.pdf) | 10.08.2019 | ++ | ++ |
+| Harvard Medical School | Harvard_2 | USA | English | 2017 | [Link](https://hms.harvard.edu/sites/default/files/Campus%20Planning%20and%20Facilities/Division%2025.pdf) | 10.08.2019 | -- | ++ |
+| University of Texas MD Anderson Cancer Center | MD Anderson | USA | English | 2013 | [Link](https://www.mdanderson.org/documents/about-md-anderson/about-us/doing-business/owners-design-guidelines/design-guideline-elements/z20-owner-standards-&-other-requirements/Z2011-M_Equipment_Naming_Convention_and_Acronyms.pdf) | 10.08.2019 | ++ | ++ |
 
 ## technology/standards
 
