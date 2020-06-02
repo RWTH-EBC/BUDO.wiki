@@ -4,7 +4,7 @@
 
 ### Example of heat exchanger H03
 
-[Heat exchanger H03](EONERC_Heat_Exchanger_H03)
+[Heat exchanger H03](EONERC-Heat-Exchanger-H03)
 
 ### Example of heat pump K12
-[Heat pump K12](EONERC_Heat_Pump_K12)
+[Heat pump K12](EONERC-Heat-Pump-K12)
