@@ -3,6 +3,7 @@
 
 | Freie Kategorie | Freie Kategorie Spezification 1 | Freie Kategorie Spezification 2 | BUDO | 
 | --- | --- | --- | --- |
+| Datenquelle | Zentrale Leittechnik |  | DS+CCS |
 | Einheit | Andere Einheiten |  | U+U&#46;OTH |
 | Einheit | Andere Einheiten | % Verdunkelung pro m | U+perc&#46;m |
 | Einheit | Andere Einheiten | (ohne Einheit) | U+0 |
@@ -508,7 +509,262 @@
 | Gebäude | Wohngebäude | Wohnhaus | B+DWEL |
 | Gebäude | Wohngebäude | Wohnheim | B+B&#46;DORM |
 | Geschoss | Dach |  | FL+ROO |
+| Geschoss | Obergeschoss |  | FL+FL&#46;UP |
+| Geschoss | Obergeschoss | 1. Obergeschoss | FL+FL&#46;2 |
+| Geschoss | Obergeschoss | 10. Obergeschoss | FL+FL&#46;11 |
+| Geschoss | Obergeschoss | 100. Obergeschoss | FL+FL&#46;101 |
+| Geschoss | Obergeschoss | 101. Obergeschoss | FL+FL&#46;102 |
+| Geschoss | Obergeschoss | 102. Obergeschoss | FL+FL&#46;103 |
+| Geschoss | Obergeschoss | 103. Obergeschoss | FL+FL&#46;104 |
+| Geschoss | Obergeschoss | 104. Obergeschoss | FL+FL&#46;105 |
+| Geschoss | Obergeschoss | 105. Obergeschoss | FL+FL&#46;106 |
+| Geschoss | Obergeschoss | 106. Obergeschoss | FL+FL&#46;107 |
+| Geschoss | Obergeschoss | 107. Obergeschoss | FL+FL&#46;108 |
+| Geschoss | Obergeschoss | 108. Obergeschoss | FL+FL&#46;109 |
+| Geschoss | Obergeschoss | 109. Obergeschoss | FL+FL&#46;110 |
+| Geschoss | Obergeschoss | 11. Obergeschoss | FL+FL&#46;12 |
+| Geschoss | Obergeschoss | 110. Obergeschoss | FL+FL&#46;111 |
+| Geschoss | Obergeschoss | 111. Obergeschoss | FL+FL&#46;112 |
+| Geschoss | Obergeschoss | 112. Obergeschoss | FL+FL&#46;113 |
+| Geschoss | Obergeschoss | 113. Obergeschoss | FL+FL&#46;114 |
+| Geschoss | Obergeschoss | 114. Obergeschoss | FL+FL&#46;115 |
+| Geschoss | Obergeschoss | 115. Obergeschoss | FL+FL&#46;116 |
+| Geschoss | Obergeschoss | 116. Obergeschoss | FL+FL&#46;117 |
+| Geschoss | Obergeschoss | 117. Obergeschoss | FL+FL&#46;118 |
+| Geschoss | Obergeschoss | 118. Obergeschoss | FL+FL&#46;119 |
+| Geschoss | Obergeschoss | 119. Obergeschoss | FL+FL&#46;120 |
+| Geschoss | Obergeschoss | 12. Obergeschoss | FL+FL&#46;13 |
+| Geschoss | Obergeschoss | 120. Obergeschoss | FL+FL&#46;121 |
+| Geschoss | Obergeschoss | 121. Obergeschoss | FL+FL&#46;122 |
+| Geschoss | Obergeschoss | 122. Obergeschoss | FL+FL&#46;123 |
+| Geschoss | Obergeschoss | 123. Obergeschoss | FL+FL&#46;124 |
+| Geschoss | Obergeschoss | 124. Obergeschoss | FL+FL&#46;125 |
+| Geschoss | Obergeschoss | 125. Obergeschoss | FL+FL&#46;126 |
+| Geschoss | Obergeschoss | 126. Obergeschoss | FL+FL&#46;127 |
+| Geschoss | Obergeschoss | 127. Obergeschoss | FL+FL&#46;128 |
+| Geschoss | Obergeschoss | 128. Obergeschoss | FL+FL&#46;129 |
+| Geschoss | Obergeschoss | 129. Obergeschoss | FL+FL&#46;130 |
+| Geschoss | Obergeschoss | 13. Obergeschoss | FL+FL&#46;14 |
+| Geschoss | Obergeschoss | 130. Obergeschoss | FL+FL&#46;131 |
+| Geschoss | Obergeschoss | 131. Obergeschoss | FL+FL&#46;132 |
+| Geschoss | Obergeschoss | 132. Obergeschoss | FL+FL&#46;133 |
+| Geschoss | Obergeschoss | 133. Obergeschoss | FL+FL&#46;134 |
+| Geschoss | Obergeschoss | 134. Obergeschoss | FL+FL&#46;135 |
+| Geschoss | Obergeschoss | 135. Obergeschoss | FL+FL&#46;136 |
+| Geschoss | Obergeschoss | 136. Obergeschoss | FL+FL&#46;137 |
+| Geschoss | Obergeschoss | 137. Obergeschoss | FL+FL&#46;138 |
+| Geschoss | Obergeschoss | 138. Obergeschoss | FL+FL&#46;139 |
+| Geschoss | Obergeschoss | 139. Obergeschoss | FL+FL&#46;140 |
+| Geschoss | Obergeschoss | 14. Obergeschoss | FL+FL&#46;15 |
+| Geschoss | Obergeschoss | 140. Obergeschoss | FL+FL&#46;141 |
+| Geschoss | Obergeschoss | 141. Obergeschoss | FL+FL&#46;142 |
+| Geschoss | Obergeschoss | 142. Obergeschoss | FL+FL&#46;143 |
+| Geschoss | Obergeschoss | 143. Obergeschoss | FL+FL&#46;144 |
+| Geschoss | Obergeschoss | 144. Obergeschoss | FL+FL&#46;145 |
+| Geschoss | Obergeschoss | 145. Obergeschoss | FL+FL&#46;146 |
+| Geschoss | Obergeschoss | 146. Obergeschoss | FL+FL&#46;147 |
+| Geschoss | Obergeschoss | 147. Obergeschoss | FL+FL&#46;148 |
+| Geschoss | Obergeschoss | 148. Obergeschoss | FL+FL&#46;149 |
+| Geschoss | Obergeschoss | 149. Obergeschoss | FL+FL&#46;150 |
+| Geschoss | Obergeschoss | 15. Obergeschoss | FL+FL&#46;16 |
+| Geschoss | Obergeschoss | 150. Obergeschoss | FL+FL&#46;151 |
+| Geschoss | Obergeschoss | 151. Obergeschoss | FL+FL&#46;152 |
+| Geschoss | Obergeschoss | 152. Obergeschoss | FL+FL&#46;153 |
+| Geschoss | Obergeschoss | 153. Obergeschoss | FL+FL&#46;154 |
+| Geschoss | Obergeschoss | 154. Obergeschoss | FL+FL&#46;155 |
+| Geschoss | Obergeschoss | 155. Obergeschoss | FL+FL&#46;156 |
+| Geschoss | Obergeschoss | 156. Obergeschoss | FL+FL&#46;157 |
+| Geschoss | Obergeschoss | 157. Obergeschoss | FL+FL&#46;158 |
+| Geschoss | Obergeschoss | 158. Obergeschoss | FL+FL&#46;159 |
+| Geschoss | Obergeschoss | 159. Obergeschoss | FL+FL&#46;160 |
+| Geschoss | Obergeschoss | 16. Obergeschoss | FL+FL&#46;17 |
+| Geschoss | Obergeschoss | 160. Obergeschoss | FL+FL&#46;161 |
+| Geschoss | Obergeschoss | 161. Obergeschoss | FL+FL&#46;162 |
+| Geschoss | Obergeschoss | 162. Obergeschoss | FL+FL&#46;163 |
+| Geschoss | Obergeschoss | 163. Obergeschoss | FL+FL&#46;164 |
+| Geschoss | Obergeschoss | 164. Obergeschoss | FL+FL&#46;165 |
+| Geschoss | Obergeschoss | 165. Obergeschoss | FL+FL&#46;166 |
+| Geschoss | Obergeschoss | 166. Obergeschoss | FL+FL&#46;167 |
+| Geschoss | Obergeschoss | 167. Obergeschoss | FL+FL&#46;168 |
+| Geschoss | Obergeschoss | 168. Obergeschoss | FL+FL&#46;169 |
+| Geschoss | Obergeschoss | 169. Obergeschoss | FL+FL&#46;170 |
+| Geschoss | Obergeschoss | 17. Obergeschoss | FL+FL&#46;18 |
+| Geschoss | Obergeschoss | 170. Obergeschoss | FL+FL&#46;171 |
+| Geschoss | Obergeschoss | 171. Obergeschoss | FL+FL&#46;172 |
+| Geschoss | Obergeschoss | 172. Obergeschoss | FL+FL&#46;173 |
+| Geschoss | Obergeschoss | 173. Obergeschoss | FL+FL&#46;174 |
+| Geschoss | Obergeschoss | 174. Obergeschoss | FL+FL&#46;175 |
+| Geschoss | Obergeschoss | 175. Obergeschoss | FL+FL&#46;176 |
+| Geschoss | Obergeschoss | 176. Obergeschoss | FL+FL&#46;177 |
+| Geschoss | Obergeschoss | 177. Obergeschoss | FL+FL&#46;178 |
+| Geschoss | Obergeschoss | 178. Obergeschoss | FL+FL&#46;179 |
+| Geschoss | Obergeschoss | 179. Obergeschoss | FL+FL&#46;180 |
+| Geschoss | Obergeschoss | 18. Obergeschoss | FL+FL&#46;19 |
+| Geschoss | Obergeschoss | 180. Obergeschoss | FL+FL&#46;181 |
+| Geschoss | Obergeschoss | 181. Obergeschoss | FL+FL&#46;182 |
+| Geschoss | Obergeschoss | 182. Obergeschoss | FL+FL&#46;183 |
+| Geschoss | Obergeschoss | 183. Obergeschoss | FL+FL&#46;184 |
+| Geschoss | Obergeschoss | 184. Obergeschoss | FL+FL&#46;185 |
+| Geschoss | Obergeschoss | 185. Obergeschoss | FL+FL&#46;186 |
+| Geschoss | Obergeschoss | 186. Obergeschoss | FL+FL&#46;187 |
+| Geschoss | Obergeschoss | 187. Obergeschoss | FL+FL&#46;188 |
+| Geschoss | Obergeschoss | 188. Obergeschoss | FL+FL&#46;189 |
+| Geschoss | Obergeschoss | 189. Obergeschoss | FL+FL&#46;190 |
+| Geschoss | Obergeschoss | 19. Obergeschoss | FL+FL&#46;20 |
+| Geschoss | Obergeschoss | 2. Obergeschoss | FL+FL&#46;3 |
+| Geschoss | Obergeschoss | 20. Obergeschoss | FL+FL&#46;21 |
+| Geschoss | Obergeschoss | 21. Obergeschoss | FL+FL&#46;22 |
+| Geschoss | Obergeschoss | 22. Obergeschoss | FL+FL&#46;23 |
+| Geschoss | Obergeschoss | 23. Obergeschoss | FL+FL&#46;24 |
+| Geschoss | Obergeschoss | 24. Obergeschoss | FL+FL&#46;25 |
+| Geschoss | Obergeschoss | 25. Obergeschoss | FL+FL&#46;26 |
+| Geschoss | Obergeschoss | 26. Obergeschoss | FL+FL&#46;27 |
+| Geschoss | Obergeschoss | 27. Obergeschoss | FL+FL&#46;28 |
+| Geschoss | Obergeschoss | 28. Obergeschoss | FL+FL&#46;29 |
+| Geschoss | Obergeschoss | 29. Obergeschoss | FL+FL&#46;30 |
+| Geschoss | Obergeschoss | 3. Obergeschoss | FL+FL&#46;4 |
+| Geschoss | Obergeschoss | 30. Obergeschoss | FL+FL&#46;31 |
+| Geschoss | Obergeschoss | 31. Obergeschoss | FL+FL&#46;32 |
+| Geschoss | Obergeschoss | 32. Obergeschoss | FL+FL&#46;33 |
+| Geschoss | Obergeschoss | 33. Obergeschoss | FL+FL&#46;34 |
+| Geschoss | Obergeschoss | 34. Obergeschoss | FL+FL&#46;35 |
+| Geschoss | Obergeschoss | 35. Obergeschoss | FL+FL&#46;36 |
+| Geschoss | Obergeschoss | 36. Obergeschoss | FL+FL&#46;37 |
+| Geschoss | Obergeschoss | 37. Obergeschoss | FL+FL&#46;38 |
+| Geschoss | Obergeschoss | 38. Obergeschoss | FL+FL&#46;39 |
+| Geschoss | Obergeschoss | 39. Obergeschoss | FL+FL&#46;40 |
+| Geschoss | Obergeschoss | 4. Obergeschoss | FL+FL&#46;5 |
+| Geschoss | Obergeschoss | 40. Obergeschoss | FL+FL&#46;41 |
+| Geschoss | Obergeschoss | 41. Obergeschoss | FL+FL&#46;42 |
+| Geschoss | Obergeschoss | 42. Obergeschoss | FL+FL&#46;43 |
+| Geschoss | Obergeschoss | 43. Obergeschoss | FL+FL&#46;44 |
+| Geschoss | Obergeschoss | 44. Obergeschoss | FL+FL&#46;45 |
+| Geschoss | Obergeschoss | 45. Obergeschoss | FL+FL&#46;46 |
+| Geschoss | Obergeschoss | 46. Obergeschoss | FL+FL&#46;47 |
+| Geschoss | Obergeschoss | 47. Obergeschoss | FL+FL&#46;48 |
+| Geschoss | Obergeschoss | 48. Obergeschoss | FL+FL&#46;49 |
+| Geschoss | Obergeschoss | 49. Obergeschoss | FL+FL&#46;50 |
+| Geschoss | Obergeschoss | 5. Obergeschoss | FL+FL&#46;6 |
+| Geschoss | Obergeschoss | 50. Obergeschoss | FL+FL&#46;51 |
+| Geschoss | Obergeschoss | 51. Obergeschoss | FL+FL&#46;52 |
+| Geschoss | Obergeschoss | 52. Obergeschoss | FL+FL&#46;53 |
+| Geschoss | Obergeschoss | 53. Obergeschoss | FL+FL&#46;54 |
+| Geschoss | Obergeschoss | 54. Obergeschoss | FL+FL&#46;55 |
+| Geschoss | Obergeschoss | 55. Obergeschoss | FL+FL&#46;56 |
+| Geschoss | Obergeschoss | 56. Obergeschoss | FL+FL&#46;57 |
+| Geschoss | Obergeschoss | 57. Obergeschoss | FL+FL&#46;58 |
+| Geschoss | Obergeschoss | 58. Obergeschoss | FL+FL&#46;59 |
+| Geschoss | Obergeschoss | 59. Obergeschoss | FL+FL&#46;60 |
+| Geschoss | Obergeschoss | 6. Obergeschoss | FL+FL&#46;7 |
+| Geschoss | Obergeschoss | 60. Obergeschoss | FL+FL&#46;61 |
+| Geschoss | Obergeschoss | 61. Obergeschoss | FL+FL&#46;62 |
+| Geschoss | Obergeschoss | 62. Obergeschoss | FL+FL&#46;63 |
+| Geschoss | Obergeschoss | 63. Obergeschoss | FL+FL&#46;64 |
+| Geschoss | Obergeschoss | 64. Obergeschoss | FL+FL&#46;65 |
+| Geschoss | Obergeschoss | 65. Obergeschoss | FL+FL&#46;66 |
+| Geschoss | Obergeschoss | 66. Obergeschoss | FL+FL&#46;67 |
+| Geschoss | Obergeschoss | 67. Obergeschoss | FL+FL&#46;68 |
+| Geschoss | Obergeschoss | 68. Obergeschoss | FL+FL&#46;69 |
+| Geschoss | Obergeschoss | 69. Obergeschoss | FL+FL&#46;70 |
+| Geschoss | Obergeschoss | 7. Obergeschoss | FL+FL&#46;8 |
+| Geschoss | Obergeschoss | 70. Obergeschoss | FL+FL&#46;71 |
+| Geschoss | Obergeschoss | 71. Obergeschoss | FL+FL&#46;72 |
+| Geschoss | Obergeschoss | 72. Obergeschoss | FL+FL&#46;73 |
+| Geschoss | Obergeschoss | 73. Obergeschoss | FL+FL&#46;74 |
+| Geschoss | Obergeschoss | 74. Obergeschoss | FL+FL&#46;75 |
+| Geschoss | Obergeschoss | 75. Obergeschoss | FL+FL&#46;76 |
+| Geschoss | Obergeschoss | 76. Obergeschoss | FL+FL&#46;77 |
+| Geschoss | Obergeschoss | 77. Obergeschoss | FL+FL&#46;78 |
+| Geschoss | Obergeschoss | 78. Obergeschoss | FL+FL&#46;79 |
+| Geschoss | Obergeschoss | 79. Obergeschoss | FL+FL&#46;80 |
+| Geschoss | Obergeschoss | 8. Obergeschoss | FL+FL&#46;9 |
+| Geschoss | Obergeschoss | 80. Obergeschoss | FL+FL&#46;81 |
+| Geschoss | Obergeschoss | 81. Obergeschoss | FL+FL&#46;82 |
+| Geschoss | Obergeschoss | 82. Obergeschoss | FL+FL&#46;83 |
+| Geschoss | Obergeschoss | 83. Obergeschoss | FL+FL&#46;84 |
+| Geschoss | Obergeschoss | 84. Obergeschoss | FL+FL&#46;85 |
+| Geschoss | Obergeschoss | 85. Obergeschoss | FL+FL&#46;86 |
+| Geschoss | Obergeschoss | 86. Obergeschoss | FL+FL&#46;87 |
+| Geschoss | Obergeschoss | 87. Obergeschoss | FL+FL&#46;88 |
+| Geschoss | Obergeschoss | 88. Obergeschoss | FL+FL&#46;89 |
+| Geschoss | Obergeschoss | 89. Obergeschoss | FL+FL&#46;90 |
+| Geschoss | Obergeschoss | 9. Obergeschoss | FL+FL&#46;10 |
+| Geschoss | Obergeschoss | 90. Obergeschoss | FL+FL&#46;91 |
+| Geschoss | Obergeschoss | 91. Obergeschoss | FL+FL&#46;92 |
+| Geschoss | Obergeschoss | 92. Obergeschoss | FL+FL&#46;93 |
+| Geschoss | Obergeschoss | 93. Obergeschoss | FL+FL&#46;94 |
+| Geschoss | Obergeschoss | 94. Obergeschoss | FL+FL&#46;95 |
+| Geschoss | Obergeschoss | 95. Obergeschoss | FL+FL&#46;96 |
+| Geschoss | Obergeschoss | 96. Obergeschoss | FL+FL&#46;97 |
+| Geschoss | Obergeschoss | 97. Obergeschoss | FL+FL&#46;98 |
+| Geschoss | Obergeschoss | 98. Obergeschoss | FL+FL&#46;99 |
+| Geschoss | Obergeschoss | 99. Obergeschoss | FL+FL&#46;100 |
+| Geschoss | Obergeschoss | Erdgeschoss | FL+FL&#46;1 |
 | Geschoss | Untergeschoss |  | FL+BASE |
+| Geschoss | Untergeschoss | 1. Untergeschoss | FL+BASE&#46;1 |
+| Geschoss | Untergeschoss | 10. Untergeschoss | FL+BASE&#46;10 |
+| Geschoss | Untergeschoss | 11. Untergeschoss | FL+BASE&#46;11 |
+| Geschoss | Untergeschoss | 12. Untergeschoss | FL+BASE&#46;12 |
+| Geschoss | Untergeschoss | 13. Untergeschoss | FL+BASE&#46;13 |
+| Geschoss | Untergeschoss | 14. Untergeschoss | FL+BASE&#46;14 |
+| Geschoss | Untergeschoss | 15. Untergeschoss | FL+BASE&#46;15 |
+| Geschoss | Untergeschoss | 16. Untergeschoss | FL+BASE&#46;16 |
+| Geschoss | Untergeschoss | 17. Untergeschoss | FL+BASE&#46;17 |
+| Geschoss | Untergeschoss | 18. Untergeschoss | FL+BASE&#46;18 |
+| Geschoss | Untergeschoss | 19. Untergeschoss | FL+BASE&#46;19 |
+| Geschoss | Untergeschoss | 2. Untergeschoss | FL+BASE&#46;2 |
+| Geschoss | Untergeschoss | 20. Untergeschoss | FL+BASE&#46;20 |
+| Geschoss | Untergeschoss | 21. Untergeschoss | FL+BASE&#46;21 |
+| Geschoss | Untergeschoss | 22. Untergeschoss | FL+BASE&#46;22 |
+| Geschoss | Untergeschoss | 23. Untergeschoss | FL+BASE&#46;23 |
+| Geschoss | Untergeschoss | 24. Untergeschoss | FL+BASE&#46;24 |
+| Geschoss | Untergeschoss | 25. Untergeschoss | FL+BASE&#46;25 |
+| Geschoss | Untergeschoss | 26. Untergeschoss | FL+BASE&#46;26 |
+| Geschoss | Untergeschoss | 27. Untergeschoss | FL+BASE&#46;27 |
+| Geschoss | Untergeschoss | 28. Untergeschoss | FL+BASE&#46;28 |
+| Geschoss | Untergeschoss | 29. Untergeschoss | FL+BASE&#46;29 |
+| Geschoss | Untergeschoss | 3. Untergeschoss | FL+BASE&#46;3 |
+| Geschoss | Untergeschoss | 30. Untergeschoss | FL+BASE&#46;30 |
+| Geschoss | Untergeschoss | 31. Untergeschoss | FL+BASE&#46;31 |
+| Geschoss | Untergeschoss | 32. Untergeschoss | FL+BASE&#46;32 |
+| Geschoss | Untergeschoss | 33. Untergeschoss | FL+BASE&#46;33 |
+| Geschoss | Untergeschoss | 34. Untergeschoss | FL+BASE&#46;34 |
+| Geschoss | Untergeschoss | 35. Untergeschoss | FL+BASE&#46;35 |
+| Geschoss | Untergeschoss | 36. Untergeschoss | FL+BASE&#46;36 |
+| Geschoss | Untergeschoss | 37. Untergeschoss | FL+BASE&#46;37 |
+| Geschoss | Untergeschoss | 38. Untergeschoss | FL+BASE&#46;38 |
+| Geschoss | Untergeschoss | 39. Untergeschoss | FL+BASE&#46;39 |
+| Geschoss | Untergeschoss | 4. Untergeschoss | FL+BASE&#46;4 |
+| Geschoss | Untergeschoss | 40. Untergeschoss | FL+BASE&#46;40 |
+| Geschoss | Untergeschoss | 41. Untergeschoss | FL+BASE&#46;41 |
+| Geschoss | Untergeschoss | 42. Untergeschoss | FL+BASE&#46;42 |
+| Geschoss | Untergeschoss | 43. Untergeschoss | FL+BASE&#46;43 |
+| Geschoss | Untergeschoss | 44. Untergeschoss | FL+BASE&#46;44 |
+| Geschoss | Untergeschoss | 45. Untergeschoss | FL+BASE&#46;45 |
+| Geschoss | Untergeschoss | 46. Untergeschoss | FL+BASE&#46;46 |
+| Geschoss | Untergeschoss | 47. Untergeschoss | FL+BASE&#46;47 |
+| Geschoss | Untergeschoss | 48. Untergeschoss | FL+BASE&#46;48 |
+| Geschoss | Untergeschoss | 49. Untergeschoss | FL+BASE&#46;49 |
+| Geschoss | Untergeschoss | 5. Untergeschoss | FL+BASE&#46;5 |
+| Geschoss | Untergeschoss | 50. Untergeschoss | FL+BASE&#46;50 |
+| Geschoss | Untergeschoss | 6. Untergeschoss | FL+BASE&#46;6 |
+| Geschoss | Untergeschoss | 7. Untergeschoss | FL+BASE&#46;7 |
+| Geschoss | Untergeschoss | 8. Untergeschoss | FL+BASE&#46;8 |
+| Geschoss | Untergeschoss | 9. Untergeschoss | FL+BASE&#46;9 |
+| Geschoss | Zwischengeschoss |  | FL+FL&#46;MEZ |
+| Gewerk | Gebäudeautomationssystem |  | MG+BAS |
+| Gewerk | Gebäudemanagementsystem |  | MG+BMS |
+| Gewerk | Geothermiefeld |  | MG+GTF |
+| Gewerk | Heizung |  | MG+H |
+| Gewerk | Kälte |  | MG+CH |
+| Gewerk | Lüftung |  | MG+VEN |
+| Gewerk | Regelung |  | MG+CTRL |
+| Gewerk | Regelung | Druckregelung | MG+P&#46;CONTR |
+| Gewerk | Regelung | Fernanforderung | MG+REM&#46;REQ |
+| Gewerk | Regelung | Fernbetrieb | MG+REM&#46;MOD |
+| Gewerk | Regelung | Fernquittierung | MG+REM&#46;ACK |
+| Gewerk | Regelung | Fernzugriff | MG+REM&#46;ACCS |
+| Gewerk | Regelung | Regelkreis | MG+CTRL&#46;LOO |
 | Raum | Betriebstechnische Anlage |  | R+R&#46;OPP |
 | Raum | Betriebstechnische Anlage | Abfallverbrennungsraum | R+R&#46;GARB&#46;INCI |
 | Raum | Betriebstechnische Anlage | Abwasseraufbereitung und – Beseitigung | R+WAST&#46;WS |
@@ -578,6 +834,8 @@
 | Raum | Büroarbeit | Bürogeräteraum | R+OFFI&#46;EQ |
 | Raum | Büroarbeit | Büroraum | R+OFF&#46;R |
 | Raum | Büroarbeit | Bürotechnikraum | R+TECH&#46;OFF |
+| Raum | Büroarbeit | CIP Pool | R+CIP |
+| Raum | Büroarbeit | Computerraum | R+COMPU |
 | Raum | Büroarbeit | Dienstraum | R+DUTY |
 | Raum | Büroarbeit | Elternsprechzimmer | R+PAR&#46;TEAC |
 | Raum | Büroarbeit | Grossraumbüro | R+OFF&#46;OP |
@@ -594,6 +852,7 @@
 | Raum | Büroarbeit | Schaltraum | R+R&#46;CTRL |
 | Raum | Büroarbeit | Schaltwarte | R+R&#46;SWI |
 | Raum | Büroarbeit | Sonstige Bürofläche | R+OFF&#46;OTH |
+| Raum | Büroarbeit | Trennwand | R+PAW |
 | Raum | Büroarbeit | Verkehrsweg | R+ROU&#46;TRAF |
 | Raum | Büroarbeit | Vervielfältigungsraum | R+REPR |
 | Raum | Büroarbeit | Vorführkabine | R+DEMO |
@@ -646,6 +905,9 @@
 | Raum | Heilen und Pflegen | Spezielle Behandlung | R+TRT&#46;SPEC |
 | Raum | Heilen und Pflegen | Spiel- und Gruppentherapie | R+PLAY |
 | Raum | Heilen und Pflegen | Telegammatherapie | R+TEG |
+| Raum | IT-Raum |  | R+IT |
+| Raum | IT-Raum | Netzwerkraum | R+R&#46;LAN |
+| Raum | IT-Raum | Serverraum | R+SER |
 | Raum | Lagern, Verteilen, Verkaufen |  | R+STO&#46;DIS&#46;SALE |
 | Raum | Lagern, Verteilen, Verkaufen | Annahme und Ausgaberaum | R+RECO |
 | Raum | Lagern, Verteilen, Verkaufen | Archiv | R+ARCH |
@@ -656,6 +918,7 @@
 | Raum | Lagern, Verteilen, Verkaufen | Isotopenlager | R+STOR&#46;ISOT |
 | Raum | Lagern, Verteilen, Verkaufen | Kiosk | R+KIOSK |
 | Raum | Lagern, Verteilen, Verkaufen | Kühlraum | R+R&#46;STO&#46;C |
+| Raum | Lagern, Verteilen, Verkaufen | Laborlager | R+LAB&#46;STO |
 | Raum | Lagern, Verteilen, Verkaufen | Ladenraum | R+R&#46;STORE |
 | Raum | Lagern, Verteilen, Verkaufen | Lager- und Vorratsraum | R+R&#46;STO |
 | Raum | Lagern, Verteilen, Verkaufen | Lagerhalle | R+R&#46;WARH |
@@ -685,6 +948,7 @@
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Brut- und Nährbodenraum | R+BROC |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Chemisches Labor | R+LAB&#46;CHEM |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Chromatographieraum | R+CHRO |
+| Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Elektrische Werkstatt | R+WRKS&#46;EL |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Elektronisches Labor | R+LAB&#46;EL |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Elektrotechnisches Labor | R+LAB&#46;ELT |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Futteraufbereitung | R+FEED&#46;PREP |
@@ -696,6 +960,9 @@
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Hauswirtschafts- und Hausarbeitsraum | R+HKDW |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Hochdruck- und Unterdrucklaborraum | R+LAB&#46;HPV |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Isotopenlabor mit Dekontamination | R+LAB&#46;ISOT&#46;DEC |
+| Raum | Produktion, Hand- und Maschinenarbeit, Experimente | IT-Raum | R+IT |
+| Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Klimakammer | R+CLIM&#46;CHAM |
+| Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Klimaschrank | R+CND&#46;CAB |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Kochküche | R+KIT&#46;BOI |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Labor für analytische und präparative Chemie | R+LAB&#46;APC |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Labor für biologische und medizinische Morphologie | R+LAB&#46;BIMEM |
@@ -709,9 +976,11 @@
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Massen-, Röntgen-Spektroskopie | R+MXS |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Materialbearbeitungslabor | R+LAB&#46;MATP |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Materialprüflabor | R+LAB&#46;MATT |
+| Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Mechanische Werkstatt | R+WRKS&#46;MEC |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Messgeräteraum | R+MEA&#46;INSTR |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Milch-, Melkräume, - Tierpflege-, Tierwägeraum | R+MILK&#46;WEIGH |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Morphologisches Labor | R+LAB&#46;MORP |
+| Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Ofenraum | R+OVEN |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Optische Sonderlabors | R+LAB&#46;OPT&#46;SPEC |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Pflegearbeitsraum | R+NURS |
 | Raum | Produktion, Hand- und Maschinenarbeit, Experimente | Physikalisches Labor | R+LAB&#46;PHYS |
@@ -753,6 +1022,7 @@
 | Raum | Sonstige Nutzung | Gaderobe | R+DRES |
 | Raum | Sonstige Nutzung | Garage | R+GARG |
 | Raum | Sonstige Nutzung | Halle für Fahrzeuge | R+HALL&#46;VEH |
+| Raum | Sonstige Nutzung | Hausmeisterraum | R+JAN |
 | Raum | Sonstige Nutzung | Kinderwagenraum | R+BBYC |
 | Raum | Sonstige Nutzung | Kleiderablage | R+COAT |
 | Raum | Sonstige Nutzung | Künstlergarderobe | R+CLOAK |
@@ -824,7 +1094,22 @@
 | Raum | Wohnen und Aufenthalt | Wohnloggia | R+LIV&#46;LOGG |
 | Raum | Wohnen und Aufenthalt | Wohnraum | R+LIV |
 | Raum | Wohnen und Aufenthalt | Wohnveranda | R+LIV&#46;VERA |
-| Zone | Brandzone |  | Z+Z&#46;FIRE |
-| Zone | HLK Zone |  | Z+Z&#46;HVAC |
-| Zone | Lichtzone |  | Z+Z&#46;LIG |
-
+| Zone | außen |  | Z+OUTS |
+| Zone | Brandzone |  | Z+FIRE |
+| Zone | HLK Zone |  | Z+HVAC |
+| Zone | innen |  | Z+INSI |
+| Zone | Lichtzone |  | Z+LIG |
+| Zone | links |  | Z+LEF |
+| Zone | Mehrere Zonen |  | Z+MUL |
+| Zone | Mitte |  | Z+MID |
+| Zone | Nord |  | Z+NORTH |
+| Zone | Nordost |  | Z+NE |
+| Zone | Nordwest |  | Z+NW |
+| Zone | Oben |  | Z+TOP |
+| Zone | Ost |  | Z+EAST |
+| Zone | rechts |  | Z+RIG |
+| Zone | Süd |  | Z+SOUTH |
+| Zone | Südost |  | Z+SE |
+| Zone | Südwest |  | Z+SW |
+| Zone | Unten |  | Z+BOT |
+| Zone | West |  | Z+WEST |

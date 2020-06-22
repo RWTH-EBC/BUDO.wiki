@@ -306,8 +306,264 @@
 | building | zoo building | refuge | B+REFUGE |
 | building | zoo building | stable in the zoo | B+STABL&#46;ZOO |
 | building | zoo building | zoo reception building | B+ZOO&#46;RECEP |
+| data source | central control system |  | DS+CCS |
 | floor | basement |  | FL+BASE |
+| floor | basement | 1. basement | FL+BASE&#46;1 |
+| floor | basement | 10. basement | FL+BASE&#46;10 |
+| floor | basement | 11. basement | FL+BASE&#46;11 |
+| floor | basement | 12. basement | FL+BASE&#46;12 |
+| floor | basement | 13. basement | FL+BASE&#46;13 |
+| floor | basement | 14. basement | FL+BASE&#46;14 |
+| floor | basement | 15. basement | FL+BASE&#46;15 |
+| floor | basement | 16. basement | FL+BASE&#46;16 |
+| floor | basement | 17. basement | FL+BASE&#46;17 |
+| floor | basement | 18. basement | FL+BASE&#46;18 |
+| floor | basement | 19. basement | FL+BASE&#46;19 |
+| floor | basement | 2. basement | FL+BASE&#46;2 |
+| floor | basement | 20. basement | FL+BASE&#46;20 |
+| floor | basement | 21. basement | FL+BASE&#46;21 |
+| floor | basement | 22. basement | FL+BASE&#46;22 |
+| floor | basement | 23. basement | FL+BASE&#46;23 |
+| floor | basement | 24. basement | FL+BASE&#46;24 |
+| floor | basement | 25. basement | FL+BASE&#46;25 |
+| floor | basement | 26. basement | FL+BASE&#46;26 |
+| floor | basement | 27. basement | FL+BASE&#46;27 |
+| floor | basement | 28. basement | FL+BASE&#46;28 |
+| floor | basement | 29. basement | FL+BASE&#46;29 |
+| floor | basement | 3. basement | FL+BASE&#46;3 |
+| floor | basement | 30. basement | FL+BASE&#46;30 |
+| floor | basement | 31. basement | FL+BASE&#46;31 |
+| floor | basement | 32. basement | FL+BASE&#46;32 |
+| floor | basement | 33. basement | FL+BASE&#46;33 |
+| floor | basement | 34. basement | FL+BASE&#46;34 |
+| floor | basement | 35. basement | FL+BASE&#46;35 |
+| floor | basement | 36. basement | FL+BASE&#46;36 |
+| floor | basement | 37. basement | FL+BASE&#46;37 |
+| floor | basement | 38. basement | FL+BASE&#46;38 |
+| floor | basement | 39. basement | FL+BASE&#46;39 |
+| floor | basement | 4. basement | FL+BASE&#46;4 |
+| floor | basement | 40. basement | FL+BASE&#46;40 |
+| floor | basement | 41. basement | FL+BASE&#46;41 |
+| floor | basement | 42. basement | FL+BASE&#46;42 |
+| floor | basement | 43. basement | FL+BASE&#46;43 |
+| floor | basement | 44. basement | FL+BASE&#46;44 |
+| floor | basement | 45. basement | FL+BASE&#46;45 |
+| floor | basement | 46. basement | FL+BASE&#46;46 |
+| floor | basement | 47. basement | FL+BASE&#46;47 |
+| floor | basement | 48. basement | FL+BASE&#46;48 |
+| floor | basement | 49. basement | FL+BASE&#46;49 |
+| floor | basement | 5. basement | FL+BASE&#46;5 |
+| floor | basement | 50. basement | FL+BASE&#46;50 |
+| floor | basement | 6. basement | FL+BASE&#46;6 |
+| floor | basement | 7. basement | FL+BASE&#46;7 |
+| floor | basement | 8. basement | FL+BASE&#46;8 |
+| floor | basement | 9. basement | FL+BASE&#46;9 |
+| floor | mezzanine |  | FL+FL&#46;MEZ |
 | floor | roof |  | FL+ROO |
+| floor | upper floor |  | FL+FL&#46;UP |
+| floor | upper floor | 1. floor | FL+FL&#46;1 |
+| floor | upper floor | 10. floor | FL+FL&#46;10 |
+| floor | upper floor | 100. floor | FL+FL&#46;100 |
+| floor | upper floor | 101. floor | FL+FL&#46;101 |
+| floor | upper floor | 102. floor | FL+FL&#46;102 |
+| floor | upper floor | 103. floor | FL+FL&#46;103 |
+| floor | upper floor | 104. floor | FL+FL&#46;104 |
+| floor | upper floor | 105. floor | FL+FL&#46;105 |
+| floor | upper floor | 106. floor | FL+FL&#46;106 |
+| floor | upper floor | 107. floor | FL+FL&#46;107 |
+| floor | upper floor | 108. floor | FL+FL&#46;108 |
+| floor | upper floor | 109. floor | FL+FL&#46;109 |
+| floor | upper floor | 11. floor | FL+FL&#46;11 |
+| floor | upper floor | 110. floor | FL+FL&#46;110 |
+| floor | upper floor | 111. floor | FL+FL&#46;111 |
+| floor | upper floor | 112. floor | FL+FL&#46;112 |
+| floor | upper floor | 113. floor | FL+FL&#46;113 |
+| floor | upper floor | 114. floor | FL+FL&#46;114 |
+| floor | upper floor | 115. floor | FL+FL&#46;115 |
+| floor | upper floor | 116. floor | FL+FL&#46;116 |
+| floor | upper floor | 117. floor | FL+FL&#46;117 |
+| floor | upper floor | 118. floor | FL+FL&#46;118 |
+| floor | upper floor | 119. floor | FL+FL&#46;119 |
+| floor | upper floor | 12. floor | FL+FL&#46;12 |
+| floor | upper floor | 120. floor | FL+FL&#46;120 |
+| floor | upper floor | 121. floor | FL+FL&#46;121 |
+| floor | upper floor | 122. floor | FL+FL&#46;122 |
+| floor | upper floor | 123. floor | FL+FL&#46;123 |
+| floor | upper floor | 124. floor | FL+FL&#46;124 |
+| floor | upper floor | 125. floor | FL+FL&#46;125 |
+| floor | upper floor | 126. floor | FL+FL&#46;126 |
+| floor | upper floor | 127. floor | FL+FL&#46;127 |
+| floor | upper floor | 128. floor | FL+FL&#46;128 |
+| floor | upper floor | 129. floor | FL+FL&#46;129 |
+| floor | upper floor | 13. floor | FL+FL&#46;13 |
+| floor | upper floor | 130. floor | FL+FL&#46;130 |
+| floor | upper floor | 131. floor | FL+FL&#46;131 |
+| floor | upper floor | 132. floor | FL+FL&#46;132 |
+| floor | upper floor | 133. floor | FL+FL&#46;133 |
+| floor | upper floor | 134. floor | FL+FL&#46;134 |
+| floor | upper floor | 135. floor | FL+FL&#46;135 |
+| floor | upper floor | 136. floor | FL+FL&#46;136 |
+| floor | upper floor | 137. floor | FL+FL&#46;137 |
+| floor | upper floor | 138. floor | FL+FL&#46;138 |
+| floor | upper floor | 139. floor | FL+FL&#46;139 |
+| floor | upper floor | 14. floor | FL+FL&#46;14 |
+| floor | upper floor | 140. floor | FL+FL&#46;140 |
+| floor | upper floor | 141. floor | FL+FL&#46;141 |
+| floor | upper floor | 142. floor | FL+FL&#46;142 |
+| floor | upper floor | 143. floor | FL+FL&#46;143 |
+| floor | upper floor | 144. floor | FL+FL&#46;144 |
+| floor | upper floor | 145. floor | FL+FL&#46;145 |
+| floor | upper floor | 146. floor | FL+FL&#46;146 |
+| floor | upper floor | 147. floor | FL+FL&#46;147 |
+| floor | upper floor | 148. floor | FL+FL&#46;148 |
+| floor | upper floor | 149. floor | FL+FL&#46;149 |
+| floor | upper floor | 15. floor | FL+FL&#46;15 |
+| floor | upper floor | 150. floor | FL+FL&#46;150 |
+| floor | upper floor | 151. floor | FL+FL&#46;151 |
+| floor | upper floor | 152. floor | FL+FL&#46;152 |
+| floor | upper floor | 153. floor | FL+FL&#46;153 |
+| floor | upper floor | 154. floor | FL+FL&#46;154 |
+| floor | upper floor | 155. floor | FL+FL&#46;155 |
+| floor | upper floor | 156. floor | FL+FL&#46;156 |
+| floor | upper floor | 157. floor | FL+FL&#46;157 |
+| floor | upper floor | 158. floor | FL+FL&#46;158 |
+| floor | upper floor | 159. floor | FL+FL&#46;159 |
+| floor | upper floor | 16. floor | FL+FL&#46;16 |
+| floor | upper floor | 160. floor | FL+FL&#46;160 |
+| floor | upper floor | 161. floor | FL+FL&#46;161 |
+| floor | upper floor | 162. floor | FL+FL&#46;162 |
+| floor | upper floor | 163. floor | FL+FL&#46;163 |
+| floor | upper floor | 164. floor | FL+FL&#46;164 |
+| floor | upper floor | 165. floor | FL+FL&#46;165 |
+| floor | upper floor | 166. floor | FL+FL&#46;166 |
+| floor | upper floor | 167. floor | FL+FL&#46;167 |
+| floor | upper floor | 168. floor | FL+FL&#46;168 |
+| floor | upper floor | 169. floor | FL+FL&#46;169 |
+| floor | upper floor | 17. floor | FL+FL&#46;17 |
+| floor | upper floor | 170. floor | FL+FL&#46;170 |
+| floor | upper floor | 171. floor | FL+FL&#46;171 |
+| floor | upper floor | 172. floor | FL+FL&#46;172 |
+| floor | upper floor | 173. floor | FL+FL&#46;173 |
+| floor | upper floor | 174. floor | FL+FL&#46;174 |
+| floor | upper floor | 175. floor | FL+FL&#46;175 |
+| floor | upper floor | 176. floor | FL+FL&#46;176 |
+| floor | upper floor | 177. floor | FL+FL&#46;177 |
+| floor | upper floor | 178. floor | FL+FL&#46;178 |
+| floor | upper floor | 179. floor | FL+FL&#46;179 |
+| floor | upper floor | 18. floor | FL+FL&#46;18 |
+| floor | upper floor | 180. floor | FL+FL&#46;180 |
+| floor | upper floor | 181. floor | FL+FL&#46;181 |
+| floor | upper floor | 182. floor | FL+FL&#46;182 |
+| floor | upper floor | 183. floor | FL+FL&#46;183 |
+| floor | upper floor | 184. floor | FL+FL&#46;184 |
+| floor | upper floor | 185. floor | FL+FL&#46;185 |
+| floor | upper floor | 186. floor | FL+FL&#46;186 |
+| floor | upper floor | 187. floor | FL+FL&#46;187 |
+| floor | upper floor | 188. floor | FL+FL&#46;188 |
+| floor | upper floor | 189. floor | FL+FL&#46;189 |
+| floor | upper floor | 19. floor | FL+FL&#46;19 |
+| floor | upper floor | 190. floor | FL+FL&#46;190 |
+| floor | upper floor | 2. floor | FL+FL&#46;2 |
+| floor | upper floor | 20. floor | FL+FL&#46;20 |
+| floor | upper floor | 21. floor | FL+FL&#46;21 |
+| floor | upper floor | 22. floor | FL+FL&#46;22 |
+| floor | upper floor | 23. floor | FL+FL&#46;23 |
+| floor | upper floor | 24. floor | FL+FL&#46;24 |
+| floor | upper floor | 25. floor | FL+FL&#46;25 |
+| floor | upper floor | 26. floor | FL+FL&#46;26 |
+| floor | upper floor | 27. floor | FL+FL&#46;27 |
+| floor | upper floor | 28. floor | FL+FL&#46;28 |
+| floor | upper floor | 29. floor | FL+FL&#46;29 |
+| floor | upper floor | 3. floor | FL+FL&#46;3 |
+| floor | upper floor | 30. floor | FL+FL&#46;30 |
+| floor | upper floor | 31. floor | FL+FL&#46;31 |
+| floor | upper floor | 32. floor | FL+FL&#46;32 |
+| floor | upper floor | 33. floor | FL+FL&#46;33 |
+| floor | upper floor | 34. floor | FL+FL&#46;34 |
+| floor | upper floor | 35. floor | FL+FL&#46;35 |
+| floor | upper floor | 36. floor | FL+FL&#46;36 |
+| floor | upper floor | 37. floor | FL+FL&#46;37 |
+| floor | upper floor | 38. floor | FL+FL&#46;38 |
+| floor | upper floor | 39. floor | FL+FL&#46;39 |
+| floor | upper floor | 4. floor | FL+FL&#46;4 |
+| floor | upper floor | 40. floor | FL+FL&#46;40 |
+| floor | upper floor | 41. floor | FL+FL&#46;41 |
+| floor | upper floor | 42. floor | FL+FL&#46;42 |
+| floor | upper floor | 43. floor | FL+FL&#46;43 |
+| floor | upper floor | 44. floor | FL+FL&#46;44 |
+| floor | upper floor | 45. floor | FL+FL&#46;45 |
+| floor | upper floor | 46. floor | FL+FL&#46;46 |
+| floor | upper floor | 47. floor | FL+FL&#46;47 |
+| floor | upper floor | 48. floor | FL+FL&#46;48 |
+| floor | upper floor | 49. floor | FL+FL&#46;49 |
+| floor | upper floor | 5. floor | FL+FL&#46;5 |
+| floor | upper floor | 50. floor | FL+FL&#46;50 |
+| floor | upper floor | 51. floor | FL+FL&#46;51 |
+| floor | upper floor | 52. floor | FL+FL&#46;52 |
+| floor | upper floor | 53. floor | FL+FL&#46;53 |
+| floor | upper floor | 54. floor | FL+FL&#46;54 |
+| floor | upper floor | 55. floor | FL+FL&#46;55 |
+| floor | upper floor | 56. floor | FL+FL&#46;56 |
+| floor | upper floor | 57. floor | FL+FL&#46;57 |
+| floor | upper floor | 58. floor | FL+FL&#46;58 |
+| floor | upper floor | 59. floor | FL+FL&#46;59 |
+| floor | upper floor | 6. floor | FL+FL&#46;6 |
+| floor | upper floor | 60. floor | FL+FL&#46;60 |
+| floor | upper floor | 61. floor | FL+FL&#46;61 |
+| floor | upper floor | 62. floor | FL+FL&#46;62 |
+| floor | upper floor | 63. floor | FL+FL&#46;63 |
+| floor | upper floor | 64. floor | FL+FL&#46;64 |
+| floor | upper floor | 65. floor | FL+FL&#46;65 |
+| floor | upper floor | 66. floor | FL+FL&#46;66 |
+| floor | upper floor | 67. floor | FL+FL&#46;67 |
+| floor | upper floor | 68. floor | FL+FL&#46;68 |
+| floor | upper floor | 69. floor | FL+FL&#46;69 |
+| floor | upper floor | 7. floor | FL+FL&#46;7 |
+| floor | upper floor | 70. floor | FL+FL&#46;70 |
+| floor | upper floor | 71. floor | FL+FL&#46;71 |
+| floor | upper floor | 72. floor | FL+FL&#46;72 |
+| floor | upper floor | 73. floor | FL+FL&#46;73 |
+| floor | upper floor | 74. floor | FL+FL&#46;74 |
+| floor | upper floor | 75. floor | FL+FL&#46;75 |
+| floor | upper floor | 76. floor | FL+FL&#46;76 |
+| floor | upper floor | 77. floor | FL+FL&#46;77 |
+| floor | upper floor | 78. floor | FL+FL&#46;78 |
+| floor | upper floor | 79. floor | FL+FL&#46;79 |
+| floor | upper floor | 8. floor | FL+FL&#46;8 |
+| floor | upper floor | 80. floor | FL+FL&#46;80 |
+| floor | upper floor | 81. floor | FL+FL&#46;81 |
+| floor | upper floor | 82. floor | FL+FL&#46;82 |
+| floor | upper floor | 83. floor | FL+FL&#46;83 |
+| floor | upper floor | 84. floor | FL+FL&#46;84 |
+| floor | upper floor | 85. floor | FL+FL&#46;85 |
+| floor | upper floor | 86. floor | FL+FL&#46;86 |
+| floor | upper floor | 87. floor | FL+FL&#46;87 |
+| floor | upper floor | 88. floor | FL+FL&#46;88 |
+| floor | upper floor | 89. floor | FL+FL&#46;89 |
+| floor | upper floor | 9. floor | FL+FL&#46;9 |
+| floor | upper floor | 90. floor | FL+FL&#46;90 |
+| floor | upper floor | 91. floor | FL+FL&#46;91 |
+| floor | upper floor | 92. floor | FL+FL&#46;92 |
+| floor | upper floor | 93. floor | FL+FL&#46;93 |
+| floor | upper floor | 94. floor | FL+FL&#46;94 |
+| floor | upper floor | 95. floor | FL+FL&#46;95 |
+| floor | upper floor | 96. floor | FL+FL&#46;96 |
+| floor | upper floor | 97. floor | FL+FL&#46;97 |
+| floor | upper floor | 98. floor | FL+FL&#46;98 |
+| floor | upper floor | 99. floor | FL+FL&#46;99 |
+| maintenance group | building automation system |  | MG+BAS |
+| maintenance group | building management system |  | MG+BMS |
+| maintenance group | chill |  | MG+CH |
+| maintenance group | control |  | MG+CTRL |
+| maintenance group | control | control loop | MG+CTRL&#46;LOO |
+| maintenance group | control | pressure regulation | MG+P&#46;CONTR |
+| maintenance group | control | remote access | MG+REM&#46;ACCS |
+| maintenance group | control | remote acknowledgement | MG+REM&#46;ACK |
+| maintenance group | control | remote mode | MG+REM&#46;MOD |
+| maintenance group | control | remote request | MG+REM&#46;REQ |
+| maintenance group | geothermal field |  | MG+GTF |
+| maintenance group | heating |  | MG+H |
+| maintenance group | ventilation |  | MG+VEN |
 | room | education, teaching and culture |  | R+EDU&#46;TEAC&#46;CUL |
 | room | education, teaching and culture | assembly room | R+ASS |
 | room | education, teaching and culture | audience area | R+AUDI |
@@ -404,6 +660,9 @@
 | room | healing and care | telegamma therapy | R+TEG |
 | room | healing and care | therapeutic gymnastics and massage | R+GYMN&#46;THE |
 | room | healing and care | work therapy | R+THE&#46;WRK |
+| room | IT room |  | R+IT |
+| room | IT room | network room | R+R&#46;LAN |
+| room | IT room | server room | R+SER |
 | room | living and staying |  | R+LIV&#46;STAY |
 | room | living and staying | break area | R+BREAKA |
 | room | living and staying | break hall | R+BREA&#46;HALL |
@@ -434,6 +693,8 @@
 | room | office work |  | R+OFF |
 | room | office work | break zone | R+Z&#46;BREAK |
 | room | office work | cash room | R+CASH |
+| room | office work | CIP pool | R+CIP |
+| room | office work | computer room | R+COMPU |
 | room | office work | construction room | R+CONST |
 | room | office work | control centre gatekeeper's room | R+CTRL&#46;GATEK |
 | room | office work | control room | R+R&#46;CTRL |
@@ -454,6 +715,7 @@
 | room | office work | operator room | R+R&#46;OPE |
 | room | office work | other office space | R+OFF&#46;OTH |
 | room | office work | parent-teacher rooms | R+PAR&#46;TEAC |
+| room | office work | partition wall  | R+PAW |
 | room | office work | photolab room | R+PHOTO |
 | room | office work | reproduction room | R+REPR |
 | room | office work | room for IT equipment | R+IT&#46;EQ |
@@ -490,6 +752,7 @@
 | room | other use | garage | R+GARG |
 | room | other use | garbage collection room | R+GARB&#46;COLC |
 | room | other use | hall for vehicles | R+HALL&#46;VEH |
+| room | other use | janitor room | R+JAN |
 | room | other use | local switching centre | R+SWI&#46;LOC |
 | room | other use | locker room | R+LOCK |
 | room | other use | lumber room | R+LUMB |
@@ -516,10 +779,13 @@
 | room | production, manual and machine work, experiments | brood and culture medium room | R+BROC |
 | room | production, manual and machine work, experiments | chemical laboratory | R+LAB&#46;CHEM |
 | room | production, manual and machine work, experiments | chromatography room | R+CHRO |
+| room | production, manual and machine work, experiments | climatic chamber | R+CLIM&#46;CHAM |
 | room | production, manual and machine work, experiments | commercial kitchen | R+KIT&#46;COMC |
+| room | production, manual and machine work, experiments | conditioning cabinet | R+CND&#46;CAB |
 | room | production, manual and machine work, experiments | dishes return | R+DISH&#46;RET |
 | room | production, manual and machine work, experiments | dishwasher room | R+R&#46;DISHW |
 | room | production, manual and machine work, experiments | distributor kitchen, tea kitchen | R+KIT&#46;TEA |
+| room | production, manual and machine work, experiments | electrical workshop | R+WRKS&#46;EL |
 | room | production, manual and machine work, experiments | electronic laboratory | R+LAB&#46;EL |
 | room | production, manual and machine work, experiments | electrotechnical laboratory | R+LAB&#46;ELT |
 | room | production, manual and machine work, experiments | feed preparation | R+FEED&#46;PREP |
@@ -532,6 +798,7 @@
 | room | production, manual and machine work, experiments | housekeeping and domestic work room | R+HKDW |
 | room | production, manual and machine work, experiments | inspection hall | R+INSP |
 | room | production, manual and machine work, experiments | isotope laboratory with decontamination | R+LAB&#46;ISOT&#46;DEC |
+| room | production, manual and machine work, experiments | IT room | R+IT |
 | room | production, manual and machine work, experiments | laboratory for analytical and preparative chemistry | R+LAB&#46;APC |
 | room | production, manual and machine work, experiments | laboratory for biological and medical morphology | R+LAB&#46;BIMEM |
 | room | production, manual and machine work, experiments | laboratory for chemical and pharmaceutical process engineering | R+LAB&#46;CPP |
@@ -547,10 +814,12 @@
 | room | production, manual and machine work, experiments | materials processing laboratory | R+LAB&#46;MATP |
 | room | production, manual and machine work, experiments | materials testing laboratory | R+LAB&#46;MATT |
 | room | production, manual and machine work, experiments | measuring instruments room | R+MEA&#46;INSTR |
+| room | production, manual and machine work, experiments | mechanical workshop | R+WRKS&#46;MEC |
 | room | production, manual and machine work, experiments | milking and milking rooms, - animal care rooms, animal weighing rooms | R+MILK&#46;WEIGH |
 | room | production, manual and machine work, experiments | morphological laboratory | R+LAB&#46;MORP |
 | room | production, manual and machine work, experiments | mushroom cultures | R+MUSH |
 | room | production, manual and machine work, experiments | nursing workroom | R+NURS |
+| room | production, manual and machine work, experiments | oven chamber | R+OVEN |
 | room | production, manual and machine work, experiments | physical laboratory | R+LAB&#46;PHYS |
 | room | production, manual and machine work, experiments | physical-technical laboratory | R+LAB&#46;PHYST |
 | room | production, manual and machine work, experiments | preparation room | R+PREP |
@@ -585,6 +854,7 @@
 | room | storage, distribution, sale | freezing room | R+R&#46;FRE |
 | room | storage, distribution, sale | isotope storage | R+STOR&#46;ISOT |
 | room | storage, distribution, sale | kiosk | R+KIOSK |
+| room | storage, distribution, sale | laboratory storage | R+LAB&#46;STO |
 | room | storage, distribution, sale | mailroom | R+R&#46;MAIL |
 | room | storage, distribution, sale | model room | R+MODL |
 | room | storage, distribution, sale | other storage room | R+R&#46;STO&#46;OTH |
@@ -624,206 +894,222 @@
 | room | traffic development and safety | stairwell | R+STAIW |
 | room | traffic development and safety | vehicle traffic area | R+TRAF&#46;VEH |
 | unit | acceleration unit |  | U+ACC |
-| unit | acceleration unit | Meters-per-second-per-second | U+m&#46;s2 |
+| unit | acceleration unit | meters per second per second | U+m&#46;s2 |
 | unit | area unit |  | U+AR |
-| unit | area unit | Square-centimeters | U+cm2 |
-| unit | area unit | Square-meters | U+m2 |
+| unit | area unit | square centimeters | U+cm2 |
+| unit | area unit | square meters | U+m2 |
 | unit | currency unit |  | U+CURR |
-| unit | currency unit | Currency1 | U+EUR |
-| unit | currency unit | Currency2 | U+DM |
+| unit | currency unit | currency1 | U+EUR |
+| unit | currency unit | currency2 | U+DM |
 | unit | density unit |  | U+DEN |
-| unit | density unit | grams-per-cubic-centimeter | U+g&#46;cm3 |
-| unit | density unit | grams-per-cubic-meter | U+g&#46;m3 |
-| unit | density unit | grams-per-liter | U+g&#46;l |
-| unit | density unit | grams-per-milliliter | U+g&#46;ml |
-| unit | density unit | micrograms-per-cubic-meter | U+ug&#46;m3 |
-| unit | density unit | micrograms-per-liter | U+ug&#46;l |
-| unit | density unit | milligrams-per-cubic-meter | U+mg&#46;m3 |
-| unit | density unit | milligrams-per-liter | U+mg&#46;l |
-| unit | density unit | nanograms-per-cubic-meter | U+ng&#46;m3 |
+| unit | density unit | grams per cubic centimeter | U+g&#46;cm3 |
+| unit | density unit | grams per cubic meter | U+g&#46;m3 |
+| unit | density unit | grams per liter | U+g&#46;l |
+| unit | density unit | grams per milliliter | U+g&#46;ml |
+| unit | density unit | micrograms per cubic meter | U+ug&#46;m3 |
+| unit | density unit | micrograms per liter | U+ug&#46;l |
+| unit | density unit | milligrams per cubic meter | U+mg&#46;m3 |
+| unit | density unit | milligrams per liter | U+mg&#46;l |
+| unit | density unit | nanograms per cubic meter | U+ng&#46;m3 |
 | unit | electrical unit |  | U+EL |
-| unit | electrical unit | Amperes | U+A |
+| unit | electrical unit | amperes | U+A |
+| unit | electrical unit | decibels millivolt | U+dBmV |
+| unit | electrical unit | decibels volt | U+dBV |
 | unit | electrical unit | decibels | U+dB |
-| unit | electrical unit | decibels-millivolt | U+dBmV |
-| unit | electrical unit | decibels-volt | U+dBV |
-| unit | electrical unit | Farads | U+F |
-| unit | electrical unit | Henrys | U+Hen |
-| unit | electrical unit | Kilo-volt-amperes | U+kVA |
-| unit | electrical unit | Kilo-volt-amperes-reactive | U+kvar |
-| unit | electrical unit | Kilo-volts | U+kV |
-| unit | electrical unit | Kilohms | U+kOH |
-| unit | electrical unit | kilowatt-hours-reactive | U+kWhr |
-| unit | electrical unit | Mega-volt-amperes | U+MVA |
-| unit | electrical unit | Mega-volt-amperes-reactive | U+Mvar |
-| unit | electrical unit | Mega-volts | U+MV |
-| unit | electrical unit | Megaohms | U+MOH |
-| unit | electrical unit | megawatt-hours-reactive | U+MWhr |
+| unit | electrical unit | farads | U+F |
+| unit | electrical unit | henrys | U+Hen |
+| unit | electrical unit | kilo volt amperes reactive | U+kvar |
+| unit | electrical unit | kilo volt amperes | U+kVA |
+| unit | electrical unit | kilo volts | U+kV |
+| unit | electrical unit | kilohms | U+kOH |
+| unit | electrical unit | kilowatt hours reactive | U+kWhr |
+| unit | electrical unit | mega volt amperes reactive | U+Mvar |
+| unit | electrical unit | mega volt amperes | U+MVA |
+| unit | electrical unit | mega volts | U+MV |
+| unit | electrical unit | megaohms | U+MOH |
+| unit | electrical unit | megawatt hours reactive | U+MWhr |
 | unit | electrical unit | microsiemens | U+uS |
-| unit | electrical unit | Milliamperes | U+mA |
-| unit | electrical unit | Milliohms | U+mOH |
-| unit | electrical unit | Millivolts | U+mV |
-| unit | electrical unit | Ohm-meters | U+OHm |
-| unit | electrical unit | Ohms | U+OH |
-| unit | electrical unit | power-factor | U+PF |
-| unit | electrical unit | Siemens-per-meter | U+S&#46;m |
-| unit | electrical unit | Teslas | U+T&#46; |
-| unit | electrical unit | Volt-amperes | U+VA |
-| unit | electrical unit | Volt-amperes-reactive | U+var |
-| unit | electrical unit | Volts | U+V |
-| unit | electrical unit | Volts-per-degree-Kelvin | U+V&#46;K |
-| unit | electrical unit | Volts-per-meter | U+V&#46;m |
-| unit | electrical unit | watt-hours-reactive | U+Whr |
-| unit | electrical unit | Webers | U+Wb |
-| unit | electrical unit | Years | U+a |
+| unit | electrical unit | milliamperes | U+mA |
+| unit | electrical unit | milliohms | U+mOH |
+| unit | electrical unit | millivolts | U+mV |
+| unit | electrical unit | ohm meters | U+OHm |
+| unit | electrical unit | ohms | U+OH |
+| unit | electrical unit | power factor | U+PF |
+| unit | electrical unit | siemens per meter | U+S&#46;m |
+| unit | electrical unit | teslas | U+T&#46; |
+| unit | electrical unit | volt amperes reactive | U+var |
+| unit | electrical unit | volt amperes | U+VA |
+| unit | electrical unit | volts per degree kelvin | U+V&#46;K |
+| unit | electrical unit | volts per meter | U+V&#46;m |
+| unit | electrical unit | volts | U+V |
+| unit | electrical unit | watt hours reactive | U+Whr |
+| unit | electrical unit | webers | U+Wb |
+| unit | electrical unit | years | U+a |
 | unit | energy unit |  | U+EN |
-| unit | energy unit | Joules | U+J |
-| unit | energy unit | Kilojoules | U+kJ |
-| unit | energy unit | Kilojoules-per-kilogram | U+kJ&#46;kg |
-| unit | energy unit | Kilowatt-hours | U+kWh |
-| unit | energy unit | Megajoules | U+MJ |
-| unit | energy unit | Megawatt-hours | U+MWh |
-| unit | energy unit | Watt-hours | U+Wh |
+| unit | energy unit | joules | U+J |
+| unit | energy unit | kilojoules per kilogram | U+kJ&#46;kg |
+| unit | energy unit | kilojoules | U+kJ |
+| unit | energy unit | kilowatt hours | U+kWh |
+| unit | energy unit | megajoules | U+MJ |
+| unit | energy unit | megawatt hours | U+MWh |
+| unit | energy unit | watt hours | U+Wh |
 | unit | enthalpy unit |  | U+ENTA |
-| unit | enthalpy unit | Joules-per-kilogram-dry-air | U+J&#46;kg |
-| unit | enthalpy unit | Kilojoules-per-kilogram-dry-air | U+kJ&#46;kgda |
-| unit | enthalpy unit | Megajoules-per-kilogram-dry-air | U+MJ&#46;kgda |
+| unit | enthalpy unit | joules per kilogram dry air | U+J&#46;kg |
+| unit | enthalpy unit | kilojoules per kilogram dry air | U+kJ&#46;kgda |
+| unit | enthalpy unit | megajoules per kilogram dry air | U+MJ&#46;kgda |
 | unit | entrophy unit |  | U+ENTO |
-| unit | entrophy unit | Joules-per-degree-Kelvin | U+J&#46;K |
-| unit | entrophy unit | Joules-per-kilogram-degree-Kelvin | U+J&#46;kgK |
-| unit | entrophy unit | Kilojoules-per-degree-Kelvin | U+kJ&#46;K |
-| unit | entrophy unit | Megajoules-per-degree-Kelvin | U+MJ&#46;K |
+| unit | entrophy unit | joules per degree kelvin | U+J&#46;K |
+| unit | entrophy unit | joules per kilogram degree kelvin | U+J&#46;kgK |
+| unit | entrophy unit | kilojoules per degree kelvin | U+kJ&#46;K |
+| unit | entrophy unit | megajoules per degree kelvin | U+MJ&#46;K |
 | unit | force unit |  | U+FOR |
-| unit | force unit | Newton | U+N |
+| unit | force unit | newton | U+N |
 | unit | frequency unit |  | U+FQ |
-| unit | frequency unit | Cycles-per-hour | U+c&#46;h |
-| unit | frequency unit | Cycles-per-minute | U+c&#46;min |
-| unit | frequency unit | Hertz | U+Hz |
-| unit | frequency unit | Kilohertz | U+kHz |
-| unit | frequency unit | Megahertz | U+MHz |
-| unit | frequency unit | Per-hour | U+1&#46;h |
-| unit | frequency unit | radians-per-second | U+rad&#46;s |
+| unit | frequency unit | cycles per hour | U+c&#46;h |
+| unit | frequency unit | cycles per minute | U+c&#46;min |
+| unit | frequency unit | hertz | U+Hz |
+| unit | frequency unit | kilohertz | U+kHz |
+| unit | frequency unit | megahertz | U+MHz |
+| unit | frequency unit | per hour | U+1&#46;h |
+| unit | frequency unit | radians per second | U+rad&#46;s |
 | unit | humidity unit |  | U+HUM |
-| unit | humidity unit | Grams-of-water-per-kilogram-dry-air | U+g&#46;kg&#46;DRA |
-| unit | humidity unit | Percent-relative-humidity | U+perc&#46;RH |
+| unit | humidity unit | grams of water per kilogram dry air | U+g&#46;kg&#46;DRA |
+| unit | humidity unit | percent relative humidity | U+perc&#46;RH |
 | unit | length unit |  | U+LEN |
-| unit | length unit | Centimeters | U+cm |
+| unit | length unit | centimeters | U+cm |
 | unit | length unit | kilometers | U+km |
-| unit | length unit | Meters | U+m |
+| unit | length unit | meters | U+m |
 | unit | length unit | micrometers | U+um |
-| unit | length unit | Millimeters | U+mm |
+| unit | length unit | millimeters | U+mm |
 | unit | light unit |  | U+LI |
-| unit | light unit | Candelas | U+cd |
-| unit | light unit | Candelas-per-square-meter | U+cd&#46;m2 |
-| unit | light unit | Lumens | U+lm |
-| unit | light unit | Luxes | U+lx |
-| unit | light unit | Watts-per-square-meter | U+W&#46;m2 |
+| unit | light unit | candelas per square meter | U+cd&#46;m2 |
+| unit | light unit | candelas | U+cd |
+| unit | light unit | lumens | U+lm |
+| unit | light unit | luxes | U+lx |
+| unit | light unit | watts per square meter | U+W&#46;m2 |
 | unit | mass flow unit |  | U+MF |
-| unit | mass flow unit | Grams-per-minute | U+g&#46;min |
-| unit | mass flow unit | Grams-per-second | U+g&#46;s |
-| unit | mass flow unit | Kilograms-per-hour | U+kg&#46;h |
-| unit | mass flow unit | Kilograms-per-minute | U+kg&#46;min |
-| unit | mass flow unit | Kilograms-per-second | U+kg&#46;s |
+| unit | mass flow unit | grams per minute | U+g&#46;min |
+| unit | mass flow unit | grams per second | U+g&#46;s |
+| unit | mass flow unit | kilograms per hour | U+kg&#46;h |
+| unit | mass flow unit | kilograms per minute | U+kg&#46;min |
+| unit | mass flow unit | kilograms per second | U+kg&#46;s |
 | unit | mass unit |  | U+M |
 | unit | mass unit | grams | U+g |
-| unit | mass unit | Kilograms | U+kg |
+| unit | mass unit | kilograms | U+kg |
 | unit | mass unit | milligrams | U+mg |
-| unit | mass unit | Tons | U+t |
+| unit | mass unit | tons | U+t |
 | unit | other units |  | U+U&#46;OTH |
-| unit | other units | Degrees-angular | U+&#46;ang |
-| unit | other units | Degrees-Celsius-per-hour | U+&#46;C&#46;h |
-| unit | other units | Degrees-Celsius-per-minute | U+&#46;C&#46;min |
-| unit | other units | grams-per-gram | U+g&#46;g |
-| unit | other units | grams-per-kilogram | U+g&#46;kg |
-| unit | other units | grams-per-square-meter | U+g&#46;m2 |
-| unit | other units | Joule-seconds | U+Js |
-| unit | other units | Kilogram-per-cubic-meter | U+kg&#46;m3 |
-| unit | other units | kilograms-per-kilogram | U+kg&#46;kg |
-| unit | other units | Kilowatt-hours-per-square-meter | U+kWh&#46;m2 |
-| unit | other units | Megajoules-per-square-meter | U+MJ&#46;m2 |
-| unit | other units | milligrams-per-gram | U+mg&#46;g |
-| unit | other units | milligrams-per-kilogram | U+mg&#46;kg |
-| unit | other units | minutes-per-degree-kelvin | U+min&#46;K |
-| unit | other units | nephelometric-turbidity-unit | U+NTU |
-| unit | other units | Newton-seconds | U+Ns |
-| unit | other units | Newtons-per-meter | U+N&#46;m |
-| unit | other units | No-units | U+0 |
-| unit | other units | Parts-per-billion | U+ppb |
-| unit | other units | Parts-per-million | U+ppm |
-| unit | other units | per-mille | U+perm |
-| unit | other units | Per-minute | U+1&#46;min |
-| unit | other units | Per-second | U+1&#46;s |
-| unit | other units | Percent | U+perc |
-| unit | other units | Percent-obscuration-per-meter | U+perc&#46;m |
-| unit | other units | Percent-per-second | U+perc&#46;s |
-| unit | other units | pH | U+pH |
-| unit | other units | Radians | U+rad |
-| unit | other units | Revolutions-per-minute | U+rpm |
-| unit | other units | Square-meters-per-Newton | U+m2&#46;N |
-| unit | other units | Watts-per-meter-per-degree-Kelvin | U+W&#46;mK |
-| unit | other units | Watts-per-square-meter-Degree-Kelvin | U+W&#46;m2K |
+| unit | other units | degrees angular | U+&#46;ang |
+| unit | other units | degrees celsius per hour | U+&#46;C&#46;h |
+| unit | other units | degrees celsius per minute | U+&#46;C&#46;min |
+| unit | other units | grams per gram | U+g&#46;g |
+| unit | other units | grams per kilogram | U+g&#46;kg |
+| unit | other units | grams per square meter | U+g&#46;m2 |
+| unit | other units | joule seconds | U+Js |
+| unit | other units | kilogram per cubic meter | U+kg&#46;m3 |
+| unit | other units | kilograms per kilogram | U+kg&#46;kg |
+| unit | other units | kilowatt hours per square meter | U+kWh&#46;m2 |
+| unit | other units | megajoules per square meter | U+MJ&#46;m2 |
+| unit | other units | milligrams per gram | U+mg&#46;g |
+| unit | other units | milligrams per kilogram | U+mg&#46;kg |
+| unit | other units | minutes per degree kelvin | U+min&#46;K |
+| unit | other units | nephelometric turbidity unit | U+NTU |
+| unit | other units | newton seconds | U+Ns |
+| unit | other units | newtons per meter | U+N&#46;m |
+| unit | other units | no units | U+0 |
+| unit | other units | parts per billion | U+ppb |
+| unit | other units | parts per million | U+ppm |
+| unit | other units | per mille | U+perm |
+| unit | other units | per minute | U+1&#46;min |
+| unit | other units | per second | U+1&#46;s |
+| unit | other units | percent obscuration per meter | U+perc&#46;m |
+| unit | other units | percent per second | U+perc&#46;s |
+| unit | other units | percent | U+perc |
+| unit | other units | ph | U+pH |
+| unit | other units | radians | U+rad |
+| unit | other units | revolutions per minute | U+rpm |
+| unit | other units | square meters per newton | U+m2&#46;N |
+| unit | other units | watts per meter per degree kelvin | U+W&#46;mK |
+| unit | other units | watts per square meter degree kelvin | U+W&#46;m2K |
 | unit | power unit |  | U+POW |
-| unit | power unit | Horsepower | U+PS |
-| unit | power unit | Kilowatts | U+kW |
-| unit | power unit | Megawatts | U+MW |
-| unit | power unit | Milliwatts | U+mW |
-| unit | power unit | Watts | U+W |
+| unit | power unit | horsepower | U+PS |
+| unit | power unit | kilowatts | U+kW |
+| unit | power unit | megawatts | U+MW |
+| unit | power unit | milliwatts | U+mW |
+| unit | power unit | watts | U+W |
 | unit | pressure unit |  | U+P |
-| unit | pressure unit | Bars | U+bar |
-| unit | pressure unit | Hectopascals | U+hPa |
-| unit | pressure unit | Kilopascals | U+kPa |
-| unit | pressure unit | Millibars | U+mbar |
-| unit | pressure unit | millimeters-of-water | U+mmWS |
-| unit | pressure unit | Pascals | U+Pa |
+| unit | pressure unit | bars | U+bar |
+| unit | pressure unit | hectopascals | U+hPa |
+| unit | pressure unit | kilopascals | U+kPa |
+| unit | pressure unit | millibars | U+mbar |
+| unit | pressure unit | millimeters of water | U+mmWS |
+| unit | pressure unit | pascals | U+Pa |
 | unit | radiation unit |  | U+RADI |
 | unit | radiation unit | becquerels | U+Bq |
 | unit | radiation unit | gray | U+Gy |
 | unit | radiation unit | kilobecquerels | U+kBq |
 | unit | radiation unit | megabecquerels | U+MBq |
 | unit | radiation unit | microgray | U+uGy |
+| unit | radiation unit | microsieverts per hour | U+uSv&#46;h |
 | unit | radiation unit | microsieverts | U+uSv |
-| unit | radiation unit | microsieverts-per-hour | U+uSv&#46;h |
 | unit | radiation unit | milligray | U+mGy |
 | unit | radiation unit | millisieverts | U+mSv |
 | unit | radiation unit | sieverts | U+Sv |
 | unit | sound unit |  | U+SOU |
-| unit | sound unit | decibels-a | U+dB&#46;a |
+| unit | sound unit | decibels a | U+dB&#46;a |
 | unit | temperature unit |  | U+T |
-| unit | temperature unit | Degrees-Celsius | U+&#46;C |
-| unit | temperature unit | Degrees-Kelvin | U+&#46;K |
-| unit | temperature unit | Delta-Degrees-Kelvin | U+d&#46;K |
-| unit | temperature unit | Kelvins-per-hour | U+K&#46;h |
-| unit | temperature unit | Kelvins-per-minute | U+K&#46;min |
+| unit | temperature unit | degrees celsius | U+&#46;C |
+| unit | temperature unit | degrees kelvin | U+&#46;K |
+| unit | temperature unit | delta degrees kelvin | U+d&#46;K |
+| unit | temperature unit | kelvins per hour | U+K&#46;h |
+| unit | temperature unit | kelvins per minute | U+K&#46;min |
 | unit | time unit |  | U+TIM |
-| unit | time unit | Days | U+d |
-| unit | time unit | Hours | U+h |
-| unit | time unit | Hundredths-seconds | U+hu&#46;s |
-| unit | time unit | Milliseconds | U+ms |
+| unit | time unit | days | U+d |
+| unit | time unit | hours | U+h |
+| unit | time unit | hundredths seconds | U+hu&#46;s |
+| unit | time unit | milliseconds | U+ms |
 | unit | time unit | millisiemens | U+mS |
-| unit | time unit | Minutes | U+min |
-| unit | time unit | Months | U+Mon |
-| unit | time unit | Seconds | U+s |
-| unit | time unit | Siemens | U+S |
-| unit | time unit | Weeks | U+We |
+| unit | time unit | minutes | U+min |
+| unit | time unit | months | U+Mon |
+| unit | time unit | seconds | U+s |
+| unit | time unit | siemens | U+S |
+| unit | time unit | weeks | U+We |
 | unit | torque unit |  | U+TQ |
-| unit | torque unit | Newton-meters | U+Nm |
+| unit | torque unit | newton meters | U+Nm |
 | unit | velocity unit |  | U+VC |
-| unit | velocity unit | Kilometers-per-hour | U+km&#46;h |
-| unit | velocity unit | Meters-per-hour | U+m&#46;h |
-| unit | velocity unit | Meters-per-minute | U+m&#46;min |
-| unit | velocity unit | Meters-per-second | U+m&#46;s |
-| unit | velocity unit | Millimeters-per-minute | U+mm&#46;min |
-| unit | velocity unit | Millimeters-per-second | U+mm&#46;s |
+| unit | velocity unit | kilometers per hour | U+km&#46;h |
+| unit | velocity unit | meters per hour | U+m&#46;h |
+| unit | velocity unit | meters per minute | U+m&#46;min |
+| unit | velocity unit | meters per second | U+m&#46;s |
+| unit | velocity unit | millimeters per minute | U+mm&#46;min |
+| unit | velocity unit | millimeters per second | U+mm&#46;s |
 | unit | volume flow unit |  | U+VF |
-| unit | volume flow unit | Cubic-meters-per-hour | U+m3&#46;h |
-| unit | volume flow unit | Cubic-meters-per-minute | U+m3&#46;min |
-| unit | volume flow unit | Liters-per-hour | U+l&#46;h |
-| unit | volume flow unit | Liters-per-minute | U+l&#46;min |
-| unit | volume flow unit | Liters-per-second | U+l&#46;s |
-| unit | volume flow unit | milliliters-per-second | U+ml&#46;s |
+| unit | volume flow unit | cubic meters per hour | U+m3&#46;h |
+| unit | volume flow unit | cubic meters per minute | U+m3&#46;min |
+| unit | volume flow unit | liters per hour | U+l&#46;h |
+| unit | volume flow unit | liters per minute | U+l&#46;min |
+| unit | volume flow unit | liters per second | U+l&#46;s |
+| unit | volume flow unit | milliliters per second | U+ml&#46;s |
 | unit | volume unit |  | U+VOL |
-| unit | volume unit | Cubic-meters | U+m3 |
-| unit | volume unit | Liters | U+l |
+| unit | volume unit | cubic meters | U+m3 |
+| unit | volume unit | liters | U+l |
 | unit | volume unit | milliliters | U+ml |
-| zone | fire zone |  | Z+Z&#46;FIRE |
-| zone | HVAC zone |  | Z+Z&#46;HVAC |
-| zone | lighting zone |  | Z+Z&#46;LIG |
+| zone | bottom |  | Z+BOT |
+| zone | east |  | Z+EAST |
+| zone | fire zone |  | Z+FIRE |
+| zone | HVAC zone |  | Z+HVAC |
+| zone | inside |  | Z+INSI |
+| zone | left |  | Z+LEF |
+| zone | lighting zone |  | Z+LIG |
+| zone | middle |  | Z+MID |
+| zone | multiple zones |  | Z+MUL |
+| zone | north |  | Z+NORTH |
+| zone | northeast |  | Z+NE |
+| zone | northwest |  | Z+NW |
+| zone | outside |  | Z+OUTS |
+| zone | right |  | Z+RIG |
+| zone | south |  | Z+SOUTH |
+| zone | southeast |  | Z+SE |
+| zone | southwest |  | Z+SW |
+| zone | top |  | Z+TOP |
+| zone | west |  | Z+WEST |
