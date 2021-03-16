@@ -3582,6 +3582,7 @@
 | floor                         | mezzanine                                                       | mezzanine 9                                                                 | MEZ+MEZ.9                      |
 | floor                         | mezzanine                                                       | mezzanine 10                                                                | MEZ+MEZ.10                     |
 | signal type                   | feedback                                                        | remote access                                                               | FB+REM.ACCS                    |
+| system                        | sensor                                                          | multi sensor                                                                | SEN+MUL                        |
 | system                        | concrete core activation                                        |                                                                             | CCA+                           |
 | system                        | combined heat and power                                         |                                                                             | CHP+                           |
 | system                        | district cooling                                                |                                                                             | C.DISTR+                       |

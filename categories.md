@@ -65,3 +65,4 @@
 | medium, controlled            | medium                        |
 | room control device           | control device                |
 | plan type                     |                               |
+| quarter                       |                               |

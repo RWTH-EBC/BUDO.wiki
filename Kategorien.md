@@ -20,7 +20,7 @@
 | Zone                            |                                |
 | Fertigungsinsel/Fertigungslinie |                                |
 | Automationsschwerpunkt          |                                |
-| Wirtschaftseinheit/Kostengruppe |                                |
+| Wirtschaftseinheit              |                                |
 | Land                            |                                |
 | Typ der Netzwerkanbindung       |                                |
 | Netzwerknummer                  |                                |
@@ -66,3 +66,4 @@
 | Medium, geregelt                | Medium                         |
 | Raumsteuerungsgerät             | Steuerungsgerät                |
 | Planart                         |                                |
+| Quartier                        |                                |

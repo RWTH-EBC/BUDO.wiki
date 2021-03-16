@@ -592,6 +592,7 @@
 | sensor                                                  | air quality                                                  | SEN+AQ          |
 | button                                                  | presence                                                     | BT+PRES         |
 | display                                                 | tableau                                                      | DIS+TAB         |
+| sensor                                                  | multi sensor                                                 | SEN+MUL         |
 | concrete core activation                                |                                                              | CCA+            |
 | combined heat and power                                 |                                                              | CHP+            |
 | district cooling                                        |                                                              | C.DISTR+        |

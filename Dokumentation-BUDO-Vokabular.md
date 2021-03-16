@@ -592,6 +592,7 @@
 | Sensor                                                          | Luftqualität                                           | SEN+AQ          |
 | Taster                                                          | Präsenz                                                | BT+PRES         |
 | Anzeige                                                         | Tableau                                                | DIS+TAB         |
+| Sensor                                                          | Multisensor                                            | SEN+MUL         |
 | Betonkerntemperierung                                           |                                                        | CCA+            |
 | Blockheizkraftwerk (BHKW)                                       |                                                        | CHP+            |
 | Fernkälte                                                       |                                                        | C.DISTR+        |
