@@ -2,7 +2,6 @@
 
 ![Image of heat exchanger H03 and all datapoints inside](./Resources/EON_ERC/H03_.Heat_Exchanger_NT_HT.png "Image of heat exchanger H03")
 
-
 | Number | Name (old) | Name (new) | BUDO |
 | --- | --- | --- | --- |
 | 1 | 4120.H03_.DEBMM01_Pumpe WT3 Verteiler | bacnet511-NCE11ERC-FCB-FEC05-4120H03_-DEBMM01_Pumpe-WT3-Verteiler | B+RESP-4120§DISTS+HT-03_HX-3_PU_WS+H+PRIM+IN_STAT-M01_DI§ |

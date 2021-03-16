@@ -1,20 +1,20 @@
 # BUDO schema
 
-The BUDO schema consists of three parts. An free part at the beginning, then a standardized part separated by '§', and finally an free part.
+The BUDO schema consists of three parts. A free part at the beginning, then a standardized part separated by '§', and finally a free part.
 
 Each subdivision of the BUDO schema can be defined within a maximum of three decisions (free categories). All selections outside the free categories can be defined with two decisions.
 
 Each category consists of a name and several specifications, which may or may not be set. In order to enable an integration into building operators specific designations, it is possible to add designations. Designations are especially necessary if, despite carefully selected categories, everything else has been selected in the same way.
 
-A BUDO label is always! unique in a building. Only a shortened spelling allows duplication over several properties of a building operator.
+A BUDO label is **always** unique. If two similar data streams are contained in the same system, the designations should be used so that the BUDO key remains unique.
 
 Where international standards exist for naming the "vocabulary", these are used.
 
-[//]: # (Hier ein Bild von BUDO einfügen)
+![Image of BUDO schema and all of its components](./Resources/Images/BUDO_standard.png "BUDO schema")
 
 ## Free part
 
-The free part is designed so that every building operator and analyst can use his important or existing categories here. The documentation of the free part can be found under xyz in English and under xyz in German.
+The free part is designed so that every building operator and analyst can use his important or existing categories here. The documentation of the free part can be found under this [article](https://github.com/RWTH-EBC/BUDO/wiki/Documentation-free-categories) in English and under this [here](https://github.com/RWTH-EBC/BUDO/wiki/Dokumentation-freie-Kategorien) in German.
 
 The free part includes typical categories from energy management, property operation or building automation. Some categories can also be further subdivided.
 
