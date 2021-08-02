@@ -19,5 +19,6 @@ If a value is selected in a category or specification, the appropriate possible 
 For copying, we recommend that you define a category completely and then copy it. This makes the scripts in the background faster.
 
 ## User defined columns
-In column A and B, you can define old data point label and a description. For new labels, you can use these columns for your own explanation of data streams. If you want to use extra custom column for explanation, you can use colum 
+
+In column A and B, you can define old data point label and a description. For new labels, you can use these columns for your own explanation of data streams. If you want to use extra custom column for explanation, you can use columns BZ++.
 
