@@ -4,763 +4,744 @@
 
 | system Assignment                                       | system Specification                                         | BUDO            |
 |---------------------------------------------------------|--------------------------------------------------------------|-----------------|
-| boiler                                                  | condensing boiler                                            | BOI+COND        |
-| boiler                                                  | solid fuel boiler                                            | BOI+SFUEL       |
-| boiler                                                  | low-temperature boiler                                       | BOI+LT          |
-| chiller                                                 | absorption                                                   | CH+ABSPT        |
-| chiller                                                 | compression                                                  | CH+COMP         |
-| storage                                                 | cold storage                                                 | STO+C           |
-| storage                                                 | combination storage                                          | STO+HDH         |
-| storage                                                 | heat storage                                                 | STO+H           |
-| storage                                                 | hot water                                                    | STO+HW          |
-| distributor                                             | high temperature                                             | DIST+HT         |
-| distributor                                             | chill                                                        | DIST+CH         |
-| distributor                                             | low temperature                                              | DIST+LT         |
-| sub-distributor                                         | high temperature                                             | DIST.SUB+HT     |
-| sub-distributor                                         | chill                                                        | DIST.SUB+CH     |
-| sub-distributor                                         | low temperature                                              | DIST.SUB+LT     |
-| distribution system                                     | high temperature                                             | DISTS+HT        |
-| distribution system                                     | chill                                                        | DISTS+CH        |
-| distribution system                                     | low temperature                                              | DISTS+LT        |
-| sub-distribution system                                 | high temperature                                             | DISTS.SUB+HT    |
-| sub-distribution system                                 | chill                                                        | DISTS.SUB+CH    |
-| sub-distribution system                                 | low temperature                                              | DISTS.SUB+LT    |
-| heat pump                                               | evaporator                                                   | HP+EVAP         |
-| heat pump                                               | compressor                                                   | HP+COMP         |
-| heat pump                                               | condenser                                                    | HP+COND         |
-| valve                                                   | shut-off                                                     | VAL+SHOFF       |
-| valve                                                   | control                                                      | VAL+CTRL        |
-| valve                                                   | changeover                                                   | VAL+CHO         |
-| valve                                                   | distribution                                                 | VAL+DIV         |
-| damper                                                  | shut-off                                                     | DAMP+SHOFF      |
-| damper                                                  | fire safety                                                  | DAMP+FIRE       |
-| damper                                                  | control                                                      | DAMP+CTRL       |
-| damper                                                  | changeover                                                   | DAMP+CHO        |
-| damper                                                  | distribution                                                 | DAMP+DIV        |
-| sensor                                                  | absolute humidity                                            | SEN+HUM.ABS     |
-| sensor                                                  | illuminance                                                  | SEN+LUX         |
-| sensor                                                  | pressure                                                     | SEN+P           |
-| sensor                                                  | pressure difference                                          | SEN+P.DIF       |
-| sensor                                                  | electrical power                                             | SEN+POW.EL      |
-| sensor                                                  | frost protection                                             | SEN+FROS        |
-| sensor                                                  | global radiation                                             | SEN+GL.RADI     |
-| sensor                                                  | heating power                                                | SEN+POW.H       |
-| sensor                                                  | cooling energy                                               | SEN+EN.C        |
-| sensor                                                  | carbon dioxide (CO2)                                         | SEN+CO2         |
-| sensor                                                  | carbon monoxide (CO)                                         | SEN+CO          |
-| sensor                                                  | cooling power                                                | SEN+POW.C       |
-| sensor                                                  | mass flow                                                    | SEN+MF          |
-| sensor                                                  | presence                                                     | SEN+PRES        |
-| sensor                                                  | rain                                                         | SEN+RAIN        |
-| sensor                                                  | relative humidity                                            | SEN+HUM.REL     |
-| sensor                                                  | electrical energy                                            | SEN+EN.EL       |
-| sensor                                                  | temperature                                                  | SEN+T           |
-| sensor                                                  | temperature difference                                       | SEN+T.DIF       |
-| sensor                                                  | volume flow                                                  | SEN+VF          |
-| sensor                                                  | heating energy                                               | SEN+EN.H        |
-| sensor                                                  | wind                                                         | SEN+WIND        |
-| switch                                                  | emergency off                                                | SWI+EMR         |
-| fan                                                     | frequency converter                                          | FAN+FC          |
-| boiler                                                  | gas-fired                                                    | BOI+GF          |
-| boiler                                                  | oil-fired                                                    | BOI+OILF        |
-| construction                                            | surface                                                      | CNST+SURF       |
-| sensor                                                  | motion detector                                              | SEN+MOT         |
-| electrical system                                       | socket                                                       | EL+SOCK         |
-| door                                                    | self closing                                                 | DOR+SLF         |
-| gate                                                    | self closing                                                 | GAT+SLF         |
-| heat exchanger                                          | adiabatic                                                    | HX+ADI          |
-| smoke extraction                                        | natural                                                      | SM.ETA+NAT      |
-| smoke extraction                                        | mechanical                                                   | SM.ETA+MEC      |
-| process system                                          | heat                                                         | PRO+H           |
-| process system                                          | chill                                                        | PRO+CH          |
-| process system                                          | air                                                          | PRO+AIR         |
-| communication, safety and information technology system | emergency                                                    | CSI+EMR         |
-| conveyors                                               | goods elevator                                               | CVY+ELE.GOOD    |
-| conveyors                                               | passenger elevator                                           | CVY+ELE.PAS     |
-| conveyors                                               | file transportation system                                   | CVY+FTS         |
-| conveyors                                               | elevator                                                     | CVY+ELE         |
-| conveyors                                               | inspection system                                            | CVY+INS         |
-| conveyors                                               | moving walkways                                              | CVY+WALK        |
-| conveyors                                               | escalator                                                    | CVY+ESC         |
-| conveyors                                               | external elevator                                            | CVY+ELE.EXT     |
-| conveyors                                               | baggage conveyor system                                      | CVY+BCS         |
-| conveyors                                               | pneumatic delivery system                                    | CVY+PDS         |
-| conveyors                                               | goods transportation facility                                | CVY+GOTF        |
-| sewage, water, gas plant                                | well                                                         | SWG+WEL         |
-| sewage, water, gas plant                                | rainwater retention basin                                    | SWG+RRB         |
-| sewage, water, gas plant                                | cistern system                                               | SWG+CIS         |
-| sewage, water, gas plant                                | sprinkler system                                             | SWG+SPR         |
-| sewage, water, gas plant                                | wall hydrant system                                          | SWG+WHS         |
-| sewage, water, gas plant                                | lifting system                                               | SWG+LIFS        |
-| sewage, water, gas plant                                | water treatment system                                       | SWG+WTRS        |
-| sewage, water, gas plant                                | back-feed system                                             | SWG+BFS         |
-| sewage, water, gas plant                                | neutralisation plant                                         | SWG+NEU         |
-| sewage, water, gas plant                                | pressure booster system                                      | SWG+PBS         |
-| sewage, water, gas plant                                | softening unit                                               | SWG+SOFU        |
-| sewage, water, gas plant                                | reverse osmosis system                                       | SWG+REVO        |
-| sewage, water, gas plant                                | desalination plant                                           | SWG+DESA        |
-| sewage, water, gas plant                                | separator facility                                           | SWG+SEP         |
-| sewage, water, gas plant                                | dispensing installation                                      | SWG+DISPI       |
-| sewage, water, gas plant                                | bathing facility                                             | SWG+BATH        |
-| sewage, water, gas plant                                | overflow monitoring                                          | SWG+OFM         |
-| communication, safety and information technology system | network for the transmission of data, voice, text and images | CSI+LAN         |
-| communication, safety and information technology system | remote control system                                        | CSI+REM         |
-| communication, safety and information technology system | tableau                                                      | CSI+TAB         |
-| communication, safety and information technology system | parking guidance systems                                     | CSI+PGS         |
-| communication, safety and information technology system | telecommunications system                                    | CSI+TEL         |
-| communication, safety and information technology system | call signalling system                                       | CSI+CSS         |
-| communication, safety and information technology system | door intercom and door opener system                         | CSI+DIOS        |
-| communication, safety and information technology system | paging system                                                | CSI+PAG         |
-| communication, safety and information technology system | clock and time recording system                              | CSI+CLOCK       |
-| communication, safety and information technology system | electro-acoustic system, sound systems                       | CSI+ACO         |
-| communication, safety and information technology system | conference and interpreting equipment                        | CSI+CONF        |
-| communication, safety and information technology system | intercom system                                              | CSI+INTS        |
-| communication, safety and information technology system | voice alarm system                                           | CSI+VOICE       |
-| communication, safety and information technology system | intercommunication system                                    | CSI+INT2        |
-| communication, safety and information technology system | television system                                            | CSI+TV          |
-| communication, safety and information technology system | transmitting and receiving antenna system                    | CSI+TRAS        |
-| communication, safety and information technology system | BOS (Germany emergency services) radio system                | CSI+BOS         |
-| communication, safety and information technology system | fire control tableau                                         | CSI+TAB.FIRE    |
-| communication, safety and information technology system | kitchen tableau                                              | CSI+TAB.KIT     |
-| communication, safety and information technology system | voice alarm centre                                           | CSI+VOAC        |
-| communication, safety and information technology system | management and operating equipment                           | CSI+MOS         |
-| communication, safety and information technology system | fire detection system                                        | CSI+FD          |
-| communication, safety and information technology system | carbon monoxide warning system                               | CSI+CO.WARN     |
-| communication, safety and information technology system | burglar alarm system                                         | CSI+BUR.ALA     |
-| communication, safety and information technology system | escape route protection system                               | CSI+ERP         |
-| communication, safety and information technology system | hazard detection system                                      | CSI+HDS         |
-| communication, safety and information technology system | gas warning system                                           | CSI+GAS.WARN    |
-| communication, safety and information technology system | smoke aspiration system                                      | CSI+SAS         |
-| communication, safety and information technology system | room observation system                                      | CSI+ROS         |
-| communication, safety and information technology system | robbery alarm system                                         | CSI+RAS         |
-| communication, safety and information technology system | guard control system                                         | CSI+GCS         |
-| communication, safety and information technology system | emergency call system                                        | CSI+ECS         |
-| communication, safety and information technology system | access control system                                        | CSI+ACCS        |
-| communication, safety and information technology system | alarm system                                                 | CSI+EQ.ALA      |
-| communication, safety and information technology system | central fire detection system                                | CSI+FD.CEN      |
-| communication, safety and information technology system | smoke protection screen                                      | CSI+SM.PTS      |
-| sensor                                                  | smoke detector                                               | SEN+SM          |
-| electrical system                                       | switchgear                                                   | EL+SWIG         |
-| electrical system                                       | transformer                                                  | EL+TRF          |
-| electrical system                                       | medium-voltage system                                        | EL+VS.ME        |
-| electrical system                                       | compensation system                                          | EL+COMPEN       |
-| electrical system                                       | frequency converter system                                   | EL+FCS          |
-| electrical system                                       | general power supply                                         | EL+GPS          |
-| electrical system                                       | safety power supply                                          | EL+SPS          |
-| electrical system                                       | low-voltage system                                           | EL+EQ.LV        |
-| electrical system                                       | uninterruptible power supply                                 | EL+UPS          |
-| electrical system                                       | high-voltage                                                 | EL+HV           |
-| electrical system                                       | load-break switch                                            | EL+LBS          |
-| electrical system                                       | circuit breaker                                              | EL+CIB          |
-| electrical system                                       | coupling switch                                              | EL+COS          |
-| electrical system                                       | network analyser                                             | EL+NA           |
-| lighting                                                | safety                                                       | LI+SAF          |
-| valve                                                   | fire safety                                                  | VAL+FIRE        |
-| evaporator                                              | direct evaporator                                            | EVAP+DIR        |
-| heater (common)                                         | electrical heater                                            | H.CM+EL         |
-| reheater                                                | electric re-heater                                           | H.RE+EL         |
-| preheater                                               | electrical pre-heater                                        | H.PR+EL         |
-| equipment                                               | smoke extraction                                             | EQ+SM.ETA       |
-| damper                                                  | smoke extraction                                             | DAMP+SM.ETA     |
-| fan                                                     | smoke extraction                                             | FAN+SM.ETA      |
-| sensor                                                  | gas quantity                                                 | SEN+GAS         |
-| valve                                                   | drive                                                        | VAL+DRI         |
-| sensor                                                  | leakage                                                      | SEN+LEA         |
-| damper                                                  | motorised                                                    | DAMP+MO         |
-| valve                                                   | motorised                                                    | VAL+MO          |
-| window                                                  | vent                                                         | WIN+VE          |
-| damper                                                  | vent                                                         | DAMP+VE         |
-| fan                                                     | vent                                                         | FAN+VE          |
-| door                                                    | vent                                                         | DOR+VE          |
-| equipment                                               | smoke pressure                                               | EQ+SM.P         |
-| damper                                                  | smoke protection                                             | DAMP+SM.PT      |
-| room automation                                         | system distributor                                           | RA+SD           |
-| room automation                                         | room control unit                                            | RA+RCU          |
-| sensor                                                  | solar radiation                                              | SEN+SOL.RADI    |
-| monitor                                                 | flux                                                         | MON+FLU         |
-| air handling unit                                       | partial air-conditioning system                              | AHU+PART        |
+| UV filter                                               |                                                              | UV.FIL+         |
+| absorber                                                |                                                              | ABSB+           |
+| active chilled beams                                    |                                                              | ACB+            |
+| active chilled beams                                    | cool                                                         | ACB+C           |
+| active chilled beams                                    | heat                                                         | ACB+H           |
+| actuator                                                |                                                              | ACTR+           |
+| adiabatic cooling                                       |                                                              | C.ADI+          |
+| aftercooler                                             |                                                              | C.AF+           |
+| air handling unit                                       |                                                              | AHU+            |
 | air handling unit                                       | air curtain system                                           | AHU+CURT        |
-| volume flow controller                                  | variable                                                     | CTRL.VF+VR      |
-| heater (common)                                         | water heater                                                 | H.CM+WS         |
-| monitor                                                 | low-water                                                    | MON+LW          |
-| reheater                                                | water re-heater                                              | H.RE+WS         |
-| preheater                                               | water pre-heater                                             | H.PR+WS         |
-| sensor                                                  | water quantity                                               | SEN+WS          |
-| heater (common)                                         | electrical air heater                                        | H.CM+AIR.EL     |
-| heater (common)                                         | water air heater                                             | H.CM+AIR.WS     |
-| sensor                                                  | wind force                                                   | SEN+WIND.FOR    |
-| sensor                                                  | total volatile organic compounds                             | SEN+TVOC        |
-| equipment                                               | outdoor facility                                             | EQ+ODF          |
-| equipment                                               | kitchen technology system                                    | EQ+KIT          |
-| limiter                                                 | safety temperature                                           | LIM+SAF.T       |
-| monitor                                                 | safety temperature                                           | MON+SAF.T       |
-| monitor                                                 | frost protection                                             | MON+FROS        |
-| monitor                                                 | dew point                                                    | MON+DEW         |
-| switch                                                  | equipment switch                                             | SWI+SWI.EQ      |
-| building automation                                     | setpoint adjuster                                            | BA+SP.ADJ       |
-| building automation                                     | setpoint adjustment, mechanical                              | BA+SP.ADJ.MEC   |
-| monitor                                                 | condensation                                                 | MON+COND        |
-| monitor                                                 | pressure                                                     | MON+P           |
-| index circuit sensor                                    | pressure difference                                          | INDC+P.DIF      |
-| index circuit sensor                                    | temperature                                                  | INDC+T          |
-| limiter                                                 | pressure                                                     | LIM+P           |
-| sensor                                                  | light colour                                                 | SEN+LI.COLO     |
-| sensor                                                  | steam quantity                                               | SEN+STE         |
-| sunlight protection                                     | blackout                                                     | SUN+BLA         |
-| sunlight protection                                     | roller shutters                                              | SUN+ROL         |
-| sunlight protection                                     | awning                                                       | SUN+AWN         |
-| sunlight protection                                     | blind                                                        | SUN+BLI         |
-| building automation                                     | automation station equipment                                 | BA+ASE          |
-| building automation                                     | bus line coupler                                             | BA+BLC          |
-| building automation                                     | data interface unit                                          | BA+DIU          |
-| building automation                                     | management and operating equipment                           | BA+MOS          |
-| sensor                                                  | wind speed                                                   | SEN+WIND.SPE    |
-| sensor                                                  | wind direction                                               | SEN+WIND.DRCN   |
-| sensor                                                  | velocity                                                     | SEN+VC          |
-| sensor                                                  | electrical reactive power                                    | SEN+POW.EL.REA  |
-| sensor                                                  | apparent electrical power                                    | SEN+POW.EL.AP   |
-| sensor                                                  | electric voltage                                             | SEN+V           |
-| sensor                                                  | electrical contact                                           | SEN+COTC.EL     |
-| sensor                                                  | degree of closure                                            | SEN+DEG.CLOS    |
-| sensor                                                  | degree of opening                                            | SEN+DEG.OP      |
-| sensor                                                  | frequency                                                    | SEN+FQ          |
-| sensor                                                  | energy                                                       | SEN+EN          |
-| sensor                                                  | enthalpy                                                     | SEN+ENTA        |
-| sensor                                                  | power factor                                                 | SEN+PF          |
-| air handling unit                                       | rooftop unit                                                 | AHU+RTU         |
-| air handling unit                                       | terminal unit                                                | AHU+TU          |
 | air handling unit                                       | fan coil unit                                                | AHU+FCU         |
+| air handling unit                                       | full air-conditioning system                                 | AHU+FULL        |
+| air handling unit                                       | partial air-conditioning system                              | AHU+PART        |
+| air handling unit                                       | rooftop unit                                                 | AHU+RTU         |
+| air handling unit                                       | room air conditioner                                         | AHU+R.AC        |
+| air handling unit                                       | terminal unit                                                | AHU+TU          |
 | air handling unit                                       | variable air volume box                                      | AHU+VAV         |
+| battery                                                 |                                                              | BAT+            |
+| blind                                                   |                                                              | BLI+            |
+| boiler                                                  |                                                              | BOI+            |
+| boiler                                                  | condensing boiler                                            | BOI+COND        |
+| boiler                                                  | gas-fired                                                    | BOI+GF          |
+| boiler                                                  | low-temperature boiler                                       | BOI+LT          |
+| boiler                                                  | oil-fired                                                    | BOI+OILF        |
+| boiler                                                  | solid fuel boiler                                            | BOI+SFUEL       |
+| box                                                     |                                                              | BOX+            |
 | box                                                     | cold box                                                     | BOX+C           |
 | box                                                     | environment box                                              | BOX+ENV         |
+| box                                                     | fan powered box                                              | BOX+FAN         |
 | box                                                     | hot box                                                      | BOX+H           |
+| building automation                                     |                                                              | BA+             |
+| building automation                                     | adaptive tuning                                              | BA+ADAP         |
+| building automation                                     | automation station equipment                                 | BA+ASE          |
+| building automation                                     | bus line coupler                                             | BA+BLC          |
+| building automation                                     | coordinator                                                  | BA+COO          |
+| building automation                                     | data interface unit                                          | BA+DIU          |
+| building automation                                     | management and operating equipment                           | BA+MOS          |
+| building automation                                     | operation delayer                                            | BA+OPR.DEL      |
+| building automation                                     | optimizer                                                    | BA+OPTI         |
+| building automation                                     | setpoint adjuster                                            | BA+SP.ADJ       |
+| building automation                                     | setpoint adjustment, mechanical                              | BA+SP.MEC       |
+| building automation                                     | start-up and operation delayer                               | BA+STUP.DEL     |
+| building automation system                              |                                                              | BAS+            |
+| building management system                              |                                                              | BMS+            |
+| burner                                                  |                                                              | BURN+           |
+| button                                                  |                                                              | BT+             |
+| button                                                  | presence                                                     | BT+PRES         |
+| button                                                  | reset                                                        | BT+RST          |
+| ceiling cooling                                         |                                                              | CLG.C+          |
+| ceiling heating                                         |                                                              | CLG.H+          |
+| ceiling heating and cooling                             |                                                              | CLG.HC+         |
+| ceiling radiator panel                                  |                                                              | CLG.RAD+        |
+| ceiling swirl diffuser                                  |                                                              | CLG.SWD+        |
+| ceiling ventilator                                      |                                                              | CLG.FAN+        |
+| chiller                                                 |                                                              | CH+             |
+| chiller                                                 | absorption                                                   | CH+ABSPT        |
+| chiller                                                 | adsorption                                                   | CH+ADS          |
 | chiller                                                 | centrifugal                                                  | CH+CENF         |
+| chiller                                                 | compression                                                  | CH+COMP         |
+| chiller                                                 | desorption                                                   | CH+DES          |
+| chiller                                                 | diffusion absorption chiller                                 | CH+DIFFU        |
+| chiller                                                 | sorption                                                     | CH+SPT          |
+| chiller                                                 | thermoelectric                                               | CH+THEL         |
+| circle                                                  |                                                              | CRC+            |
+| circle                                                  | cool                                                         | CRC+C           |
+| circle                                                  | heat/hot                                                     | CRC+H           |
+| circle                                                  | mix                                                          | CRC+MIX         |
+| circulatory system                                      |                                                              | HRC.CRC+        |
+| circulatory system                                      | cool                                                         | HRC.CRC+C       |
+| circulatory system                                      | heat/hot                                                     | HRC.CRC+H       |
+| circulatory system                                      | mix                                                          | HRC.CRC+MIX     |
+| clean steam generation                                  |                                                              | GEN.EMR+        |
+| cold water generation                                   |                                                              | C.WG+           |
+| combined heat and power                                 |                                                              | CHP+            |
+| communication, safety and information technology system |                                                              | CSI+            |
+| communication, safety and information technology system | BOS (Germany emergency services) radio system                | CSI+BOS         |
+| communication, safety and information technology system | access control system                                        | CSI+ACCS        |
+| communication, safety and information technology system | alarm system                                                 | CSI+EQ.ALA      |
+| communication, safety and information technology system | burglar alarm system                                         | CSI+BUR.ALA     |
+| communication, safety and information technology system | call signalling system                                       | CSI+CSS         |
+| communication, safety and information technology system | carbon monoxide warning system                               | CSI+CO.WARN     |
+| communication, safety and information technology system | central fire detection system                                | CSI+FD.CEN      |
+| communication, safety and information technology system | clock and time recording system                              | CSI+CLOCK       |
+| communication, safety and information technology system | conference and interpreting equipment                        | CSI+CONF        |
+| communication, safety and information technology system | door intercom and door opener system                         | CSI+DIOS        |
+| communication, safety and information technology system | electro-acoustic system, sound systems                       | CSI+ACO         |
+| communication, safety and information technology system | emergency                                                    | CSI+EMR         |
+| communication, safety and information technology system | emergency call system                                        | CSI+ECS         |
+| communication, safety and information technology system | escape route protection system                               | CSI+ERP         |
+| communication, safety and information technology system | fire control tableau                                         | CSI+TAB.FIRE    |
+| communication, safety and information technology system | fire detection system                                        | CSI+FD          |
+| communication, safety and information technology system | gas warning system                                           | CSI+GAS.WARN    |
+| communication, safety and information technology system | guard control system                                         | CSI+GCS         |
+| communication, safety and information technology system | hazard detection system                                      | CSI+HDS         |
+| communication, safety and information technology system | intercom system                                              | CSI+INTS        |
+| communication, safety and information technology system | intercommunication system                                    | CSI+INT2        |
+| communication, safety and information technology system | kitchen tableau                                              | CSI+TAB.KIT     |
+| communication, safety and information technology system | management and operating equipment                           | CSI+MOS         |
+| communication, safety and information technology system | network for the transmission of data, voice, text and images | CSI+LAN         |
+| communication, safety and information technology system | paging system                                                | CSI+PAG         |
+| communication, safety and information technology system | parking guidance systems                                     | CSI+PGS         |
+| communication, safety and information technology system | remote control system                                        | CSI+REM         |
+| communication, safety and information technology system | robbery alarm system                                         | CSI+RAS         |
+| communication, safety and information technology system | room observation system                                      | CSI+ROS         |
+| communication, safety and information technology system | smoke aspiration system                                      | CSI+SAS         |
+| communication, safety and information technology system | smoke protection screen                                      | CSI+SM.PTS      |
+| communication, safety and information technology system | tableau                                                      | CSI+TAB         |
+| communication, safety and information technology system | telecommunications system                                    | CSI+TEL         |
+| communication, safety and information technology system | television system                                            | CSI+TV          |
+| communication, safety and information technology system | transmitting and receiving antenna system                    | CSI+TRAS        |
+| communication, safety and information technology system | trunk                                                        | CSI+TRNK        |
+| communication, safety and information technology system | voice alarm centre                                           | CSI+VOAC        |
+| communication, safety and information technology system | voice alarm system                                           | CSI+VOICE       |
+| compressor                                              |                                                              | COMP+           |
+| concrete core activation                                |                                                              | CCA+            |
+| condenser                                               |                                                              | COND+           |
+| conditioning cabinet                                    |                                                              | CND.CBN+        |
+| construction                                            |                                                              | CNST+           |
+| construction                                            | surface                                                      | CNST+SURF       |
+| control cabinet                                         |                                                              | CC+             |
+| control unit                                            |                                                              | CU+             |
+| convection heater                                       |                                                              | CONV.H+         |
+| convection heater                                       | trench heater                                                | CONV.H+TRE      |
+| conveyors                                               |                                                              | CVY+            |
+| conveyors                                               | baggage conveyor system                                      | CVY+BCS         |
+| conveyors                                               | elevator                                                     | CVY+ELE         |
+| conveyors                                               | escalator                                                    | CVY+ESC         |
+| conveyors                                               | external elevator                                            | CVY+ELE.EXT     |
+| conveyors                                               | file transportation system                                   | CVY+FTS         |
+| conveyors                                               | goods elevator                                               | CVY+ELE.GOOD    |
+| conveyors                                               | goods transportation facility                                | CVY+GOTF        |
+| conveyors                                               | inspection system                                            | CVY+INS         |
+| conveyors                                               | moving walkways                                              | CVY+WALK        |
+| conveyors                                               | passenger elevator                                           | CVY+ELE.PAS     |
+| conveyors                                               | pneumatic delivery system                                    | CVY+PDS         |
+| cooler                                                  |                                                              | C+              |
+| cooler                                                  | air cooler                                                   | C+AIR           |
+| cooler                                                  | gas cooler                                                   | C+C.GAS         |
+| cooler                                                  | glycol                                                       | C+GLY           |
+| cooling coil                                            |                                                              | COIL.C+         |
+| cooling exchanger                                       |                                                              | CX+             |
+| cooling tower                                           |                                                              | C.TOW+          |
+| damper                                                  |                                                              | DAMP+           |
+| damper                                                  | changeover                                                   | DAMP+CHO        |
+| damper                                                  | control                                                      | DAMP+CTRL       |
+| damper                                                  | distribution                                                 | DAMP+DIV        |
+| damper                                                  | fire safety                                                  | DAMP+FIRE       |
+| damper                                                  | mix                                                          | DAMP+MIX        |
+| damper                                                  | motorised                                                    | DAMP+MO         |
+| damper                                                  | shut-off                                                     | DAMP+SHOFF      |
+| damper                                                  | smoke extraction                                             | DAMP+SM.ETA     |
+| damper                                                  | smoke protection                                             | DAMP+SM.PT      |
+| damper                                                  | suction                                                      | DAMP+SUC        |
+| damper                                                  | vent                                                         | DAMP+VE         |
+| demand                                                  |                                                              | DEM+            |
+| demand                                                  | compressed air                                               | DEM+COMP        |
+| demand                                                  | cooling                                                      | DEM+C           |
+| demand                                                  | electrical                                                   | DEM+EL          |
+| demand                                                  | fuel oil                                                     | DEM+FUEL        |
+| demand                                                  | gas                                                          | DEM+GAS         |
+| demand                                                  | heating                                                      | DEM+H           |
+| demand                                                  | heating/cooling                                              | DEM+HC          |
+| demand                                                  | humidify                                                     | DEM+HUM         |
+| demand                                                  | steam                                                        | DEM+STE         |
+| demand                                                  | water                                                        | DEM+WS          |
+| desorber                                                |                                                              | DESB+           |
+| device                                                  |                                                              | D+              |
+| direct digital control                                  |                                                              | DDC+            |
+| direct digital control                                  | fieldbus module                                              | DDC+FBM         |
+| display                                                 |                                                              | DIS+            |
+| display                                                 | button                                                       | DIS+BT          |
+| display                                                 | lamp                                                         | DIS+LMP         |
+| display                                                 | on                                                           | DIS+ON          |
+| display                                                 | tableau                                                      | DIS+TAB         |
+| distribution system                                     |                                                              | DISTS+          |
+| distribution system                                     | chill                                                        | DISTS+CH        |
+| distribution system                                     | cooling                                                      | DISTS+C         |
+| distribution system                                     | heat                                                         | DISTS+H         |
+| distribution system                                     | heating/cooling                                              | DISTS+HC        |
+| distribution system                                     | high temperature                                             | DISTS+HT        |
+| distribution system                                     | low temperature                                              | DISTS+LT        |
+| distributor                                             |                                                              | DIST+           |
+| distributor                                             | chill                                                        | DIST+CH         |
+| distributor                                             | cooling                                                      | DIST+C          |
+| distributor                                             | heat                                                         | DIST+H          |
+| distributor                                             | heating/cooling                                              | DIST+HC         |
+| distributor                                             | high temperature                                             | DIST+HT         |
+| distributor                                             | low temperature                                              | DIST+LT         |
+| district cooling                                        |                                                              | C.DISTR+        |
+| district heating                                        |                                                              | H.DISTR+        |
+| door                                                    |                                                              | DOR+            |
+| door                                                    | self closing                                                 | DOR+SLF         |
+| door                                                    | vent                                                         | DOR+VE          |
+| drive                                                   |                                                              | DRI+            |
+| duct                                                    |                                                              | DCT+            |
+| electric heating                                        |                                                              | H.EL+           |
+| electrical system                                       |                                                              | EL+             |
+| electrical system                                       | circuit breaker                                              | EL+CIB          |
+| electrical system                                       | compensation system                                          | EL+COMPEN       |
+| electrical system                                       | coupling switch                                              | EL+COS          |
+| electrical system                                       | frequency converter system                                   | EL+FCS          |
+| electrical system                                       | general power supply                                         | EL+GPS          |
+| electrical system                                       | high-voltage                                                 | EL+HV           |
+| electrical system                                       | load-break switch                                            | EL+LBS          |
+| electrical system                                       | low-voltage system                                           | EL+EQ.LV        |
+| electrical system                                       | medium-voltage system                                        | EL+VS.ME        |
+| electrical system                                       | network analyser                                             | EL+NA           |
+| electrical system                                       | overvoltage protection                                       | EL+OVP          |
 | electrical system                                       | plug strip                                                   | EL+PLS          |
-| fan                                                     | standby fan                                                  | FAN+STB         |
+| electrical system                                       | power contactor                                              | EL+POW.CNCT     |
+| electrical system                                       | power to heat system                                         | EL+P2H          |
+| electrical system                                       | safety power supply                                          | EL+SPS          |
+| electrical system                                       | socket                                                       | EL+SOCK         |
+| electrical system                                       | switchgear                                                   | EL+SWIG         |
+| electrical system                                       | transformer                                                  | EL+TRF          |
+| electrical system                                       | uninterruptible power supply                                 | EL+UPS          |
+| emergency power generator unit                          |                                                              | CLEAN.GEN+      |
+| emissions system                                        |                                                              | EMIS+           |
+| energy conversion                                       |                                                              | EN.CON+         |
+| energy conversion                                       | chill                                                        | EN.CON+CH       |
+| energy conversion                                       | electrical                                                   | EN.CON+EL       |
+| energy conversion                                       | heat                                                         | EN.CON+H        |
+| equipment                                               |                                                              | EQ+             |
+| equipment                                               | kitchen technology system                                    | EQ+KIT          |
+| equipment                                               | outdoor facility                                             | EQ+ODF          |
+| equipment                                               | smoke extraction                                             | EQ+SM.ETA       |
+| equipment                                               | smoke pressure                                               | EQ+SM.P         |
+| evaporator                                              |                                                              | EVAP+           |
+| evaporator                                              | direct evaporator                                            | EVAP+DIR        |
+| exhaust hood                                            |                                                              | EXH+            |
+| facade                                                  |                                                              | FAC+            |
+| facade ventilation unit                                 |                                                              | FVU+            |
+| fan                                                     |                                                              | FAN+            |
 | fan                                                     | booster fan                                                  | FAN+BOO         |
-| lighting                                                | luminaire                                                    | LI+LUM          |
-| lighting                                                | luminaire driver                                             | LI+DRIV         |
-| usage-specific and process-engineering plant            | fume hood                                                    | USAS+FUME.HOO   |
-| switch                                                  | dimmer                                                       | SWI+DIM         |
-| switch                                                  | touch panel                                                  | SWI+PAN.TOU     |
-| storage                                                 | energy storage                                               | STO+EN          |
+| fan                                                     | frequency converter                                          | FAN+FC          |
+| fan                                                     | smoke extraction                                             | FAN+SM.ETA      |
+| fan                                                     | standby fan                                                  | FAN+STB         |
+| fan                                                     | vent                                                         | FAN+VE          |
+| façade heating                                          |                                                              | FAC.H+          |
+| feeder line                                             |                                                              | FEL+            |
+| free cooling                                            |                                                              | C.FREE+         |
+| freezer                                                 |                                                              | FRE+            |
+| fuel supply                                             |                                                              | FUEL.SUP+       |
+| furniture                                               |                                                              | FUR+            |
+| gas                                                     |                                                              | GAS+            |
+| gas cooler                                              |                                                              | C.GAS+          |
+| gate                                                    |                                                              | GAT+            |
+| gate                                                    | self closing                                                 | GAT+SLF         |
+| generator                                               |                                                              | GEN+            |
+| geothermal field                                        |                                                              | GTF+            |
+| geothermal probe                                        |                                                              | GT.PROB+        |
+| glycol protector                                        |                                                              | PT.GLY+         |
+| heat exchanger                                          |                                                              | HX+             |
+| heat exchanger                                          | adiabatic                                                    | HX+ADI          |
 | heat exchanger                                          | economizer                                                   | HX+ECO          |
 | heat exchanger                                          | heat wheel                                                   | HX+WHE          |
-| sensor                                                  | PM10 Level                                                   | SEN+PM10        |
-| sensor                                                  | PM25 Level                                                   | SEN+PM25        |
-| sensor                                                  | active power                                                 | SEN+POW.ACT     |
-| sensor                                                  | capacity sensor                                              | SEN+CAP         |
-| sensor                                                  | conductivity sensor                                          | SEN+CONDC       |
-| sensor                                                  | electric current                                             | SEN+EL.CUR      |
-| sensor                                                  | current angle                                                | SEN+CUR.AN      |
-| sensor                                                  | current imbalance                                            | SEN+CUR.IMB     |
-| sensor                                                  | current magnitude                                            | SEN+CUR.MAG     |
-| sensor                                                  | total harmonic current distortion                            | SEN+THDC        |
-| sensor                                                  | daytime                                                      | SEN+DYT         |
-| sensor                                                  | direction                                                    | SEN+DRCN        |
-| sensor                                                  | grains sensor                                                | SEN+GRAIN       |
-| sensor                                                  | luminous flux                                                | SEN+LI.FLU      |
-| sensor                                                  | luminous intensity                                           | SEN+LI.INT      |
-| sensor                                                  | complex power                                                | SEN+POW.CMX     |
-| sensor                                                  | precipitation                                                | SEN+PREC        |
-| sensor                                                  | atmospheric pressure                                         | SEN+P.ATM       |
-| sensor                                                  | static pressure                                              | SEN+P.STC       |
-| sensor                                                  | dry bulb temperature                                         | SEN+T.DRYB      |
-| sensor                                                  | operative temperature                                        | SEN+T.OPR       |
-| sensor                                                  | radiant temperature                                          | SEN+T.RADI      |
-| sensor                                                  | wet bulb temperature                                         | SEN+T.WETB      |
-| sensor                                                  | voltage angle                                                | SEN+V.AN        |
-| sensor                                                  | voltage imbalance                                            | SEN+V.IMB       |
-| sensor                                                  | voltage magnitude                                            | SEN+V.MAG       |
-| sensor                                                  | solar irradiance                                             | SEN+SOL.IRR     |
-| sensor                                                  | irradiance                                                   | SEN+IRR         |
-| sensor                                                  | direct normal irradiance                                     | SEN+DNI         |
-| sensor                                                  | global tilted irradiance                                     | SEN+GTI         |
-| sensor                                                  | diffuse irradiance                                           | SEN+IRR.DIFU    |
-| sensor                                                  | global horizontal irradiance                                 | SEN+GHI         |
-| chiller                                                 | sorption                                                     | CH+SPT          |
-| air handling unit                                       | full air-conditioning system                                 | AHU+FULL        |
-| usage-specific and process-engineering plant            | media supply system                                          | USAS+MED.SUP    |
-| usage-specific and process-engineering plant            | medical technical plant                                      | USAS+MEDI       |
-| usage-specific and process-engineering plant            | medical gas supply                                           | USAS+MEDI.GAS   |
-| usage-specific and process-engineering plant            | fume cupboard                                                | USAS+FUME.CUP   |
-| usage-specific and process-engineering plant            | compressed air supply                                        | USAS+COMP       |
-| usage-specific and process-engineering plant            | pressure control                                             | USAS+P.CTRL     |
-| usage-specific and process-engineering plant            | disposal facility                                            | USAS+DISPO      |
-| usage-specific and process-engineering plant            | waste disposal                                               | USAS+WAST       |
-| usage-specific and process-engineering plant            | vacuum equipment                                             | USAS+EQ.VAC     |
-| usage-specific and process-engineering plant            | vacuum cleaning                                              | USAS+VAC.CLN    |
-| usage-specific and process-engineering plant            | laboratory equipment                                         | USAS+LAB        |
-| usage-specific and process-engineering plant            | gas extinguishing system                                     | USAS+EXTI.GAS   |
-| usage-specific and process-engineering plant            | extinguishing system                                         | USAS+EXTI       |
-| usage-specific and process-engineering plant            | mist-extinguishing system                                    | USAS+EXTI.MIS   |
-| usage-specific and process-engineering plant            | fire extinguisher                                            | USAS+EXTI.FIRE  |
-| usage-specific and process-engineering plant            | NOx system                                                   | USAS+NOX        |
-| usage-specific and process-engineering plant            | technical gas supply                                         | USAS+TEC.GAS    |
-| usage-specific and process-engineering plant            | cleaning system                                              | USAS+CLN        |
-| usage-specific and process-engineering plant            | laundry system                                               | USAS+LAU        |
-| usage-specific and process-engineering plant            | disinfection unit                                            | USAS+DISI       |
-| usage-specific and process-engineering plant            | sterilisation system                                         | USAS+STER       |
-| sensor                                                  | acceleration                                                 | SEN+ACC         |
-| sensor                                                  | currency                                                     | SEN+CURR        |
-| sensor                                                  | density                                                      | SEN+DEN         |
-| sensor                                                  | entrophy                                                     | SEN+ENTO        |
-| sensor                                                  | force                                                        | SEN+FOR         |
-| sensor                                                  | humidity                                                     | SEN+HUM         |
-| sensor                                                  | length                                                       | SEN+LEN         |
-| sensor                                                  | mass                                                         | SEN+M           |
-| sensor                                                  | power                                                        | SEN+POW         |
-| sensor                                                  | radiation                                                    | SEN+RADI        |
-| sensor                                                  | sound                                                        | SEN+SOU         |
-| sensor                                                  | time                                                         | SEN+TIM         |
-| sensor                                                  | torque                                                       | SEN+TQ          |
-| sensor                                                  | area                                                         | SEN+AR          |
-| sensor                                                  | volume                                                       | SEN+VOL         |
-| sensor                                                  | operating time                                               | SEN+OPR.TIM     |
-| sensor                                                  | degree day number                                            | SEN+DDN         |
-| switch                                                  | repair switch                                                | SWI+REP         |
-| sensor                                                  | rotation speed                                               | SEN+NROT        |
-| sensor                                                  | delivery head                                                | SEN+DELH        |
-| sensor                                                  | position                                                     | SEN+POS         |
-| sensor                                                  | red light intensity                                          | SEN+LI.INT.RED  |
-| sensor                                                  | green light intensity                                        | SEN+LI.INT.GRE  |
-| sensor                                                  | blue light intensity                                         | SEN+LI.INT.BLU  |
-| sensor                                                  | angle position                                               | SEN+POS.AN      |
-| sensor                                                  | shading position                                             | SEN+POS.SHA     |
-| sensor                                                  | movement command                                             | SEN+COM.MOV     |
-| sensor                                                  | filling level                                                | SEN+LEV.FILL    |
-| sensor                                                  | heating/cooling power                                        | SEN+POW.HC      |
-| sensor                                                  | mode                                                         | SEN+MOD         |
-| direct digital control                                  | fieldbus module                                              | DDC+FBM         |
-| cooler                                                  | glycol                                                       | C+GLY           |
-| limiter                                                 | heating power                                                | LIM+POW.H       |
-| limiter                                                 | cooling power                                                | LIM+POW.C       |
-| damper                                                  | suction                                                      | DAMP+SUC        |
-| monitor                                                 | runtime monitoring                                           | MON+RUN         |
-| humidifier                                              | steam humidifier                                             | HUM+STE         |
-| building automation                                     | start-up and operation delayer                               | BA+STUP.DEL     |
-| building automation                                     | operation delayer                                            | BA+OPR.DEL      |
-| heat exchanger                                          | recuperator                                                  | HX+REC          |
-| chiller                                                 | desorption                                                   | CH+DES          |
-| chiller                                                 | adsorption                                                   | CH+ADS          |
-| smoke extraction                                        | cold smoke extraction                                        | SM.ETA+SM.ETA.C |
-| sensor                                                  | sunshine                                                     | SEN+SUNS        |
-| sensor                                                  | cloudiness                                                   | SEN+CLOUD       |
-| sensor                                                  | quantity                                                     | SEN+QUA         |
-| volume flow controller                                  | constant                                                     | CTRL.VF+CONS    |
-| convection heater                                       | trench heater                                                | CONV+TRE        |
-| sensor                                                  | counter                                                      | SEN+CN          |
-| switch                                                  | smoke extraction                                             | SWI+SM.ETA      |
-| electrical system                                       | overvoltage protection                                       | EL+OVP          |
-| monitor                                                 | electric voltage                                             | MON+V           |
-| monitor                                                 | safety                                                       | MON+SAF         |
-| sensor                                                  | energy level                                                 | SEN+LEV.EN      |
-| sensor                                                  | height                                                       | SEN+HEI         |
-| sensor                                                  | duration                                                     | SEN+DUR         |
-| valve                                                   | three-way valve                                              | VAL+TWV         |
-| monitor                                                 | phase monitor                                                | MON+PHA         |
-| switch                                                  | main                                                         | SWI+MN          |
-| weather station                                         | International Civil Aviation Organization                    | WST+ICAO        |
-| weather station                                         | Federal Aviation Administration                              | WST+FAA         |
-| weather station                                         | World Meteorological Organization                            | WST+WMO         |
-| weather station                                         | Weather Bureau Army Navy                                     | WST+WBAN        |
-| weather station                                         | national ID                                                  | WST+NID         |
-| weather station                                         | German Meteorological Service                                | WST+DWD         |
-| valve                                                   | expansion                                                    | VAL+EXPN        |
-| sensor                                                  | anti-freezing function                                       | SEN+AFF         |
-| monitor                                                 | anti-freezing function                                       | MON+AFF         |
-| electrical system                                       | power contactor                                              | EL+POW.CNCT     |
-| pump                                                    | dp variable                                                  | PU+DPV          |
-| pump                                                    | dp constant                                                  | PU+DPC          |
-| valve                                                   | mix                                                          | VAL+MIX         |
-| damper                                                  | mix                                                          | DAMP+MIX        |
-| chiller                                                 | diffusion absorption chiller                                 | CH+DIFFU.ABSPT  |
-| chiller                                                 | thermoelectric                                               | CH+THEL         |
-| meter                                                   | electrical                                                   | MET+EL          |
-| meter                                                   | heat                                                         | MET+H           |
-| meter                                                   | water                                                        | MET+WS          |
-| meter                                                   | steam                                                        | MET+STE         |
-| meter                                                   | gas                                                          | MET+GAS         |
-| electrical system                                       | power to heat system                                         | EL+P2H          |
-| sensor                                                  | partition wall                                               | SEN+PAW         |
-| sensor                                                  | window                                                       | SEN+WIN         |
-| active chilled beams                                    | heat                                                         | ACB+H           |
-| active chilled beams                                    | cool                                                         | ACB+C           |
-| valve                                                   | throttle valve                                               | VAL+THR         |
-| display                                                 | on                                                           | DIS+ON          |
-| room automation                                         | tableau                                                      | RA+TAB          |
-| limiter                                                 | power                                                        | LIM+POW         |
-| cooler                                                  | gas cooler                                                   | C+C.GAS         |
-| cooler                                                  | air cooler                                                   | C+AIR           |
-| switch                                                  | thermal triggering                                           | SWI+THET        |
 | heat exchanger                                          | plate heat exchanger                                         | HX+PLT          |
+| heat exchanger                                          | recuperator                                                  | HX+REC          |
+| heat pump                                               |                                                              | HP+             |
+| heat pump                                               | compressor                                                   | HP+COMP         |
+| heat pump                                               | condenser                                                    | HP+COND         |
+| heat pump                                               | evaporator                                                   | HP+EVAP         |
+| heat recovery                                           |                                                              | HRC+            |
+| heat recovery system                                    |                                                              | HRCS+           |
 | heat recovery system                                    | circuit compound system                                      | HRCS+CICS       |
-| variable frequency drive                                | bypass                                                       | VFD+BYP         |
+| heater (common)                                         |                                                              | H.CM+           |
+| heater (common)                                         | electrical air heater                                        | H.CM+AIR.EL     |
+| heater (common)                                         | electrical heater                                            | H.CM+EL         |
+| heater (common)                                         | water air heater                                             | H.CM+AIR.WS     |
+| heater (common)                                         | water heater                                                 | H.CM+WS         |
+| heating                                                 |                                                              | H+              |
+| heating and cooling coil                                |                                                              | COIL.HC+        |
+| heating circulation                                     |                                                              | H.CRC+          |
+| heating coil                                            |                                                              | COIL.H+         |
+| humidifier                                              |                                                              | HUM+            |
 | humidifier                                              | air washer                                                   | HUM+AIR.WASH    |
 | humidifier                                              | cold steam humidifier                                        | HUM+STE.C       |
 | humidifier                                              | electric steam humidifier                                    | HUM+STE.EL      |
+| humidifier                                              | steam humidifier                                             | HUM+STE         |
 | humidifier                                              | ultrasonic humidifier                                        | HUM+ULT         |
-| room automation                                         | room demand controller                                       | RA+DEM          |
-| distribution system                                     | heat                                                         | DISTS+H         |
-| distributor                                             | heat                                                         | DIST+H          |
-| sub-distribution system                                 | heat                                                         | DISTS.SUB+H     |
-| sub-distributor                                         | heat                                                         | DIST.SUB+H      |
-| circle                                                  | mix                                                          | CIR+MIX         |
-| circulatory system                                      | mix                                                          | HRC.CRC+MIX     |
-| sensor                                                  | load                                                         | SEN+LOA         |
-| sewage, water, gas plant                                | water basin                                                  | SWG+BASI        |
-| box                                                     | fan powered box                                              | BOX+FAN         |
-| communication, safety and information technology system | trunk                                                        | CSI+TRNK        |
-| switch                                                  | heating/cooling switchover                                   | SWI+H.C         |
-| media supply                                            | fuel supply                                                  | SUP+FUEL.SUP    |
-| media supply                                            | cold water supply                                            | SUP+WS.C        |
-| media supply                                            | water supply                                                 | SUP+WS          |
-| media supply                                            | hot water supply                                             | SUP+WS.DH       |
-| media supply                                            | electrical supply                                            | SUP+EL          |
+| hydraulic separator                                     |                                                              | HYDS+           |
+| index circuit sensor                                    |                                                              | INDC+           |
+| index circuit sensor                                    | pressure difference                                          | INDC+P.DIF      |
+| index circuit sensor                                    | temperature                                                  | INDC+T          |
+| induction device                                        |                                                              | INDUC+          |
+| jet nozzle                                              |                                                              | JET+            |
+| lighting                                                |                                                              | LI+             |
+| lighting                                                | luminaire                                                    | LI+LUM          |
+| lighting                                                | luminaire driver                                             | LI+DRIV         |
+| lighting                                                | safety                                                       | LI+SAF          |
+| limiter                                                 |                                                              | LIM+            |
+| limiter                                                 | cooling power                                                | LIM+POW.C       |
+| limiter                                                 | heating power                                                | LIM+POW.H       |
+| limiter                                                 | power                                                        | LIM+POW         |
+| limiter                                                 | pressure                                                     | LIM+P           |
+| limiter                                                 | safety temperature                                           | LIM+SAF.T       |
+| media supply                                            |                                                              | SUP+            |
 | media supply                                            | air supply                                                   | SUP+AIR         |
-| media supply                                            | hot and cold water supply                                    | SUP+WS.DH.C     |
+| media supply                                            | cold water supply                                            | SUP+WS.C        |
 | media supply                                            | compressed air supply                                        | SUP+COMP        |
-| monitor                                                 | time program                                                 | MON+PRG.TIM     |
-| circle                                                  | heat/hot                                                     | CIR+H           |
-| circulatory system                                      | heat/hot                                                     | HRC.CRC+H       |
-| circle                                                  | cool                                                         | CIR+C           |
-| circulatory system                                      | cool                                                         | HRC.CRC+C       |
+| media supply                                            | electrical supply                                            | SUP+EL          |
+| media supply                                            | fuel supply                                                  | SUP+FUEL.SUP    |
+| media supply                                            | hot and cold water supply                                    | SUP+WS.DH.C     |
+| media supply                                            | hot water supply                                             | SUP+WS.DH       |
+| media supply                                            | water supply                                                 | SUP+WS          |
+| meter                                                   |                                                              | MET+            |
+| meter                                                   | electrical                                                   | MET+EL          |
+| meter                                                   | gas                                                          | MET+GAS         |
+| meter                                                   | heat                                                         | MET+H           |
+| meter                                                   | steam                                                        | MET+STE         |
+| meter                                                   | water                                                        | MET+WS          |
+| monitor                                                 |                                                              | MON+            |
+| monitor                                                 | anti-freezing function                                       | MON+AFF         |
+| monitor                                                 | condensation                                                 | MON+COND        |
+| monitor                                                 | dew point                                                    | MON+DEW         |
+| monitor                                                 | electric voltage                                             | MON+V           |
+| monitor                                                 | flux                                                         | MON+FLU         |
 | monitor                                                 | frequency                                                    | MON+FQ          |
-| pump                                                    | twin pump                                                    | PU+TWI          |
-| switch                                                  | step switch                                                  | SWI+STEP        |
-| distribution system                                     | heating/cooling                                              | DISTS+HC        |
-| distributor                                             | heating/cooling                                              | DIST+HC         |
-| sub-distribution system                                 | heating/cooling                                              | DISTS.SUB+HC    |
-| sub-distributor                                         | heating/cooling                                              | DIST.SUB+HC     |
-| demand                                                  | cooling                                                      | DEM+C           |
-| demand                                                  | electrical                                                   | DEM+EL          |
-| demand                                                  | gas                                                          | DEM+GAS         |
-| demand                                                  | heating                                                      | DEM+H           |
-| demand                                                  | steam                                                        | DEM+STE         |
-| demand                                                  | water                                                        | DEM+WS          |
-| demand                                                  | heating/cooling                                              | DEM+HC          |
-| demand                                                  | compressed air                                               | DEM+COMP        |
-| demand                                                  | fuel oil                                                     | DEM+FUEL        |
-| sub-distributor                                         | cooling                                                      | DIST.SUB+C      |
-| sub-distribution system                                 | cooling                                                      | DISTS.SUB+C     |
-| process system                                          | cooling                                                      | PRO+C           |
-| distributor                                             | cooling                                                      | DIST+C          |
-| distribution system                                     | cooling                                                      | DISTS+C         |
-| switch                                                  | holiday                                                      | SWI+HOLID1      |
-| demand                                                  | humidify                                                     | DEM+HUM         |
+| monitor                                                 | frost protection                                             | MON+FROS        |
+| monitor                                                 | humidity                                                     | MON+HUM         |
+| monitor                                                 | low-water                                                    | MON+LW          |
+| monitor                                                 | phase monitor                                                | MON+PHA         |
+| monitor                                                 | pressure                                                     | MON+P           |
 | monitor                                                 | pressure difference                                          | MON+P.DIF       |
-| room automation                                         | timer                                                        | RA+TIMR         |
+| monitor                                                 | runtime monitoring                                           | MON+RUN         |
+| monitor                                                 | safety                                                       | MON+SAF         |
+| monitor                                                 | safety temperature                                           | MON+SAF.T       |
 | monitor                                                 | thermoelectric overload                                      | MON+THEL.OVL    |
+| monitor                                                 | time program                                                 | MON+PRG.TIM     |
+| motor                                                   |                                                              | MO+             |
+| multiple system                                         |                                                              | MUL+            |
+| oil protector                                           |                                                              | PT.OIL+         |
+| panel heating                                           |                                                              | PAN.H+          |
+| photovoltaics                                           |                                                              | PV+             |
+| pipe                                                    |                                                              | PIP+            |
+| power system                                            |                                                              | POW+            |
+| precooler                                               |                                                              | C.PR+           |
+| preheater                                               |                                                              | H.PR+           |
+| preheater                                               | electrical pre-heater                                        | H.PR+EL         |
+| preheater                                               | water air heater                                             | H.PR+AIR.WS     |
+| preheater                                               | water pre-heater                                             | H.PR+WS         |
+| preheaters and coolers                                  |                                                              | HC.PR+          |
+| pressure maintenance                                    |                                                              | P.MNT+          |
+| process system                                          |                                                              | PRO+            |
+| process system                                          | air                                                          | PRO+AIR         |
+| process system                                          | chill                                                        | PRO+CH          |
+| process system                                          | cooling                                                      | PRO+C           |
+| process system                                          | heat                                                         | PRO+H           |
+| programmable logic controller                           |                                                              | PLC+            |
+| pump                                                    |                                                              | PU+             |
+| pump                                                    | dp constant                                                  | PU+DPC          |
+| pump                                                    | dp variable                                                  | PU+DPV          |
+| pump                                                    | twin pump                                                    | PU+TWI          |
+| radiator                                                |                                                              | RAD+            |
+| recirculating air cooling device                        |                                                              | CAC+            |
+| recooling                                               |                                                              | C.RE+           |
+| refrigerant dryer                                       |                                                              | REF.DRY+        |
+| reheater                                                |                                                              | H.RE+           |
+| reheater                                                | electric re-heater                                           | H.RE+EL         |
+| reheater                                                | water air heater                                             | H.RE+AIR.WS     |
+| reheater                                                | water re-heater                                              | H.RE+WS         |
+| reheaters and coolers                                   |                                                              | HC.RE+          |
+| room automation                                         |                                                              | RA+             |
+| room automation                                         | adaptive tuning                                              | RA+ADAP         |
+| room automation                                         | coordinator                                                  | RA+COO          |
+| room automation                                         | data interface unit                                          | RA+DIU          |
+| room automation                                         | optimizer                                                    | RA+OPTI         |
+| room automation                                         | room control unit                                            | RA+RCU          |
+| room automation                                         | room demand controller                                       | RA+DEM          |
+| room automation                                         | system distributor                                           | RA+SD           |
+| room automation                                         | tableau                                                      | RA+TAB          |
+| room automation                                         | timer                                                        | RA+TIMR         |
+| sensor                                                  |                                                              | SEN+            |
+| sensor                                                  | PM10 Level                                                   | SEN+PM10        |
+| sensor                                                  | PM25 Level                                                   | SEN+PM25        |
+| sensor                                                  | absolute humidity                                            | SEN+HUM.ABS     |
+| sensor                                                  | acceleration                                                 | SEN+ACC         |
+| sensor                                                  | active power                                                 | SEN+POW.ACT     |
+| sensor                                                  | air quality                                                  | SEN+AQ          |
+| sensor                                                  | angle position                                               | SEN+POS.AN      |
+| sensor                                                  | anti-freezing function                                       | SEN+AFF         |
+| sensor                                                  | apparent electrical power                                    | SEN+POW.AP      |
+| sensor                                                  | area                                                         | SEN+AR          |
+| sensor                                                  | atmospheric pressure                                         | SEN+P.ATM       |
+| sensor                                                  | blue light intensity                                         | SEN+LI.BLU      |
+| sensor                                                  | capacity sensor                                              | SEN+CAP         |
+| sensor                                                  | carbon dioxide (CO2)                                         | SEN+CO2         |
+| sensor                                                  | carbon monoxide (CO)                                         | SEN+CO          |
+| sensor                                                  | cloudiness                                                   | SEN+CLOUD       |
+| sensor                                                  | complex power                                                | SEN+POW.CMX     |
+| sensor                                                  | conductivity                                                 | SEN+CONDC       |
+| sensor                                                  | cooling energy                                               | SEN+EN.C        |
+| sensor                                                  | cooling power                                                | SEN+POW.C       |
+| sensor                                                  | counter                                                      | SEN+CN          |
+| sensor                                                  | currency                                                     | SEN+CURR        |
+| sensor                                                  | current angle                                                | SEN+CUR.AN      |
+| sensor                                                  | current imbalance                                            | SEN+CUR.IMB     |
+| sensor                                                  | current magnitude                                            | SEN+CUR.MAG     |
+| sensor                                                  | daytime                                                      | SEN+DYT         |
+| sensor                                                  | degree day number                                            | SEN+DDN         |
+| sensor                                                  | degree of closure                                            | SEN+DEG.CLOS    |
+| sensor                                                  | degree of opening                                            | SEN+DEG.OP      |
+| sensor                                                  | delivery head                                                | SEN+DELH        |
+| sensor                                                  | density                                                      | SEN+DEN         |
+| sensor                                                  | diffuse irradiance                                           | SEN+IRR.DIFU    |
+| sensor                                                  | direct normal irradiance                                     | SEN+DNI         |
+| sensor                                                  | direction                                                    | SEN+DRC         |
+| sensor                                                  | dry bulb temperature                                         | SEN+T.DRYB      |
+| sensor                                                  | duration                                                     | SEN+DUR         |
+| sensor                                                  | electric current                                             | SEN+EL.CUR      |
+| sensor                                                  | electric voltage                                             | SEN+V           |
+| sensor                                                  | electrical contact                                           | SEN+COTC.EL     |
+| sensor                                                  | electrical energy                                            | SEN+EN.EL       |
+| sensor                                                  | electrical power                                             | SEN+POW.EL      |
+| sensor                                                  | electrical reactive power                                    | SEN+POW.REA     |
+| sensor                                                  | energy                                                       | SEN+EN          |
+| sensor                                                  | energy level                                                 | SEN+LVL.EN      |
+| sensor                                                  | enthalpy                                                     | SEN+ENTA        |
+| sensor                                                  | entrophy                                                     | SEN+ENTO        |
+| sensor                                                  | filling level                                                | SEN+LVL.FILL    |
+| sensor                                                  | force                                                        | SEN+FOR         |
+| sensor                                                  | frequency                                                    | SEN+FQ          |
+| sensor                                                  | frost protection                                             | SEN+FROS        |
+| sensor                                                  | gas quantity                                                 | SEN+GAS         |
+| sensor                                                  | global horizontal irradiance                                 | SEN+GHI         |
+| sensor                                                  | global radiation                                             | SEN+GL.RADI     |
+| sensor                                                  | global tilted irradiance                                     | SEN+GTI         |
+| sensor                                                  | grains sensor                                                | SEN+GRAIN       |
+| sensor                                                  | green light intensity                                        | SEN+LI.GRE      |
+| sensor                                                  | heating energy                                               | SEN+EN.H        |
+| sensor                                                  | heating power                                                | SEN+POW.H       |
+| sensor                                                  | heating/cooling power                                        | SEN+POW.HC      |
+| sensor                                                  | height                                                       | SEN+HEI         |
+| sensor                                                  | humidity                                                     | SEN+HUM         |
+| sensor                                                  | illuminance                                                  | SEN+LUX         |
+| sensor                                                  | irradiance                                                   | SEN+IRR         |
+| sensor                                                  | leakage                                                      | SEN+LEA         |
+| sensor                                                  | length                                                       | SEN+LEN         |
+| sensor                                                  | light colour                                                 | SEN+LI.COLO     |
+| sensor                                                  | load                                                         | SEN+LOA         |
+| sensor                                                  | luminous flux                                                | SEN+LI.FLU      |
+| sensor                                                  | luminous intensity                                           | SEN+LI.INT      |
+| sensor                                                  | mass                                                         | SEN+M           |
+| sensor                                                  | mass flow                                                    | SEN+MF          |
+| sensor                                                  | mode                                                         | SEN+MOD         |
+| sensor                                                  | motion detector                                              | SEN+MOT         |
+| sensor                                                  | movement command                                             | SEN+COM.MOV     |
 | sensor                                                  | multisensor                                                  | SEN+MUL         |
-| sensor                                                  | speed                                                        | SEN+SPE         |
-| switch                                                  | summer/winter switchover                                     | SWI+SU.WI       |
-| switch                                                  | summer/winter compensation                                   | SWI+SU.WI.CMPS  |
+| sensor                                                  | operating time                                               | SEN+OPR.TIM     |
+| sensor                                                  | operative temperature                                        | SEN+T.OPR       |
+| sensor                                                  | partition wall                                               | SEN+PAW         |
+| sensor                                                  | position                                                     | SEN+POS         |
+| sensor                                                  | power                                                        | SEN+POW         |
+| sensor                                                  | power factor                                                 | SEN+PF          |
+| sensor                                                  | precipitation                                                | SEN+PREC        |
+| sensor                                                  | presence                                                     | SEN+PRES        |
+| sensor                                                  | pressure                                                     | SEN+P           |
+| sensor                                                  | pressure difference                                          | SEN+P.DIF       |
+| sensor                                                  | quantity                                                     | SEN+QUA         |
+| sensor                                                  | radiant temperature                                          | SEN+T.RADI      |
+| sensor                                                  | radiation                                                    | SEN+RADI        |
+| sensor                                                  | rain                                                         | SEN+RAIN        |
+| sensor                                                  | red light intensity                                          | SEN+LI.RED      |
+| sensor                                                  | relative humidity                                            | SEN+HUM.REL     |
+| sensor                                                  | rotation speed                                               | SEN+NROT        |
+| sensor                                                  | shading position                                             | SEN+POS.SHA     |
+| sensor                                                  | smoke detector                                               | SEN+SM          |
 | sensor                                                  | soil moisture                                                | SEN+SMST        |
+| sensor                                                  | solar irradiance                                             | SEN+SOL.IRR     |
+| sensor                                                  | solar radiation                                              | SEN+SOL.RADI    |
+| sensor                                                  | sound                                                        | SEN+SOU         |
+| sensor                                                  | speed                                                        | SEN+SPE         |
+| sensor                                                  | static pressure                                              | SEN+P.STC       |
+| sensor                                                  | steam quantity                                               | SEN+STE         |
+| sensor                                                  | sunshine                                                     | SEN+SUNS        |
+| sensor                                                  | temperature                                                  | SEN+T           |
+| sensor                                                  | temperature difference                                       | SEN+T.DIF       |
+| sensor                                                  | thermoelectric contact                                       | SEN+COTC.THEL   |
+| sensor                                                  | time                                                         | SEN+TIM         |
+| sensor                                                  | torque                                                       | SEN+TQ          |
+| sensor                                                  | total harmonic current distortion                            | SEN+THDC        |
+| sensor                                                  | total volatile organic compounds                             | SEN+TVOC        |
+| sensor                                                  | velocity                                                     | SEN+VC          |
+| sensor                                                  | voltage angle                                                | SEN+V.AN        |
+| sensor                                                  | voltage imbalance                                            | SEN+V.IMB       |
+| sensor                                                  | voltage magnitude                                            | SEN+V.MAG       |
+| sensor                                                  | volume                                                       | SEN+VOL         |
+| sensor                                                  | volume flow                                                  | SEN+VF          |
+| sensor                                                  | water quantity                                               | SEN+WS          |
+| sensor                                                  | wet bulb temperature                                         | SEN+T.WETB      |
+| sensor                                                  | wind                                                         | SEN+WIND        |
+| sensor                                                  | wind direction                                               | SEN+WIND.DRC    |
+| sensor                                                  | wind force                                                   | SEN+WIND.FOR    |
+| sensor                                                  | wind speed                                                   | SEN+WIND.SPE    |
+| sensor                                                  | window                                                       | SEN+WIN         |
+| sewage, water, gas plant                                |                                                              | SWG+            |
+| sewage, water, gas plant                                | back-feed system                                             | SWG+BFS         |
+| sewage, water, gas plant                                | bathing facility                                             | SWG+BATH        |
+| sewage, water, gas plant                                | cistern system                                               | SWG+CIS         |
+| sewage, water, gas plant                                | desalination plant                                           | SWG+DESA        |
+| sewage, water, gas plant                                | dispensing installation                                      | SWG+DISPI       |
+| sewage, water, gas plant                                | domestic hot water system                                    | SWG+WS.DH       |
+| sewage, water, gas plant                                | fresh water station                                          | SWG+W.FRS       |
+| sewage, water, gas plant                                | lifting system                                               | SWG+LIFS        |
+| sewage, water, gas plant                                | neutralisation plant                                         | SWG+NEU         |
+| sewage, water, gas plant                                | overflow monitoring                                          | SWG+OFM         |
+| sewage, water, gas plant                                | pressure booster system                                      | SWG+PBS         |
+| sewage, water, gas plant                                | rainwater retention basin                                    | SWG+RRB         |
+| sewage, water, gas plant                                | reverse osmosis system                                       | SWG+REVO        |
+| sewage, water, gas plant                                | separator facility                                           | SWG+SEP         |
+| sewage, water, gas plant                                | softening unit                                               | SWG+SOFU        |
+| sewage, water, gas plant                                | sprinkler system                                             | SWG+SPR         |
+| sewage, water, gas plant                                | wall hydrant system                                          | SWG+WHS         |
+| sewage, water, gas plant                                | water basin                                                  | SWG+BASI        |
+| sewage, water, gas plant                                | water treatment system                                       | SWG+WTRS        |
+| sewage, water, gas plant                                | well                                                         | SWG+WEL         |
+| shading system                                          |                                                              | SHA+            |
+| sluice                                                  |                                                              | SLU+            |
+| small refrigeration unit                                |                                                              | REF.SMU+        |
+| smoke extraction                                        |                                                              | SM.ETA+         |
+| smoke extraction                                        | cold smoke extraction                                        | SM.ETA+SM.ETA.C |
+| smoke extraction                                        | mechanical                                                   | SM.ETA+MEC      |
+| smoke extraction                                        | natural                                                      | SM.ETA+NAT      |
+| solar panel                                             |                                                              | SOL.PAN+        |
+| solar power system                                      |                                                              | SOL+            |
+| solar thermal energy                                    |                                                              | SOL.TH+         |
+| space heater                                            |                                                              | SPH+            |
+| standby                                                 |                                                              | STB+            |
+| standby power system                                    |                                                              | POW.STB+        |
+| static heating                                          |                                                              | H.STC+          |
+| steam system                                            |                                                              | EQ.STE+         |
+| storage                                                 |                                                              | STO+            |
+| storage                                                 | cold storage                                                 | STO+C           |
+| storage                                                 | combination storage                                          | STO+HDH         |
+| storage                                                 | energy storage                                               | STO+EN          |
+| storage                                                 | heat storage                                                 | STO+H           |
+| storage                                                 | hot water                                                    | STO+HW          |
+| sub-distribution system                                 |                                                              | DISTS.SUB+      |
+| sub-distribution system                                 | chill                                                        | DISTS.SUB+CH    |
+| sub-distribution system                                 | cooling                                                      | DISTS.SUB+C     |
+| sub-distribution system                                 | heat                                                         | DISTS.SUB+H     |
+| sub-distribution system                                 | heating/cooling                                              | DISTS.SUB+HC    |
+| sub-distribution system                                 | high temperature                                             | DISTS.SUB+HT    |
+| sub-distribution system                                 | low temperature                                              | DISTS.SUB+LT    |
+| sub-distributor                                         |                                                              | DIST.SUB+       |
+| sub-distributor                                         | chill                                                        | DIST.SUB+CH     |
+| sub-distributor                                         | cooling                                                      | DIST.SUB+C      |
+| sub-distributor                                         | heat                                                         | DIST.SUB+H      |
+| sub-distributor                                         | heating/cooling                                              | DIST.SUB+HC     |
+| sub-distributor                                         | high temperature                                             | DIST.SUB+HT     |
+| sub-distributor                                         | low temperature                                              | DIST.SUB+LT     |
+| sunlight protection                                     |                                                              | SUN+            |
+| sunlight protection                                     | awning                                                       | SUN+AWN         |
+| sunlight protection                                     | blackout                                                     | SUN+BLA         |
+| sunlight protection                                     | blind                                                        | SUN+BLI         |
+| sunlight protection                                     | roller shutters                                              | SUN+ROL         |
+| switch                                                  |                                                              | SWI+            |
+| switch                                                  | dimmer                                                       | SWI+DIM         |
+| switch                                                  | emergency off                                                | SWI+EMR         |
+| switch                                                  | equipment switch                                             | SWI+SWI.EQ      |
+| switch                                                  | event switch                                                 | SWI+EVNT        |
+| switch                                                  | heating/cooling switchover                                   | SWI+HC          |
+| switch                                                  | holiday                                                      | SWI+HOLID1      |
+| switch                                                  | key switch                                                   | SWI+KEY         |
+| switch                                                  | main                                                         | SWI+MN          |
+| switch                                                  | maintenance                                                  | SWI+MNT         |
+| switch                                                  | manual operation                                             | SWI+OPR.MANU    |
+| switch                                                  | off                                                          | SWI+OFF         |
+| switch                                                  | on                                                           | SWI+ON          |
+| switch                                                  | repair switch                                                | SWI+REP         |
+| switch                                                  | smoke extraction                                             | SWI+SM.ETA      |
+| switch                                                  | step switch                                                  | SWI+STEP        |
+| switch                                                  | summer/winter compensation                                   | SWI+SU.WI.CMPS  |
+| switch                                                  | summer/winter switchover                                     | SWI+SU.WI       |
+| switch                                                  | thermal triggering                                           | SWI+THET        |
+| switch                                                  | touch panel                                                  | SWI+PAN.TOU     |
+| t-piece                                                 |                                                              | TP+             |
+| tank                                                    |                                                              | TNK+            |
 | tank                                                    | pump sump                                                    | TNK+PU.SMP      |
 | tank                                                    | water tank                                                   | TNK+WS.TANK     |
-| room automation                                         | data interface unit                                          | RA+DIU          |
-| switch                                                  | on                                                           | SWI+ON          |
-| switch                                                  | off                                                          | SWI+OFF         |
-| preheater                                               | water heater                                                 | H.PR+WS         |
-| preheater                                               | water air heater                                             | H.PR+AIR.WS     |
-| reheater                                                | water heater                                                 | H.RE+WS         |
-| reheater                                                | water air heater                                             | H.RE+AIR.WS     |
-| usage-specific and process-engineering plant            | exhaustor                                                    | USAS+EXH        |
-| air handling unit                                       | room air conditioner                                         | AHU+R.AC        |
-| sewage, water, gas plant                                | fresh water station                                          | SWG+W.FRS       |
-| sewage, water, gas plant                                | domestic hot water system                                    | SWG+WS.DH       |
-| switch                                                  | manual operation                                             | SWI+OPR.MANU    |
-| switch                                                  | event switch                                                 | SWI+EVNT        |
-| usage-specific and process-engineering plant            | hygiene station                                              | USAS+HYG        |
-| display                                                 | lamp                                                         | DIS+LMP         |
-| button                                                  | reset                                                        | BT+RST          |
-| switch                                                  | key switch                                                   | SWI+KEY         |
-| display                                                 | button                                                       | DIS+BT          |
-| sensor                                                  | thermoelectric contact                                       | SEN+COTC.THEL   |
-| switch                                                  | maintenance                                                  | SWI+MNT         |
-| room automation                                         | coordinator                                                  | RA+COO          |
-| building automation                                     | coordinator                                                  | BA+COO          |
-| room automation                                         | adaptive tuning                                              | RA+ADAP         |
-| building automation                                     | adaptive tuning                                              | BA+ADAP         |
-| room automation                                         | optimizer                                                    | RA+OPTI         |
-| building automation                                     | optimizer                                                    | BA+OPTI         |
-| monitor                                                 | humidity                                                     | MON+HUM         |
-| sensor                                                  | air quality                                                  | SEN+AQ          |
-| button                                                  | presence                                                     | BT+PRES         |
-| display                                                 | tableau                                                      | DIS+TAB         |
-| concrete core activation                                |                                                              | CCA+            |
-| combined heat and power                                 |                                                              | CHP+            |
-| district cooling                                        |                                                              | C.DISTR+        |
-| district heating                                        |                                                              | H.DISTR+        |
-| free cooling                                            |                                                              | C.FREE+         |
-| gas                                                     |                                                              | GAS+            |
-| gas cooler                                              |                                                              | C.GAS+          |
-| building automation system                              |                                                              | BAS+            |
-| building management system                              |                                                              | BMS+            |
-| cooling tower                                           |                                                              | C.TOW+          |
-| ventilation machine                                     |                                                              | VMA+            |
-| photovoltaics                                           |                                                              | PV+             |
-| solar thermal energy                                    |                                                              | SOL.TH+         |
-| recooling                                               |                                                              | C.RE+           |
-| geothermal field                                        |                                                              | GTF+            |
-| underfloor heating                                      |                                                              | UFH+            |
-| control unit                                            |                                                              | CU+             |
-| ceiling heating                                         |                                                              | CLG.H+          |
-| ceiling heating and cooling                             |                                                              | CLG.HC+         |
-| ceiling cooling                                         |                                                              | CLG.C+          |
-| electric heating                                        |                                                              | H.EL+           |
-| geothermal probe                                        |                                                              | GT.PROB+        |
-| heating and cooling coil                                |                                                              | COIL.HC+        |
-| heating coil                                            |                                                              | COIL.H+         |
-| cooling coil                                            |                                                              | COIL.C+         |
-| reheaters and coolers                                   |                                                              | HC.RE+          |
-| aftercooler                                             |                                                              | C.AF+           |
-| t-piece                                                 |                                                              | TP+             |
-| preheaters and coolers                                  |                                                              | HC.PR+          |
-| precooler                                               |                                                              | C.PR+           |
-| heat recovery                                           |                                                              | HRC+            |
-| multiple system                                         |                                                              | MUL+            |
-| ceiling ventilator                                      |                                                              | CLG.FAN+        |
-| recirculating air cooling device                        |                                                              | CAC+            |
-| facade ventilation unit                                 |                                                              | FVU+            |
-| radiator                                                |                                                              | RAD+            |
-| adiabatic cooling                                       |                                                              | C.ADI+          |
-| emergency power generator unit                          |                                                              | POW.GEN.EMR+    |
-| clean steam generation                                  |                                                              | CLEAN.STE.GEN+  |
-| heating circulation                                     |                                                              | H.CRC+          |
-| ceiling radiator panel                                  |                                                              | CLG.RAD+        |
-| emissions system                                        |                                                              | EMIS+           |
-| battery                                                 |                                                              | BAT+            |
-| trace heating                                           |                                                              | H.TRACE+        |
-| fuel supply                                             |                                                              | FUEL.SUP+       |
-| ceiling swirl diffuser                                  |                                                              | CLG.SWD+        |
-| standby power system                                    |                                                              | POW.STB+        |
-| façade heating                                          |                                                              | FAC.H+          |
-| panel heating                                           |                                                              | PAN.H+          |
-| glycol protector                                        |                                                              | PT.GLY+         |
-| oil protector                                           |                                                              | PT.OIL+         |
-| drive                                                   |                                                              | DRI+            |
-| induction device                                        |                                                              | INDUC+          |
-| refrigerant dryer                                       |                                                              | REF.DRY+        |
-| control cabinet                                         |                                                              | CC+             |
-| cold water generation                                   |                                                              | C.WG+           |
-| small refrigeration unit                                |                                                              | REF.SMU+        |
-| uninterruptible power supply                            |                                                              | UPS+            |
-| UV filter                                               |                                                              | UV.FIL+         |
-| pressure maintenance                                    |                                                              | P.MNT+          |
-| energy conversion                                       |                                                              | EN.CON+         |
 | thermostat                                              |                                                              | THT+            |
-| water treatment                                         |                                                              | WTR+            |
-| blind                                                   |                                                              | BLI+            |
-| device                                                  |                                                              | D+              |
-| facade                                                  |                                                              | FAC+            |
-| sluice                                                  |                                                              | SLU+            |
-| programmable logic controllers                          |                                                              | PLC+            |
-| furniture                                               |                                                              | FUR+            |
-| space heater                                            |                                                              | SPH+            |
-| power system                                            |                                                              | POW+            |
-| shading system                                          |                                                              | SHA+            |
-| solar panel                                             |                                                              | SOL.PAN+        |
-| steam system                                            |                                                              | EQ.STE+         |
-| freezer                                                 |                                                              | FRE+            |
-| solar power system                                      |                                                              | SOL+            |
-| motor                                                   |                                                              | MO+             |
-| actuator                                                |                                                              | ACTR+           |
-| heating                                                 |                                                              | H+              |
-| static heating                                          |                                                              | H.STC+          |
-| feeder line                                             |                                                              | FEL+            |
-| burner                                                  |                                                              | BURN+           |
-| standby                                                 |                                                              | STB+            |
-| generator                                               |                                                              | GEN+            |
-| condenser                                               |                                                              | COND+           |
-| absorber                                                |                                                              | ABSB+           |
-| weather forecast                                        |                                                              | WFO+            |
-| desorber                                                |                                                              | DESB+           |
-| jet nozzle                                              |                                                              | JET+            |
-| conditioning cabinet                                    |                                                              | CND.CBN+        |
-| compressor                                              |                                                              | COMP+           |
-| cooling exchanger                                       |                                                              | CX+             |
-| exhaust hood                                            |                                                              | EXH+            |
-| duct                                                    |                                                              | DCT+            |
-| pipe                                                    |                                                              | PIP+            |
 | timer                                                   |                                                              | TIMR+           |
-| hydraulic separator                                     |                                                              | HYDS+           |
-| equipment                                               |                                                              | EQ+             |
-| chiller                                                 |                                                              | CH+             |
-| boiler                                                  |                                                              | BOI+            |
-| room automation                                         |                                                              | RA+             |
-| storage                                                 |                                                              | STO+            |
-| sub-distributor                                         |                                                              | DIST.SUB+       |
-| sub-distribution system                                 |                                                              | DISTS.SUB+      |
-| distributor                                             |                                                              | DIST+           |
-| distribution system                                     |                                                              | DISTS+          |
-| heat pump                                               |                                                              | HP+             |
-| heat exchanger                                          |                                                              | HX+             |
-| active chilled beams                                    |                                                              | ACB+            |
-| humidifier                                              |                                                              | HUM+            |
-| damper                                                  |                                                              | DAMP+           |
-| reheater                                                |                                                              | H.RE+           |
-| pump                                                    |                                                              | PU+             |
-| switch                                                  |                                                              | SWI+            |
-| sensor                                                  |                                                              | SEN+            |
-| valve                                                   |                                                              | VAL+            |
-| fan                                                     |                                                              | FAN+            |
-| volume flow controller                                  |                                                              | CTRL.VF+        |
-| preheater                                               |                                                              | H.PR+           |
-| air handling unit                                       |                                                              | AHU+            |
-| weather station                                         |                                                              | WST+            |
-| construction                                            |                                                              | CNST+           |
-| lighting                                                |                                                              | LI+             |
-| process system                                          |                                                              | PRO+            |
-| smoke extraction                                        |                                                              | SM.ETA+         |
-| door                                                    |                                                              | DOR+            |
-| gate                                                    |                                                              | GAT+            |
-| conveyors                                               |                                                              | CVY+            |
-| heater (common)                                         |                                                              | H.CM+           |
-| cooler                                                  |                                                              | C+              |
-| circulatory system                                      |                                                              | HRC.CRC+        |
-| window                                                  |                                                              | WIN+            |
-| heat recovery system                                    |                                                              | HRCS+           |
-| monitor                                                 |                                                              | MON+            |
-| limiter                                                 |                                                              | LIM+            |
-| building automation                                     |                                                              | BA+             |
-| index circuit sensor                                    |                                                              | INDC+           |
-| sunlight protection                                     |                                                              | SUN+            |
-| electrical system                                       |                                                              | EL+             |
-| communication, safety and information technology system |                                                              | CSI+            |
-| sewage, water, gas plant                                |                                                              | SWG+            |
-| evaporator                                              |                                                              | EVAP+           |
+| trace heating                                           |                                                              | H.TRACE+        |
+| underfloor heating                                      |                                                              | UFH+            |
+| uninterruptible power supply                            |                                                              | UPS+            |
 | usage-specific and process-engineering plant            |                                                              | USAS+           |
-| box                                                     |                                                              | BOX+            |
+| usage-specific and process-engineering plant            | NOx system                                                   | USAS+NOX        |
+| usage-specific and process-engineering plant            | cleaning system                                              | USAS+CLN        |
+| usage-specific and process-engineering plant            | compressed air supply                                        | USAS+COMP       |
+| usage-specific and process-engineering plant            | disinfection unit                                            | USAS+DISI       |
+| usage-specific and process-engineering plant            | disposal facility                                            | USAS+DISPO      |
+| usage-specific and process-engineering plant            | exhaustor                                                    | USAS+EXH        |
+| usage-specific and process-engineering plant            | extinguishing system                                         | USAS+EXTI       |
+| usage-specific and process-engineering plant            | fire extinguisher                                            | USAS+EXTI.FIRE  |
+| usage-specific and process-engineering plant            | fume cupboard                                                | USAS+FUME.CUP   |
+| usage-specific and process-engineering plant            | fume hood                                                    | USAS+FUME.HOO   |
+| usage-specific and process-engineering plant            | gas extinguishing system                                     | USAS+EXTI.GAS   |
+| usage-specific and process-engineering plant            | hygiene station                                              | USAS+HYG        |
+| usage-specific and process-engineering plant            | laboratory equipment                                         | USAS+LAB        |
+| usage-specific and process-engineering plant            | laundry system                                               | USAS+LAU        |
+| usage-specific and process-engineering plant            | media supply system                                          | USAS+MED.SUP    |
+| usage-specific and process-engineering plant            | medical gas supply                                           | USAS+MEDI.GAS   |
+| usage-specific and process-engineering plant            | medical technical plant                                      | USAS+MEDI       |
+| usage-specific and process-engineering plant            | mist-extinguishing system                                    | USAS+EXTI.MIS   |
+| usage-specific and process-engineering plant            | pressure control                                             | USAS+P.CTRL     |
+| usage-specific and process-engineering plant            | sterilisation system                                         | USAS+STER       |
+| usage-specific and process-engineering plant            | technical gas supply                                         | USAS+TEC.GAS    |
+| usage-specific and process-engineering plant            | vacuum cleaning                                              | USAS+VAC.CLN    |
+| usage-specific and process-engineering plant            | vacuum equipment                                             | USAS+EQ.VAC     |
+| usage-specific and process-engineering plant            | waste disposal                                               | USAS+WAST       |
+| valve                                                   |                                                              | VAL+            |
+| valve                                                   | changeover                                                   | VAL+CHO         |
+| valve                                                   | control                                                      | VAL+CTRL        |
+| valve                                                   | distribution                                                 | VAL+DIV         |
+| valve                                                   | drive                                                        | VAL+DRI         |
+| valve                                                   | expansion                                                    | VAL+EXPN        |
+| valve                                                   | fire safety                                                  | VAL+FIRE        |
+| valve                                                   | mix                                                          | VAL+MIX         |
+| valve                                                   | motorised                                                    | VAL+MO          |
+| valve                                                   | shut-off                                                     | VAL+SHOFF       |
+| valve                                                   | three-way valve                                              | VAL+TWV         |
+| valve                                                   | throttle valve                                               | VAL+THR         |
 | variable frequency drive                                |                                                              | VFD+            |
-| direct digital control                                  |                                                              | DDC+            |
-| demand                                                  |                                                              | DEM+            |
-| convection heater                                       |                                                              | CONV+           |
-| circle                                                  |                                                              | CIR+            |
-| meter                                                   |                                                              | MET+            |
-| media supply                                            |                                                              | SUP+            |
-| tank                                                    |                                                              | TNK+            |
-| button                                                  |                                                              | BT+             |
-| display                                                 |                                                              | DIS+            |## medium
+| variable frequency drive                                | bypass                                                       | VFD+BYP         |
+| ventilation machine                                     |                                                              | VMA+            |
+| volume flow controller                                  |                                                              | CTRL.VF+        |
+| volume flow controller                                  | constant                                                     | CTRL.VF+CONS    |
+| volume flow controller                                  | variable                                                     | CTRL.VF+VR      |
+| water treatment                                         |                                                              | WTR+            |
+| weather forecast                                        |                                                              | WFO+            |
+| weather station                                         |                                                              | WST+            |
+| weather station                                         | Federal Aviation Administration                              | WST+FAA         |
+| weather station                                         | German Meteorological Service                                | WST+DWD         |
+| weather station                                         | International Civil Aviation Organization                    | WST+ICAO        |
+| weather station                                         | Weather Bureau Army Navy                                     | WST+WBAN        |
+| weather station                                         | World Meteorological Organization                            | WST+WMO         |
+| weather station                                         | national ID                                                  | WST+NID         |
+| window                                                  |                                                              | WIN+            |
+| window                                                  | vent                                                         | WIN+VE          |## medium
 
 | medium Assignment          | medium Specification                         | BUDO          |
 |----------------------------|----------------------------------------------|---------------|
-| storage                    | cold storage                                 | STO+C         |
-| storage                    | combination storage                          | STO+HDH       |
-| storage                    | heat storage                                 | STO+H         |
-| storage                    | hot water                                    | STO+HW        |
-| water                      | heat/hot                                     | WS+H          |
-| water                      | chill                                        | WS+CH         |
-| water                      | cool                                         | WS+C          |
-| water                      | low temperature                              | WS+LT         |
-| water                      | primary                                      | WS+PRIM       |
-| water                      | secondary                                    | WS+SEC        |
-| water                      | potable water, cold                          | WS+PWC        |
-| water                      | potable water, warm                          | WS+PWH        |
-| air                        | extract air                                  | AIR+ETA       |
+| air                        |                                              | AIR+          |
+| air                        | compressed air                               | AIR+COMP      |
 | air                        | exhaust                                      | AIR+EHA       |
+| air                        | exhaust air                                  | AIR+EHA       |
+| air                        | exhaust air single room                      | AIR+SEH       |
+| air                        | extract air                                  | AIR+ETA       |
+| air                        | extract air single room                      | AIR+SET       |
 | air                        | fresh/outside                                | AIR+ODA       |
+| air                        | high-pressure                                | AIR+HIP       |
 | air                        | mixed air                                    | AIR+MIA       |
+| air                        | outside air single room                      | AIR+SRO       |
 | air                        | primary                                      | AIR+PRIM      |
+| air                        | recirculation air                            | AIR+RCA       |
 | air                        | room/inside                                  | AIR+IDA       |
 | air                        | secondary                                    | AIR+SEC       |
-| air                        | recirculation air                            | AIR+RCA       |
 | air                        | supply air                                   | AIR+SUP       |
-| air                        | supply and extract air                       | AIR+SUP.ETA   |
-| fan                        | frequency converter                          | FAN+FC        |
-| air                        | outside air single room                      | AIR+SRO       |
 | air                        | supply air single room                       | AIR+SRS       |
-| air                        | extract air single room                      | AIR+SET       |
-| air                        | exhaust air single room                      | AIR+SEH       |
-| fan                        | smoke extraction                             | FAN+SM.ETA    |
-| fan                        | vent                                         | FAN+VE        |
-| water                      | potable water hot-circulation                | WS+PWHC       |
-| water                      | non-potable water                            | WS+NPW        |
-| water                      | process water                                | WS+PRW        |
-| fan                        | standby fan                                  | FAN+STB       |
-| fan                        | booster fan                                  | FAN+BOO       |
-| storage                    | energy storage                               | STO+EN        |
-| water                      | makeup water                                 | WS+MKU        |
-| water                      | blowdown water                               | WS+BLD        |
-| water                      | condenser water                              | WS+COND       |
-| water                      | deionised water                              | WS+DEIO       |
-| water                      | domestic water                               | WS+DOME       |
-| air                        | high-pressure                                | AIR+HIP       |
+| air                        | supply and extract air                       | AIR+SUP.ETA   |
 | air                        | vacuum                                       | AIR+VAC       |
-| air                        | compressed air                               | AIR+COMP      |
-| water                      | hot water                                    | WS+HW         |
-| three-phase electric power | outer conductor 1                            | AC.3P+L1      |
-| three-phase electric power | outer conductor 2                            | AC.3P+L2      |
-| three-phase electric power | outer conductor 3                            | AC.3P+L3      |
-| three-phase electric power | outer conductor 1 to neutral conductor       | AC.3P+L1.NEUC |
-| three-phase electric power | outer conductor 2 to neutral conductor       | AC.3P+L2.NEUC |
-| three-phase electric power | outer conductor 3 to neutral conductor       | AC.3P+L3.NEUC |
-| three-phase electric power | outer conductor 1 to outer conductor 2       | AC.3P+L1.L2   |
-| three-phase electric power | outer conductor 3 to outer conductor 1       | AC.3P+L3.L1   |
-| three-phase electric power | outer conductor 2 to outer conductor 3       | AC.3P+L2.L3   |
-| three-phase electric power | neutral conductor                            | AC.3P+NEUC    |
-| voltage supply             | 400 V                                        | V.SUP+V.400   |
-| voltage supply             | 230 V                                        | V.SUP+V.230   |
-| voltage supply             | 24 V                                         | V.SUP+V.24    |
-| voltage supply             | 5 V                                          | V.SUP+V.5     |
-| refrigerant                | Carbon tetrachloride (R11)                   | REF+R11       |
-| refrigerant                | Dichlorodifluoromethane (R12)                | REF+R12       |
-| refrigerant                | Bromochlorodifluoromethane (R12B1)           | REF+R12B1     |
-| refrigerant                | Chlorotrifluoromethane (R13)                 | REF+R13       |
-| refrigerant                | Bromotrifluoromethane (R13B1)                | REF+R13B1     |
-| refrigerant                | Carbon tetrafluoride (R14)                   | REF+R14       |
-| refrigerant                | Dichlorofluoromethane (R21)                  | REF+R21       |
-| refrigerant                | Chlorodifluoromethane (R22)                  | REF+R22       |
-| refrigerant                | Fluoroform (R23)                             | REF+R23       |
-| refrigerant                | Dichloromethane (R30)                        | REF+R30       |
-| refrigerant                | Chlorofluoromethane (R31)                    | REF+R31       |
-| refrigerant                | Difluoromethane (R32)                        | REF+R32       |
-| refrigerant                | Chloromethane (R40)                          | REF+R40       |
-| refrigerant                | Fluoromethane (R41)                          | REF+R41       |
-| refrigerant                | Methane (R50)                                | REF+R50       |
-| refrigerant                | 1,1,2-Trichloro-1,2,2-trifluoroethane (R113) | REF+R113      |
-| refrigerant                | 1,2-Dichlorotetrafluoroethane (R114)         | REF+R114      |
-| refrigerant                | Chloropentafluoroethane (R115)               | REF+R115      |
-| refrigerant                | Hexafluoroethane (R116)                      | REF+R116      |
-| refrigerant                | 2,2-Dichloro-1,1,1-trifluoroethane (R123)    | REF+R123      |
-| refrigerant                | 1-Chloro-1,2,2,2-tetrafluoroethane (R124)    | REF+R124      |
-| refrigerant                | Pentafluoroethane (R125)                     | REF+R125      |
-| refrigerant                | 1,1,1,2-Tetrafluoroethane (R134A)            | REF+R134A     |
-| refrigerant                | 1,1-Dichloro-1-fluoroethane (R141B)          | REF+R141B     |
-| refrigerant                | 1-Chloro-1,1-difluoroethane (R142B)          | REF+R142B     |
-| refrigerant                | 1,1,1-Trifluoroethane (R143A)                | REF+R143A     |
-| refrigerant                | 1,1-Difluoroethane (R152A)                   | REF+R152A     |
-| refrigerant                | Ethane (R170)                                | REF+R170      |
-| refrigerant                | Dimethyl ether (RE170)                       | REF+RE170     |
-| refrigerant                | Octafluoropropane (R218)                     | REF+R218      |
+| alternating current        |                                              | AC+           |
+| brine                      |                                              | BRI+          |
+| bypass                     |                                              | BYP+          |
+| direct current             |                                              | DC+           |
+| exhaust gas                |                                              | GAS.EHA+      |
+| fan                        |                                              | FAN+          |
+| fan                        | booster fan                                  | FAN+BOO       |
+| fan                        | frequency converter                          | FAN+FC        |
+| fan                        | smoke extraction                             | FAN+SM.ETA    |
+| fan                        | standby fan                                  | FAN+STB       |
+| fan                        | vent                                         | FAN+VE        |
+| filter                     |                                              | FIL+          |
+| fuel oil                   |                                              | FUEL+         |
+| gas                        |                                              | GAS+          |
+| gasoline                   |                                              | GASO+         |
+| glycol                     |                                              | GLY+          |
+| hail                       |                                              | HAIL+         |
+| hydraulic separator        |                                              | HYDS+         |
+| ice                        |                                              | ICE+          |
+| natural gas                |                                              | GAS.NAT+      |
+| oil                        |                                              | OIL+          |
+| refrigerant                |                                              | REF+          |
 | refrigerant                | 1,1,1,2,3,3,3-Heptafluoropropane (R227EA)    | REF+R227EA    |
+| refrigerant                | 1,1,1,2-Tetrafluoroethane (R134A)            | REF+R134A     |
 | refrigerant                | 1,1,1,3,3,3-Hexafluoropropane (R236FA)       | REF+R236FA    |
-| refrigerant                | Pentafluoropropane (R245FA)                  | REF+R245FA    |
-| refrigerant                | Propane (R290)                               | REF+R290      |
-| refrigerant                | Octafluorocyclobutane (RC318)                | REF+RC318     |
-| refrigerant                | Butane (R600)                                | REF+R600      |
-| refrigerant                | Isobutane (R600A)                            | REF+R600A     |
-| refrigerant                | Pentane (R601)                               | REF+R601      |
-| refrigerant                | Isopentane (R601A)                           | REF+R601A     |
-| refrigerant                | Diethyl ether (R610)                         | REF+R610      |
-| refrigerant                | Methyl formate (R611)                        | REF+R611      |
-| refrigerant                | R620                                         | REF+R620      |
-| refrigerant                | Methylamine (R630)                           | REF+R630      |
-| refrigerant                | Ethylamine (R631)                            | REF+R631      |
-| refrigerant                | Hydrogen (R702)                              | REF+R702      |
-| refrigerant                | Helium (R704)                                | REF+R704      |
+| refrigerant                | 1,1,1-Trifluoroethane (R143A)                | REF+R143A     |
+| refrigerant                | 1,1,2-Trichloro-1,2,2-trifluoroethane (R113) | REF+R113      |
+| refrigerant                | 1,1-Dichloro-1-fluoroethane (R141B)          | REF+R141B     |
+| refrigerant                | 1,1-Difluoroethane (R152A)                   | REF+R152A     |
+| refrigerant                | 1,2-Dichlorotetrafluoroethane (R114)         | REF+R114      |
+| refrigerant                | 1,3,3,3-Tetrafluoropropene (R1234ZEE)        | REF+R1234ZEE  |
+| refrigerant                | 1-Chloro-1,1-difluoroethane (R142B)          | REF+R142B     |
+| refrigerant                | 1-Chloro-1,2,2,2-tetrafluoroethane (R124)    | REF+R124      |
+| refrigerant                | 2,2-Dichloro-1,1,1-trifluoroethane (R123)    | REF+R123      |
+| refrigerant                | 2,3,3,3-Tetrafluoropropene (R1234YF)         | REF+R1234YF   |
 | refrigerant                | Ammonia (R717)                               | REF+R717      |
-| refrigerant                | Water (R718)                                 | REF+R718      |
+| refrigerant                | Argon (R740)                                 | REF+R740      |
+| refrigerant                | Bromochlorodifluoromethane (R12B1)           | REF+R12B1     |
+| refrigerant                | Bromotrifluoromethane (R13B1)                | REF+R13B1     |
+| refrigerant                | Butane (R600)                                | REF+R600      |
+| refrigerant                | Carbon dioxide (R744)                        | REF+R744      |
+| refrigerant                | Carbon tetrachloride (R11)                   | REF+R11       |
+| refrigerant                | Carbon tetrafluoride (R14)                   | REF+R14       |
+| refrigerant                | Chlorodifluoromethane (R22)                  | REF+R22       |
+| refrigerant                | Chlorofluoromethane (R31)                    | REF+R31       |
+| refrigerant                | Chloromethane (R40)                          | REF+R40       |
+| refrigerant                | Chloropentafluoroethane (R115)               | REF+R115      |
+| refrigerant                | Chlorotrifluoromethane (R13)                 | REF+R13       |
+| refrigerant                | Dichlorodifluoromethane (R12)                | REF+R12       |
+| refrigerant                | Dichlorofluoromethane (R21)                  | REF+R21       |
+| refrigerant                | Dichloromethane (R30)                        | REF+R30       |
+| refrigerant                | Diethyl ether (R610)                         | REF+R610      |
+| refrigerant                | Difluoromethane (R32)                        | REF+R32       |
+| refrigerant                | Dimethyl ether (RE170)                       | REF+RE170     |
+| refrigerant                | Ethane (R170)                                | REF+R170      |
+| refrigerant                | Ethene (R1150)                               | REF+R1150     |
+| refrigerant                | Ethylamine (R631)                            | REF+R631      |
+| refrigerant                | Fluoroform (R23)                             | REF+R23       |
+| refrigerant                | Fluoromethane (R41)                          | REF+R41       |
+| refrigerant                | Helium (R704)                                | REF+R704      |
+| refrigerant                | Hexafluoroethane (R116)                      | REF+R116      |
+| refrigerant                | Hydrogen (R702)                              | REF+R702      |
+| refrigerant                | Isobutane (R600A)                            | REF+R600A     |
+| refrigerant                | Isopentane (R601A)                           | REF+R601A     |
+| refrigerant                | Methane (R50)                                | REF+R50       |
+| refrigerant                | Methyl formate (R611)                        | REF+R611      |
+| refrigerant                | Methylamine (R630)                           | REF+R630      |
 | refrigerant                | Neon (R720)                                  | REF+R720      |
 | refrigerant                | Nitrogen (R728)                              | REF+R728      |
-| refrigerant                | Oxygen (R732)                                | REF+R732      |
-| refrigerant                | Argon (R740)                                 | REF+R740      |
-| refrigerant                | Carbon dioxide (R744)                        | REF+R744      |
 | refrigerant                | Nitrous oxide (R744A)                        | REF+R744A     |
-| refrigerant                | Sulfur dioxide (R764)                        | REF+R764      |
-| refrigerant                | Ethene (R1150)                               | REF+R1150     |
-| refrigerant                | 2,3,3,3-Tetrafluoropropene (R1234YF)         | REF+R1234YF   |
-| refrigerant                | 1,3,3,3-Tetrafluoropropene (R1234ZEE)        | REF+R1234ZEE  |
+| refrigerant                | Octafluorocyclobutane (RC318)                | REF+RC318     |
+| refrigerant                | Octafluoropropane (R218)                     | REF+R218      |
+| refrigerant                | Oxygen (R732)                                | REF+R732      |
+| refrigerant                | Pentafluoroethane (R125)                     | REF+R125      |
+| refrigerant                | Pentafluoropropane (R245FA)                  | REF+R245FA    |
+| refrigerant                | Pentane (R601)                               | REF+R601      |
+| refrigerant                | Propane (R290)                               | REF+R290      |
 | refrigerant                | Propene (R1270)                              | REF+R1270     |
 | refrigerant                | R400                                         | REF+R400      |
 | refrigerant                | R401A                                        | REF+R401A     |
@@ -865,1408 +846,1461 @@
 | refrigerant                | R513B                                        | REF+R513B     |
 | refrigerant                | R514A                                        | REF+R514A     |
 | refrigerant                | R515A                                        | REF+R515A     |
-| water                      | feed water                                   | WS+FE         |
-| water                      | influx                                       | WS+IFX        |
-| water                      | water drainage                               | WS+DRAI       |
-| air                        | supply air                                   | AIR+SUP       |
-| air                        | exhaust air                                  | AIR+EXH       |
-| water                      | mix                                          | WS+MIX        |
-| water                      | fresh water                                  | WS+FRS        |
-| water                      | domestic hot water                           | WS+DH         |
-| water                      | surface water                                | WS+SURF       |
-| water                      | sewage                                       | WS+SEW        |
-| voltage supply             | 220 V                                        | V.SUP+V.220   |
-| air                        | extract air                                  | AIR+ETA       |
-| air                        | recirculation air                            | AIR+RCA       |
-| air                        | supply and extract air                       | AIR+SUP.ETA   |
-| water                      | influx and drainage                          | WS+IFX.DRAI   |
-| bypass                     |                                              | BYP+          |
-| filter                     |                                              | FIL+          |
-| gas                        |                                              | GAS+          |
-| glycol                     |                                              | GLY+          |
-| hydraulic separator        |                                              | HYDS+         |
-| oil                        |                                              | OIL+          |
-| exhaust gas                |                                              | GAS.EHA+      |
-| brine                      |                                              | BRI+          |
+| refrigerant                | R620                                         | REF+R620      |
+| refrigerant                | Sulfur dioxide (R764)                        | REF+R764      |
+| refrigerant                | Water (R718)                                 | REF+R718      |
 | steam                      |                                              | STE+          |
-| ice                        |                                              | ICE+          |
-| hail                       |                                              | HAIL+         |
-| alternating current        |                                              | AC+           |
-| direct current             |                                              | DC+           |
-| natural gas                |                                              | GAS.NAT+      |
-| gasoline                   |                                              | GASO+         |
-| fuel oil                   |                                              | FUEL+         |
-| air                        |                                              | AIR+          |
 | storage                    |                                              | STO+          |
-| fan                        |                                              | FAN+          |
-| water                      |                                              | WS+           |
-| refrigerant                |                                              | REF+          |
+| storage                    | cold storage                                 | STO+C         |
+| storage                    | combination storage                          | STO+HDH       |
+| storage                    | energy storage                               | STO+EN        |
+| storage                    | heat storage                                 | STO+H         |
+| storage                    | hot water                                    | STO+HW        |
 | three-phase electric power |                                              | AC.3P+        |
-| voltage supply             |                                              | V.SUP+        |## medium 2nd specification
+| three-phase electric power | neutral conductor                            | AC.3P+NEUC    |
+| three-phase electric power | outer conductor 1                            | AC.3P+L1      |
+| three-phase electric power | outer conductor 1 to neutral conductor       | AC.3P+L1.NEUC |
+| three-phase electric power | outer conductor 1 to outer conductor 2       | AC.3P+L1.L2   |
+| three-phase electric power | outer conductor 2                            | AC.3P+L2      |
+| three-phase electric power | outer conductor 2 to neutral conductor       | AC.3P+L2.NEUC |
+| three-phase electric power | outer conductor 2 to outer conductor 3       | AC.3P+L2.L3   |
+| three-phase electric power | outer conductor 3                            | AC.3P+L3      |
+| three-phase electric power | outer conductor 3 to neutral conductor       | AC.3P+L3.NEUC |
+| three-phase electric power | outer conductor 3 to outer conductor 1       | AC.3P+L3.L1   |
+| voltage supply             |                                              | V.SUP+        |
+| voltage supply             | 220 V                                        | V.SUP+V.220   |
+| voltage supply             | 230 V                                        | V.SUP+V.230   |
+| voltage supply             | 24 V                                         | V.SUP+V.24    |
+| voltage supply             | 400 V                                        | V.SUP+V.400   |
+| voltage supply             | 5 V                                          | V.SUP+V.5     |
+| water                      |                                              | WS+           |
+| water                      | blowdown water                               | WS+BLD        |
+| water                      | chill                                        | WS+CH         |
+| water                      | condenser water                              | WS+COND       |
+| water                      | cool                                         | WS+C          |
+| water                      | deionised water                              | WS+DEIO       |
+| water                      | domestic hot water                           | WS+DH         |
+| water                      | domestic water                               | WS+DOME       |
+| water                      | feed water                                   | WS+FE         |
+| water                      | fresh water                                  | WS+FRS        |
+| water                      | heat/hot                                     | WS+H          |
+| water                      | hot water                                    | WS+HW         |
+| water                      | influx                                       | WS+IFX        |
+| water                      | influx and drainage                          | WS+IFX.DRAI   |
+| water                      | low temperature                              | WS+LT         |
+| water                      | makeup water                                 | WS+MKU        |
+| water                      | mix                                          | WS+MIX        |
+| water                      | non-potable water                            | WS+NPW        |
+| water                      | potable water hot-circulation                | WS+PWHC       |
+| water                      | potable water, cold                          | WS+PWC        |
+| water                      | potable water, warm                          | WS+PWH        |
+| water                      | primary                                      | WS+PRIM       |
+| water                      | process water                                | WS+PRW        |
+| water                      | secondary                                    | WS+SEC        |
+| water                      | sewage                                       | WS+SEW        |
+| water                      | surface water                                | WS+SURF       |
+| water                      | water drainage                               | WS+DRAI       |## medium 2nd specification
 
-| medium 2nd specification Assignment   | medium 2nd specification Specification   | BUDO            |
-|---------------------------------------|------------------------------------------|-----------------|
-| evaporator                            | direct evaporator                        | EVAP+DIR        |
-| demand                                | cooling                                  | DEM+C           |
-| demand                                | electrical                               | DEM+EL          |
-| demand                                | gas                                      | DEM+GAS         |
-| demand                                | heating                                  | DEM+H           |
-| demand                                | steam                                    | DEM+STE         |
-| demand                                | water                                    | DEM+WS          |
-| demand                                | heating/cooling                          | DEM+HC          |
-| demand                                | compressed air                           | DEM+COMP        |
-| demand                                | fuel oil                                 | DEM+FUEL        |
-| demand                                | humidify                                 | DEM+HUM         |
-| bypass                                |                                          | BYP+            |
-| middle                                |                                          | MID+            |
-| after heat recovery                   |                                          | AF.HRC+         |
-| top                                   |                                          | TOP+            |
-| return flow                           |                                          | RET+            |
-| bottom                                |                                          | BOT+            |
-| before heat recovery                  |                                          | BEF.HRC+        |
-| flow                                  |                                          | FLO+            |
-| outlet                                |                                          | OUT+            |
-| inlet                                 |                                          | IN+             |
-| primary                               |                                          | PRIM+           |
-| secondary                             |                                          | SEC+            |
-| transferred                           |                                          | TRA+            |
-| leakage                               |                                          | LEA+            |
-| infiltration                          |                                          | INF+            |
-| exfiltration                          |                                          | EXF+            |
-| after cooler                          |                                          | AF.C+           |
-| before cooler                         |                                          | BEF.C+          |
-| after preheater                       |                                          | AF.H.PR+        |
-| before preheater                      |                                          | BEF.H.PR+       |
-| before reheater                       |                                          | BEF.H.RE+       |
-| after reheater                        |                                          | AF.H.RE+        |
-| circulation                           |                                          | CRC+            |
-| discharge                             |                                          | DISC+           |
-| feeding-in                            |                                          | FE.IN+          |
-| before humidifier                     |                                          | BEF.HUM+        |
-| after humidifier                      |                                          | AF.HUM+         |
-| mix                                   |                                          | MIX+            |
-| main                                  |                                          | MN+             |
-| compressor                            |                                          | COMP+           |
-| condenser                             |                                          | COND+           |
-| before heat storage                   |                                          | BEF.STO.H+      |
-| after heat storage                    |                                          | AF.STO.H+       |
-| before cold storage                   |                                          | BEF.STO.C+      |
-| after cold storage                    |                                          | AF.STO.C+       |
-| before combi storage                  |                                          | BEF.STO.HDH+    |
-| after combi storage                   |                                          | AF.STO.HDH+     |
-| cylinder                              |                                          | CYL+            |
-| after turbocharger                    |                                          | AF.TUC+         |
-| after exhaust gas heat exchanger      |                                          | AF.GAS.EHA.HX+  |
-| before turbocharger                   |                                          | BEF.TUC+        |
-| before exhaust gas heat exchanger     |                                          | BEF.GAS.EHA.HX+ |
-| before catalyzer                      |                                          | BEF.CATA+       |
-| after catalyzer                       |                                          | AF.CATA+        |
-| sorption                              |                                          | SPT+            |
-| absorption                            |                                          | ABSPT+          |
-| desorption                            |                                          | DES+            |
-| left                                  |                                          | LEF+            |
-| right                                 |                                          | RIG+            |
-| filter                                |                                          | FIL+            |
-| motor                                 |                                          | MO+             |
-| middle bottom                         |                                          | BOT.MID+        |
-| influx                                |                                          | IFX+            |
-| water drainage                        |                                          | DRAI+           |
-| hydraulic separator                   |                                          | HYDS+           |
-| evaporator                            |                                          | EVAP+           |
-| demand                                |                                          | DEM+            |## signal type
+| medium 2nd specification Assignment   | medium 2nd specification Specification   | BUDO        |
+|---------------------------------------|------------------------------------------|-------------|
+| absorption                            |                                          | ABSPT+      |
+| after catalyzer                       |                                          | AF.CATA+    |
+| after cold storage                    |                                          | AF.STO.C+   |
+| after combi storage                   |                                          | AF.STO.HDH+ |
+| after cooler                          |                                          | AF.C+       |
+| after exhaust gas heat exchanger      |                                          | AF.GAS.HX+  |
+| after heat recovery                   |                                          | AF.HRC+     |
+| after heat storage                    |                                          | AF.STO.H+   |
+| after humidifier                      |                                          | AF.HUM+     |
+| after preheater                       |                                          | AF.H.PR+    |
+| after reheater                        |                                          | AF.H.RE+    |
+| after turbocharger                    |                                          | AF.TUC+     |
+| before catalyzer                      |                                          | BEF.CATA+   |
+| before cold storage                   |                                          | BEF.STO.C+  |
+| before combi storage                  |                                          | BEF.STO2+   |
+| before cooler                         |                                          | BEF.C+      |
+| before exhaust gas heat exchanger     |                                          | BEF.GAS.HX+ |
+| before heat recovery                  |                                          | BEF.HRC+    |
+| before heat storage                   |                                          | BEF.STO.H+  |
+| before humidifier                     |                                          | BEF.HUM+    |
+| before preheater                      |                                          | BEF.H.PR+   |
+| before reheater                       |                                          | BEF.H.RE+   |
+| before turbocharger                   |                                          | BEF.TUC+    |
+| bottom                                |                                          | BOT+        |
+| bypass                                |                                          | BYP+        |
+| circulation                           |                                          | CRC+        |
+| compressor                            |                                          | COMP+       |
+| condenser                             |                                          | COND+       |
+| cylinder                              |                                          | CYL+        |
+| demand                                |                                          | DEM+        |
+| demand                                | compressed air                           | DEM+COMP    |
+| demand                                | cooling                                  | DEM+C       |
+| demand                                | electrical                               | DEM+EL      |
+| demand                                | fuel oil                                 | DEM+FUEL    |
+| demand                                | gas                                      | DEM+GAS     |
+| demand                                | heating                                  | DEM+H       |
+| demand                                | heating/cooling                          | DEM+HC      |
+| demand                                | humidify                                 | DEM+HUM     |
+| demand                                | steam                                    | DEM+STE     |
+| demand                                | water                                    | DEM+WS      |
+| desorption                            |                                          | DES+        |
+| discharge                             |                                          | DISC+       |
+| evaporator                            |                                          | EVAP+       |
+| evaporator                            | direct evaporator                        | EVAP+DIR    |
+| exfiltration                          |                                          | EXF+        |
+| feeding-in                            |                                          | FE.IN+      |
+| filter                                |                                          | FIL+        |
+| flow                                  |                                          | FLO+        |
+| hydraulic separator                   |                                          | HYDS+       |
+| infiltration                          |                                          | INF+        |
+| influx                                |                                          | IFX+        |
+| inlet                                 |                                          | IN+         |
+| leakage                               |                                          | LEA+        |
+| left                                  |                                          | LEF+        |
+| main                                  |                                          | MN+         |
+| middle                                |                                          | MID+        |
+| middle bottom                         |                                          | BOT.MID+    |
+| mix                                   |                                          | MIX+        |
+| motor                                 |                                          | MO+         |
+| outlet                                |                                          | OUT+        |
+| primary                               |                                          | PRIM+       |
+| return flow                           |                                          | RET+        |
+| right                                 |                                          | RIG+        |
+| secondary                             |                                          | SEC+        |
+| sorption                              |                                          | SPT+        |
+| top                                   |                                          | TOP+        |
+| transferred                           |                                          | TRA+        |
+| water drainage                        |                                          | DRAI+       |## signal type
 
-| signal type Assignment   | signal type Specification                         | BUDO                |
-|--------------------------|---------------------------------------------------|---------------------|
-| measured value           | absolute humidity                                 | MEA+HUM.ABS         |
-| measured value           | illuminance                                       | MEA+LUX             |
-| measured value           | operating time                                    | MEA+OPR.TIM         |
-| measured value           | rotation speed                                    | MEA+NROT            |
-| measured value           | pressure                                          | MEA+P               |
-| measured value           | pressure difference                               | MEA+P.DIF           |
-| measured value           | electrical power                                  | MEA+POW.EL          |
-| measured value           | delivery head                                     | MEA+DELH            |
-| measured value           | filling level                                     | MEA+LEV.FILL        |
-| measured value           | global radiation                                  | MEA+GL.RADI         |
-| measured value           | heating power                                     | MEA+POW.H           |
-| measured value           | heating/cooling power                             | MEA+POW.HC          |
-| measured value           | cooling energy                                    | MEA+EN.C            |
-| measured value           | carbon dioxide (CO2)                              | MEA+CO2             |
-| measured value           | carbon monoxide (CO)                              | MEA+CO              |
-| measured value           | cooling power                                     | MEA+POW.C           |
-| measured value           | mass flow                                         | MEA+MF              |
-| measured value           | position                                          | MEA+POS             |
-| measured value           | presence                                          | MEA+PRES            |
-| measured value           | total volatile organic compounds                  | MEA+TVOC            |
-| measured value           | rain                                              | MEA+RAIN            |
-| measured value           | relative humidity                                 | MEA+HUM.REL         |
-| measured value           | electrical energy                                 | MEA+EN.EL           |
-| measured value           | temperature                                       | MEA+T               |
-| measured value           | temperature difference                            | MEA+T.DIF           |
-| measured value           | volume flow                                       | MEA+VF              |
-| measured value           | heating energy                                    | MEA+EN.H            |
-| measured value           | wind                                              | MEA+WIND            |
-| positioning command      | absolute humidity                                 | COM.POS+HUM.ABS     |
-| positioning command      | illuminance                                       | COM.POS+LUX         |
-| positioning command      | rotation speed                                    | COM.POS+NROT        |
-| positioning command      | pressure                                          | COM.POS+P           |
-| positioning command      | pressure difference                               | COM.POS+P.DIF       |
-| positioning command      | electrical power                                  | COM.POS+POW.EL      |
-| positioning command      | delivery head                                     | COM.POS+DELH        |
-| positioning command      | filling level                                     | COM.POS+LEV.FILL    |
-| positioning command      | heating power                                     | COM.POS+POW.H       |
-| positioning command      | heating/cooling power                             | COM.POS+POW.HC      |
-| positioning command      | cooling energy                                    | COM.POS+EN.C        |
-| positioning command      | carbon dioxide (CO2)                              | COM.POS+CO2         |
-| positioning command      | carbon monoxide (CO)                              | COM.POS+CO          |
-| positioning command      | cooling power                                     | COM.POS+POW.C       |
-| positioning command      | mass flow                                         | COM.POS+MF          |
-| positioning command      | mode                                              | COM.POS+MOD         |
-| positioning command      | position                                          | COM.POS+POS         |
-| positioning command      | relative humidity                                 | COM.POS+HUM.REL     |
-| positioning command      | electrical energy                                 | COM.POS+EN.EL       |
-| positioning command      | temperature                                       | COM.POS+T           |
-| positioning command      | temperature difference                            | COM.POS+T.DIF       |
-| positioning command      | volume flow                                       | COM.POS+VF          |
-| positioning command      | heating energy                                    | COM.POS+EN.H        |
-| switching command        | standby operation                                 | COM.SWI+OPR.STB     |
-| switching command        | release                                           | COM.SWI+RELE        |
-| switching command        | closed/close                                      | COM.SWI+CL          |
-| switching command        | mode                                              | COM.SWI+MOD         |
-| switching command        | mains operation                                   | COM.SWI+OPR.MAIN    |
-| switching command        | open                                              | COM.SWI+OP          |
-| status message           | standby operation                                 | STAT+OPR.STB        |
-| status message           | release                                           | STAT+RELE           |
-| status message           | closed/close                                      | STAT+CL             |
-| status message           | mode                                              | STAT+MOD            |
-| status message           | mains operation                                   | STAT+OPR.MAIN       |
-| status message           | open                                              | STAT+OP             |
-| status message           | position                                          | STAT+POS            |
-| malfunction              | absolute humidity                                 | MALF+HUM.ABS        |
-| malfunction              | illuminance                                       | MALF+LUX            |
-| malfunction              | pressure                                          | MALF+P              |
-| malfunction              | pressure difference                               | MALF+P.DIF          |
-| malfunction              | electrical power                                  | MALF+POW.EL         |
-| malfunction              | frost protection                                  | MALF+FROS           |
-| malfunction              | filling level                                     | MALF+LEV.FILL       |
-| malfunction              | gas                                               | MALF+GAS            |
-| malfunction              | heating power                                     | MALF+POW.H          |
-| malfunction              | heating/cooling power                             | MALF+POW.HC         |
-| malfunction              | cooling energy                                    | MALF+EN.C           |
-| malfunction              | carbon dioxide (CO2)                              | MALF+CO2            |
-| malfunction              | carbon monoxide (CO)                              | MALF+CO             |
-| malfunction              | cooling power                                     | MALF+POW.C          |
-| malfunction              | mass flow                                         | MALF+MF             |
-| malfunction              | mode                                              | MALF+MOD            |
-| malfunction              | emergency off                                     | MALF+EMR            |
-| malfunction              | presence                                          | MALF+PRES           |
-| malfunction              | rain                                              | MALF+RAIN           |
-| malfunction              | relative humidity                                 | MALF+HUM.REL        |
-| malfunction              | repair switch                                     | MALF+REP            |
-| malfunction              | electrical energy                                 | MALF+EN.EL          |
-| malfunction              | temperature                                       | MALF+T              |
-| malfunction              | temperature difference                            | MALF+T.DIF          |
-| malfunction              | volume flow                                       | MALF+VF             |
-| malfunction              | heating energy                                    | MALF+EN.H           |
-| malfunction              | maintenance message                               | MALF+MM             |
-| measured value           | wind speed                                        | MEA+WIND.SPE        |
-| measured value           | wind direction                                    | MEA+WIND.DRCN       |
-| measured value           | velocity                                          | MEA+VC              |
-| measured value           | electrical reactive power                         | MEA+POW.EL.REA      |
-| measured value           | apparent electrical power                         | MEA+POW.EL.AP       |
-| measured value           | electric voltage                                  | MEA+V               |
-| measured value           | electrical contact                                | MEA+COTC.EL         |
-| measured value           | degree of closure                                 | MEA+DEG.CLOS        |
-| measured value           | degree of opening                                 | MEA+DEG.OP          |
-| measured value           | wind force                                        | MEA+WIND.FOR        |
-| object                   | event enrollment object                           | O+EE                |
-| object                   | calendar object                                   | O+CAL               |
-| object                   | command object                                    | O+COM               |
-| object                   | group object                                      | O+GR                |
-| object                   | loop object                                       | O+LOO               |
-| object                   | notification class object                         | O+NC                |
-| object                   | trend log multiple object                         | O+TLM               |
-| object                   | trend log object                                  | O+TL                |
-| positioning command      | total volatile organic compounds                  | COM.POS+TVOC        |
-| measured value           | water quantity                                    | MEA+WS              |
-| positioning command      | solar radiation                                   | COM.POS+SOL.RADI    |
-| PID control              | PID controller (P component)                      | PID+PC              |
-| PID control              | PID controller (I component)                      | PID+IC              |
-| PID control              | PID controller (D component)                      | PID+DC              |
-| malfunction              | switch-on error                                   | MALF+SWI.ERR        |
-| status message           | danger alarm                                      | STAT+ALA.DAN        |
-| status message           | ready for operation                               | STAT+OPR.RDY        |
-| status message           | local priority and operating units manual message | STAT+LPO            |
-| malfunction              | runtime error                                     | MALF+RUN.ERR        |
-| malfunction              | feedback error                                    | MALF+FB.ERR         |
-| PID control              | reset time                                        | PID+Ti              |
-| equipment signal         | heating characteristic curve exponent             | EQ+HCC.EXP          |
-| equipment signal         | heating characteristic curve parallel shift       | EQ+HCC.PSHI         |
-| equipment signal         | heating characteristic curve steepness            | EQ+HCC.STPN         |
-| equipment signal         | night reduction                                   | EQ+NIG.REDU         |
-| equipment signal         | hysteresis                                        | EQ+HYS              |
-| equipment signal         | follow-up time                                    | EQ+TIM.FU           |
-| equipment signal         | dead zone                                         | EQ+DZ               |
-| equipment signal         | efficiency                                        | EQ+EF               |
-| measured value           | light colour                                      | MEA+LI.COLO         |
-| positioning command      | light colour                                      | COM.POS+LI.COLO     |
-| positioning command      | red light intensity                               | COM.POS+LI.INT.RED  |
-| measured value           | red light intensity                               | MEA+LI.INT.RED      |
-| positioning command      | green light intensity                             | COM.POS+LI.INT.GRE  |
-| measured value           | green light intensity                             | MEA+LI.INT.GRE      |
-| positioning command      | blue light intensity                              | COM.POS+LI.INT.BLU  |
-| measured value           | blue light intensity                              | MEA+LI.INT.BLU      |
-| positioning command      | angle position                                    | COM.POS+POS.AN      |
-| measured value           | angle position                                    | MEA+POS.AN          |
-| positioning command      | shading position                                  | COM.POS+POS.SHA     |
-| measured value           | shading position                                  | MEA+POS.SHA         |
-| measured value           | degree day number                                 | MEA+DDN             |
-| measured value           | movement command                                  | MEA+COM.MOV         |
-| positioning command      | movement command                                  | COM.POS+COM.MOV     |
-| positioning command      | degree of closure                                 | COM.POS+DEG.CLOS    |
-| positioning command      | degree of opening                                 | COM.POS+DEG.OP      |
-| measured value           | frequency                                         | MEA+FQ              |
-| positioning command      | frequency                                         | COM.POS+FQ          |
-| malfunction              | frequency                                         | MALF+FQ             |
-| measured value           | energy                                            | MEA+EN              |
-| positioning command      | energy                                            | COM.POS+EN          |
-| malfunction              | energy                                            | MALF+EN             |
-| measured value           | enthalpy                                          | MEA+ENTA            |
-| positioning command      | enthalpy                                          | COM.POS+ENTA        |
-| malfunction              | enthalpy                                          | MALF+ENTA           |
-| measured value           | power factor                                      | MEA+PF              |
-| positioning command      | power factor                                      | COM.POS+PF          |
-| malfunction              | power factor                                      | MALF+PF             |
-| measured value           | PM10 Level                                        | MEA+PM10            |
-| measured value           | PM25 Level                                        | MEA+PM25            |
-| measured value           | active power                                      | MEA+POW.ACT         |
-| measured value           | capacity sensor                                   | MEA+CAP             |
-| measured value           | conductivity sensor                               | MEA+CONDC           |
-| measured value           | electric current                                  | MEA+EL.CUR          |
-| measured value           | current angle                                     | MEA+CUR.AN          |
-| measured value           | current imbalance                                 | MEA+CUR.IMB         |
-| measured value           | current magnitude                                 | MEA+CUR.MAG         |
-| measured value           | total harmonic current distortion                 | MEA+THDC            |
-| measured value           | daytime                                           | MEA+DYT             |
-| measured value           | direction                                         | MEA+DRCN            |
-| measured value           | grains sensor                                     | MEA+GRAIN           |
-| measured value           | luminous flux                                     | MEA+LI.FLU          |
-| measured value           | luminous intensity                                | MEA+LI.INT          |
-| measured value           | complex power                                     | MEA+POW.CMX         |
-| measured value           | precipitation                                     | MEA+PREC            |
-| measured value           | atmospheric pressure                              | MEA+P.ATM           |
-| measured value           | static pressure                                   | MEA+P.STC           |
-| measured value           | dry bulb temperature                              | MEA+T.DRYB          |
-| measured value           | operative temperature                             | MEA+T.OPR           |
-| measured value           | radiant temperature                               | MEA+T.RADI          |
-| measured value           | wet bulb temperature                              | MEA+T.WETB          |
-| measured value           | voltage angle                                     | MEA+V.AN            |
-| measured value           | voltage imbalance                                 | MEA+V.IMB           |
-| measured value           | voltage magnitude                                 | MEA+V.MAG           |
-| measured value           | solar irradiance                                  | MEA+SOL.IRR         |
-| measured value           | irradiance                                        | MEA+IRR             |
-| measured value           | direct normal irradiance                          | MEA+DNI             |
-| measured value           | global tilted irradiance                          | MEA+GTI             |
-| measured value           | diffuse irradiance                                | MEA+IRR.DIFU        |
-| measured value           | global horizontal irradiance                      | MEA+GHI             |
-| positioning command      | PM10 Level                                        | COM.POS+PM10        |
-| positioning command      | PM25 Level                                        | COM.POS+PM25        |
-| positioning command      | active power                                      | COM.POS+POW.ACT     |
-| positioning command      | capacity sensor                                   | COM.POS+CAP         |
-| positioning command      | conductivity sensor                               | COM.POS+CONDC       |
-| positioning command      | electric current                                  | COM.POS+EL.CUR      |
-| positioning command      | current angle                                     | COM.POS+CUR.AN      |
-| positioning command      | current imbalance                                 | COM.POS+CUR.IMB     |
-| positioning command      | current magnitude                                 | COM.POS+CUR.MAG     |
-| positioning command      | total harmonic current distortion                 | COM.POS+THDC        |
-| positioning command      | direction                                         | COM.POS+DRCN        |
-| positioning command      | grains sensor                                     | COM.POS+GRAIN       |
-| positioning command      | luminous flux                                     | COM.POS+LI.FLU      |
-| positioning command      | luminous intensity                                | COM.POS+LI.INT      |
-| positioning command      | complex power                                     | COM.POS+POW.CMX     |
-| positioning command      | static pressure                                   | COM.POS+P.STC       |
-| positioning command      | velocity                                          | COM.POS+VC          |
-| positioning command      | dry bulb temperature                              | COM.POS+T.DRYB      |
-| positioning command      | operative temperature                             | COM.POS+T.OPR       |
-| positioning command      | radiant temperature                               | COM.POS+T.RADI      |
-| positioning command      | wet bulb temperature                              | COM.POS+T.WETB      |
-| positioning command      | voltage angle                                     | COM.POS+V.AN        |
-| positioning command      | voltage imbalance                                 | COM.POS+V.IMB       |
-| positioning command      | voltage magnitude                                 | COM.POS+V.MAG       |
-| malfunction              | PM10 Level                                        | MALF+PM10           |
-| malfunction              | PM25 Level                                        | MALF+PM25           |
-| malfunction              | active power                                      | MALF+POW.ACT        |
-| malfunction              | capacity sensor                                   | MALF+CAP            |
-| malfunction              | conductivity sensor                               | MALF+CONDC          |
-| malfunction              | electric current                                  | MALF+EL.CUR         |
-| malfunction              | current angle                                     | MALF+CUR.AN         |
-| malfunction              | current imbalance                                 | MALF+CUR.IMB        |
-| malfunction              | current magnitude                                 | MALF+CUR.MAG        |
-| malfunction              | total harmonic current distortion                 | MALF+THDC           |
-| malfunction              | direction                                         | MALF+DRCN           |
-| malfunction              | grains sensor                                     | MALF+GRAIN          |
-| malfunction              | luminous flux                                     | MALF+LI.FLU         |
-| malfunction              | luminous intensity                                | MALF+LI.INT         |
-| malfunction              | complex power                                     | MALF+POW.CMX        |
-| malfunction              | precipitation                                     | MALF+PREC           |
-| malfunction              | static pressure                                   | MALF+P.STC          |
-| malfunction              | velocity                                          | MALF+VC             |
-| malfunction              | dry bulb temperature                              | MALF+T.DRYB         |
-| malfunction              | operative temperature                             | MALF+T.OPR          |
-| malfunction              | radiant temperature                               | MALF+T.RADI         |
-| malfunction              | wet bulb temperature                              | MALF+T.WETB         |
-| malfunction              | voltage angle                                     | MALF+V.AN           |
-| malfunction              | voltage imbalance                                 | MALF+V.IMB          |
-| malfunction              | voltage magnitude                                 | MALF+V.MAG          |
-| malfunction              | irradiance                                        | MALF+IRR            |
-| measured value           | acceleration                                      | MEA+ACC             |
-| measured value           | currency                                          | MEA+CURR            |
-| measured value           | density                                           | MEA+DEN             |
-| measured value           | entrophy                                          | MEA+ENTO            |
-| measured value           | force                                             | MEA+FOR             |
-| measured value           | humidity                                          | MEA+HUM             |
-| measured value           | length                                            | MEA+LEN             |
-| measured value           | mass                                              | MEA+M               |
-| measured value           | power                                             | MEA+POW             |
-| measured value           | radiation                                         | MEA+RADI            |
-| measured value           | sound                                             | MEA+SOU             |
-| measured value           | time                                              | MEA+TIM             |
-| measured value           | torque                                            | MEA+TQ              |
-| measured value           | area                                              | MEA+AR              |
-| measured value           | volume                                            | MEA+VOL             |
-| positioning command      | acceleration                                      | COM.POS+ACC         |
-| positioning command      | currency                                          | COM.POS+CURR        |
-| positioning command      | density                                           | COM.POS+DEN         |
-| positioning command      | entrophy                                          | COM.POS+ENTO        |
-| positioning command      | force                                             | COM.POS+FOR         |
-| positioning command      | humidity                                          | COM.POS+HUM         |
-| positioning command      | length                                            | COM.POS+LEN         |
-| positioning command      | mass                                              | COM.POS+M           |
-| positioning command      | power                                             | COM.POS+POW         |
-| positioning command      | radiation                                         | COM.POS+RADI        |
-| positioning command      | sound                                             | COM.POS+SOU         |
-| positioning command      | time                                              | COM.POS+TIM         |
-| positioning command      | torque                                            | COM.POS+TQ          |
-| positioning command      | area                                              | COM.POS+AR          |
-| positioning command      | volume                                            | COM.POS+VOL         |
-| malfunction              | acceleration                                      | MALF+ACC            |
-| malfunction              | density                                           | MALF+DEN            |
-| malfunction              | entrophy                                          | MALF+ENTO           |
-| malfunction              | force                                             | MALF+FOR            |
-| malfunction              | humidity                                          | MALF+HUM            |
-| malfunction              | length                                            | MALF+LEN            |
-| malfunction              | mass                                              | MALF+M              |
-| malfunction              | power                                             | MALF+POW            |
-| malfunction              | radiation                                         | MALF+RADI           |
-| malfunction              | sound                                             | MALF+SOU            |
-| malfunction              | time                                              | MALF+TIM            |
-| malfunction              | torque                                            | MALF+TQ             |
-| malfunction              | area                                              | MALF+AR             |
-| malfunction              | volume                                            | MALF+VOL            |
-| measured value           | motion detector                                   | MEA+MOT             |
-| positioning command      | motion detector                                   | COM.POS+MOT         |
-| malfunction              | motion detector                                   | MALF+MOT            |
-| measured value           | smoke detector                                    | MEA+SM              |
-| positioning command      | smoke detector                                    | COM.POS+SM          |
-| malfunction              | smoke detector                                    | MALF+SM             |
-| measured value           | gas quantity                                      | MEA+GAS             |
-| positioning command      | gas quantity                                      | COM.POS+GAS         |
-| measured value           | leakage                                           | MEA+LEA             |
-| positioning command      | leakage                                           | COM.POS+LEA         |
-| malfunction              | leakage                                           | MALF+LEA            |
-| measured value           | steam quantity                                    | MEA+STE             |
-| positioning command      | steam quantity                                    | COM.POS+STE         |
-| malfunction              | steam quantity                                    | MALF+STE            |
-| positioning command      | electrical reactive power                         | COM.POS+POW.EL.REA  |
-| positioning command      | apparent electrical power                         | COM.POS+POW.EL.AP   |
-| positioning command      | electric voltage                                  | COM.POS+V           |
-| positioning command      | electrical contact                                | COM.POS+COTC.EL     |
-| positioning command      | water quantity                                    | COM.POS+WS          |
-| malfunction              | wind                                              | MALF+WIND           |
-| malfunction              | wind speed                                        | MALF+WIND.SPE       |
-| malfunction              | wind direction                                    | MALF+WIND.DRCN      |
-| malfunction              | electrical reactive power                         | MALF+POW.EL.REA     |
-| malfunction              | apparent electrical power                         | MALF+POW.EL.AP      |
-| malfunction              | electric voltage                                  | MALF+V              |
-| malfunction              | electrical contact                                | MALF+COTC.EL        |
-| malfunction              | wind force                                        | MALF+WIND.FOR       |
-| malfunction              | water quantity                                    | MALF+WS             |
-| malfunction              | total volatile organic compounds                  | MALF+TVOC           |
-| malfunction              | light colour                                      | MALF+LI.COLO        |
-| malfunction              | degree of closure                                 | MALF+DEG.CLOS       |
-| malfunction              | degree of opening                                 | MALF+DEG.OP         |
-| measured value           | solar radiation                                   | MEA+SOL.RADI        |
-| positioning command      | operating time                                    | COM.POS+OPR.TIM     |
-| status message           | maintenance message                               | STAT+MM             |
-| malfunction              | rotation speed                                    | MALF+NROT           |
-| malfunction              | delivery head                                     | MALF+DELH           |
-| malfunction              | position                                          | MALF+POS            |
-| malfunction              | red light intensity                               | MALF+LI.INT.RED     |
-| malfunction              | green light intensity                             | MALF+LI.INT.GRE     |
-| malfunction              | blue light intensity                              | MALF+LI.INT.BLU     |
-| malfunction              | angle position                                    | MALF+POS.AN         |
-| malfunction              | shading position                                  | MALF+POS.SHA        |
-| malfunction              | movement command                                  | MALF+COM.MOV        |
-| measured value           | mode                                              | MEA+MOD             |
-| switching command        | main switching command                            | COM.SWI+MN          |
-| malfunction              | collective malfunction message                    | MALF+COL            |
-| status message           | off                                               | STAT+OFF            |
-| status message           | on                                                | STAT+ON             |
-| switching command        | off                                               | COM.SWI+OFF         |
-| switching command        | on                                                | COM.SWI+ON          |
-| equipment signal         | heating characteristic curve corner point         | EQ+HCC.CP           |
-| status message           | stop                                              | STAT+STOP           |
-| switching command        | stop                                              | COM.SWI+STOP        |
-| malfunction              | stop                                              | MALF+STOP           |
-| switching command        | step 1                                            | COM.SWI+STEP.1      |
-| switching command        | step 2                                            | COM.SWI+STEP.2      |
-| switching command        | step 3                                            | COM.SWI+STEP.3      |
-| switching command        | step 4                                            | COM.SWI+STEP.4      |
-| switching command        | step 5                                            | COM.SWI+STEP.5      |
-| switching command        | step 6                                            | COM.SWI+STEP.6      |
-| switching command        | step 7                                            | COM.SWI+STEP.7      |
-| switching command        | step 8                                            | COM.SWI+STEP.8      |
-| switching command        | step 9                                            | COM.SWI+STEP.9      |
-| switching command        | step 10                                           | COM.SWI+STEP.10     |
-| status message           | step 1                                            | STAT+STEP.1         |
-| status message           | step 2                                            | STAT+STEP.2         |
-| status message           | step 3                                            | STAT+STEP.3         |
-| status message           | step 4                                            | STAT+STEP.4         |
-| status message           | step 5                                            | STAT+STEP.5         |
-| status message           | step 6                                            | STAT+STEP.6         |
-| status message           | step 7                                            | STAT+STEP.7         |
-| status message           | step 8                                            | STAT+STEP.8         |
-| status message           | step 9                                            | STAT+STEP.9         |
-| status message           | step 10                                           | STAT+STEP.10        |
-| alarm                    | gas                                               | ALA+GAS             |
-| alarm                    | pre-alarm                                         | ALA+PR              |
-| alarm                    | collective pre-alarm                              | ALA+COL.PR          |
-| malfunction              | malfunction shut-down                             | MALF+SHDO           |
-| warning                  | collective warning                                | WARN+COL            |
-| maintenance message      | collective maintenance                            | MM+COL.MNT          |
-| alarm                    | fire safety                                       | ALA+FIRE            |
-| switching command        | night operation                                   | COM.SWI+OPR.NIG     |
-| status message           | night operation                                   | STAT+OPR.NIG        |
-| switching command        | day operation                                     | COM.SWI+OPR.DAY     |
-| status message           | day operation                                     | STAT+OPR.DAY        |
-| switching command        | cool down protection                              | COM.SWI+COOD.PT     |
-| measured value           | sunshine                                          | MEA+SUNS            |
-| malfunction              | sunshine                                          | MALF+SUNS           |
-| measured value           | cloudiness                                        | MEA+CLOUD           |
-| malfunction              | cloudiness                                        | MALF+CLOUD          |
-| control                  | control loop                                      | CTRL+CTRL.LOO       |
-| measured value           | quantity                                          | MEA+QUA             |
-| malfunction              | quantity                                          | MALF+QUA            |
-| control                  | remote request                                    | CTRL+REM.REQ        |
-| control                  | remote access                                     | CTRL+REM.ACCS       |
-| control                  | remote mode                                       | CTRL+REM.MOD        |
-| equipment signal         | operating principle                               | EQ+OPR.PRINC        |
-| equipment signal         | anti-lock                                         | EQ+ANTL             |
-| control                  | remote acknowledgement                            | CTRL+REM.ACK        |
-| controlled value         | absolute humidity                                 | CV+HUM.ABS          |
-| controlled value         | illuminance                                       | CV+LUX              |
-| controlled value         | operating time                                    | CV+OPR.TIM          |
-| controlled value         | rotation speed                                    | CV+NROT             |
-| controlled value         | pressure                                          | CV+P                |
-| controlled value         | pressure difference                               | CV+P.DIF            |
-| controlled value         | electrical power                                  | CV+POW.EL           |
-| controlled value         | delivery head                                     | CV+DELH             |
-| controlled value         | filling level                                     | CV+LEV.FILL         |
-| controlled value         | global radiation                                  | CV+GL.RADI          |
-| controlled value         | heating power                                     | CV+POW.H            |
-| controlled value         | heating/cooling power                             | CV+POW.HC           |
-| controlled value         | cooling energy                                    | CV+EN.C             |
-| controlled value         | carbon dioxide (CO2)                              | CV+CO2              |
-| controlled value         | carbon monoxide (CO)                              | CV+CO               |
-| controlled value         | cooling power                                     | CV+POW.C            |
-| controlled value         | mass flow                                         | CV+MF               |
-| controlled value         | position                                          | CV+POS              |
-| controlled value         | presence                                          | CV+PRES             |
-| controlled value         | total volatile organic compounds                  | CV+TVOC             |
-| controlled value         | rain                                              | CV+RAIN             |
-| controlled value         | relative humidity                                 | CV+HUM.REL          |
-| controlled value         | electrical energy                                 | CV+EN.EL            |
-| controlled value         | temperature                                       | CV+T                |
-| controlled value         | temperature difference                            | CV+T.DIF            |
-| controlled value         | volume flow                                       | CV+VF               |
-| controlled value         | heating energy                                    | CV+EN.H             |
-| controlled value         | wind                                              | CV+WIND             |
-| controlled value         | wind speed                                        | CV+WIND.SPE         |
-| controlled value         | wind direction                                    | CV+WIND.DRCN        |
-| controlled value         | velocity                                          | CV+VC               |
-| controlled value         | electrical reactive power                         | CV+POW.EL.REA       |
-| controlled value         | apparent electrical power                         | CV+POW.EL.AP        |
-| controlled value         | electric voltage                                  | CV+V                |
-| controlled value         | electrical contact                                | CV+COTC.EL          |
-| controlled value         | degree of closure                                 | CV+DEG.CLOS         |
-| controlled value         | degree of opening                                 | CV+DEG.OP           |
-| controlled value         | wind force                                        | CV+WIND.FOR         |
-| controlled value         | water quantity                                    | CV+WS               |
-| controlled value         | light colour                                      | CV+LI.COLO          |
-| controlled value         | red light intensity                               | CV+LI.INT.RED       |
-| controlled value         | green light intensity                             | CV+LI.INT.GRE       |
-| controlled value         | blue light intensity                              | CV+LI.INT.BLU       |
-| controlled value         | angle position                                    | CV+POS.AN           |
-| controlled value         | shading position                                  | CV+POS.SHA          |
-| controlled value         | movement command                                  | CV+COM.MOV          |
-| controlled value         | frequency                                         | CV+FQ               |
-| controlled value         | energy                                            | CV+EN               |
-| controlled value         | enthalpy                                          | CV+ENTA             |
-| controlled value         | power factor                                      | CV+PF               |
-| controlled value         | PM10 Level                                        | CV+PM10             |
-| controlled value         | PM25 Level                                        | CV+PM25             |
-| controlled value         | active power                                      | CV+POW.ACT          |
-| controlled value         | capacity sensor                                   | CV+CAP              |
-| controlled value         | conductivity sensor                               | CV+CONDC            |
-| controlled value         | electric current                                  | CV+EL.CUR           |
-| controlled value         | current angle                                     | CV+CUR.AN           |
-| controlled value         | current imbalance                                 | CV+CUR.IMB          |
-| controlled value         | current magnitude                                 | CV+CUR.MAG          |
-| controlled value         | total harmonic current distortion                 | CV+THDC             |
-| controlled value         | direction                                         | CV+DRCN             |
-| controlled value         | grains sensor                                     | CV+GRAIN            |
-| controlled value         | luminous flux                                     | CV+LI.FLU           |
-| controlled value         | luminous intensity                                | CV+LI.INT           |
-| controlled value         | complex power                                     | CV+POW.CMX          |
-| controlled value         | precipitation                                     | CV+PREC             |
-| controlled value         | atmospheric pressure                              | CV+P.ATM            |
-| controlled value         | static pressure                                   | CV+P.STC            |
-| controlled value         | dry bulb temperature                              | CV+T.DRYB           |
-| time program             | presence release                                  | PRG.TIM+PRES.RELE   |
-| switching command        | energy mode                                       | COM.SWI+MOD.EN      |
-| malfunction              | counter                                           | MALF+CN             |
-| positioning command      | counter                                           | COM.POS+CN          |
-| measured value           | counter                                           | MEA+CN              |
-| controlled value         | counter                                           | CV+CN               |
-| time program             | follow-up time                                    | PRG.TIM+TIM.FU      |
-| status message           | automatic                                         | STAT+AUTO           |
-| switching command        | smoke extraction                                  | COM.SWI+SM.ETA      |
-| switching command        | sequence control                                  | COM.SWI+CTRL.SEQ    |
-| malfunction              | energy level                                      | MALF+LEV.EN         |
-| positioning command      | energy level                                      | COM.POS+LEV.EN      |
-| measured value           | energy level                                      | MEA+LEV.EN          |
-| controlled value         | energy level                                      | CV+LEV.EN           |
-| measured value           | height                                            | MEA+HEI             |
-| positioning command      | height                                            | COM.POS+HEI         |
-| malfunction              | height                                            | MALF+HEI            |
-| controlled value         | height                                            | CV+HEI              |
-| measured value           | duration                                          | MEA+DUR             |
-| positioning command      | duration                                          | COM.POS+DUR         |
-| malfunction              | duration                                          | MALF+DUR            |
-| controlled value         | duration                                          | CV+DUR              |
-| status message           | synchronization                                   | STAT+SYNC           |
-| control                  | standstill control                                | CTRL+SST            |
-| control                  | start-up control                                  | CTRL+STUP           |
-| control                  | simulation active                                 | CTRL+SIM.ACT        |
-| control                  | adaptive tuning                                   | CTRL+ADAP           |
-| PID control              | proportional action coefficient                   | PID+Kp              |
-| PID control              | rate time                                         | PID+Td              |
-| control                  | lower switching value                             | CTRL+SV.LOW         |
-| control                  | upper switching value                             | CTRL+SV.UP          |
-| control                  | differential gap                                  | CTRL+SV.GAP         |
-| PID control              | time constant                                     | PID+T1              |
-| PID control              | derivative action coefficient                     | PID+KD              |
-| PID control              | sampler                                           | PID+SAM             |
-| PID control              | damping ratio                                     | PID+THETA           |
-| PID control              | integral action coefficient                       | PID+KI              |
-| PID control              | integral action time                              | PID+TI              |
-| PID control              | dead time                                         | PID+Tt              |
-| alarm                    | condensation                                      | ALA+COND            |
-| PID control              | process area                                      | PID+AR.PRO          |
-| PID control              | tune band                                         | PID+TUB             |
-| control                  | dp variable                                       | CTRL+DPV            |
-| control                  | dp constant                                       | CTRL+DPC            |
-| measured value           | number of executions                              | MEA+NEX             |
-| control                  | direction of action                               | CTRL+DOA            |
-| malfunction              | anti-freezing function                            | MALF+AFF            |
-| control                  | humidify                                          | CTRL+HUM            |
-| control                  | dehumidify                                        | CTRL+DE.HUM         |
-| PID control              | dead zone                                         | PID+DZ              |
-| PID control              | saturation                                        | PID+SATU            |
-| PID control              | control parameter                                 | PID+CTRL.PRM        |
-| measured value           | time remaining                                    | MEA+TIM.RMN         |
-| malfunction              | wire breakage                                     | MALF+WIR.BREAK      |
-| PID control              | preprocessor                                      | PID+PRO.PRE         |
-| PID control              | control output                                    | PID+CTRL.OUT        |
-| control                  | pulse-width modulation                            | CTRL+PWM            |
-| status message           | operating mode                                    | STAT+OPR.MOD        |
-| switching command        | operating mode                                    | COM.SWI+OPR.MOD     |
-| malfunction              | operating mode                                    | MALF+OPR.MOD        |
-| status message           | collective maintenance                            | STAT+COL.MNT        |
-| status message           | on/off                                            | STAT+ON.OFF         |
-| switching command        | on/off                                            | COM.SWI+ON.OFF      |
-| malfunction              | final error                                       | MALF+ERR.FNL        |
-| control                  | lower controller limit                            | CTRL+LIM.LOW        |
-| control                  | upper controller limit                            | CTRL+LIM.UP         |
-| status message           | time program                                      | STAT+PRG.TIM        |
-| equipment signal         | setting                                           | EQ+SETT             |
-| control                  | direct acting                                     | CTRL+DIR.ACTG       |
-| calculated value         | absolute humidity                                 | CALCV+HUM.ABS       |
-| calculated value         | acceleration                                      | CALCV+ACC           |
-| calculated value         | active power                                      | CALCV+POW.ACT       |
-| calculated value         | angle position                                    | CALCV+POS.AN        |
-| calculated value         | apparent electrical power                         | CALCV+POW.EL.AP     |
-| calculated value         | area                                              | CALCV+AR            |
-| calculated value         | atmospheric pressure                              | CALCV+P.ATM         |
-| calculated value         | blue light intensity                              | CALCV+LI.INT.BLU    |
-| calculated value         | capacity sensor                                   | CALCV+CAP           |
-| calculated value         | carbon dioxide (CO2)                              | CALCV+CO2           |
-| calculated value         | carbon monoxide (CO)                              | CALCV+CO            |
-| calculated value         | cloudiness                                        | CALCV+CLOUD         |
-| calculated value         | complex power                                     | CALCV+POW.CMX       |
-| calculated value         | conductivity sensor                               | CALCV+CONDC         |
-| calculated value         | cooling energy                                    | CALCV+EN.C          |
-| calculated value         | cooling power                                     | CALCV+POW.C         |
-| calculated value         | counter                                           | CALCV+CN            |
-| calculated value         | currency                                          | CALCV+CURR          |
-| calculated value         | current angle                                     | CALCV+CUR.AN        |
-| calculated value         | current imbalance                                 | CALCV+CUR.IMB       |
-| calculated value         | current magnitude                                 | CALCV+CUR.MAG       |
-| calculated value         | daytime                                           | CALCV+DYT           |
-| calculated value         | degree day number                                 | CALCV+DDN           |
-| calculated value         | degree of closure                                 | CALCV+DEG.CLOS      |
-| calculated value         | degree of opening                                 | CALCV+DEG.OP        |
-| calculated value         | delivery head                                     | CALCV+DELH          |
-| calculated value         | density                                           | CALCV+DEN           |
-| calculated value         | diffuse irradiance                                | CALCV+IRR.DIFU      |
-| calculated value         | direct normal irradiance                          | CALCV+DNI           |
-| calculated value         | direction                                         | CALCV+DRCN          |
-| calculated value         | dry bulb temperature                              | CALCV+T.DRYB        |
-| calculated value         | duration                                          | CALCV+DUR           |
-| calculated value         | electric current                                  | CALCV+EL.CUR        |
-| calculated value         | electric voltage                                  | CALCV+V             |
-| calculated value         | electrical contact                                | CALCV+COTC.EL       |
-| calculated value         | electrical energy                                 | CALCV+EN.EL         |
-| calculated value         | electrical power                                  | CALCV+POW.EL        |
-| calculated value         | electrical reactive power                         | CALCV+POW.EL.REA    |
-| calculated value         | energy                                            | CALCV+EN            |
-| calculated value         | energy level                                      | CALCV+LEV.EN        |
-| calculated value         | enthalpy                                          | CALCV+ENTA          |
-| calculated value         | entrophy                                          | CALCV+ENTO          |
-| calculated value         | filling level                                     | CALCV+LEV.FILL      |
-| calculated value         | force                                             | CALCV+FOR           |
-| calculated value         | frequency                                         | CALCV+FQ            |
-| calculated value         | gas quantity                                      | CALCV+GAS           |
-| calculated value         | global horizontal irradiance                      | CALCV+GHI           |
-| calculated value         | global radiation                                  | CALCV+GL.RADI       |
-| calculated value         | global tilted irradiance                          | CALCV+GTI           |
-| calculated value         | grains sensor                                     | CALCV+GRAIN         |
-| calculated value         | green light intensity                             | CALCV+LI.INT.GRE    |
-| calculated value         | heating energy                                    | CALCV+EN.H          |
-| calculated value         | heating power                                     | CALCV+POW.H         |
-| calculated value         | heating/cooling power                             | CALCV+POW.HC        |
-| calculated value         | humidity                                          | CALCV+HUM           |
-| calculated value         | illuminance                                       | CALCV+LUX           |
-| calculated value         | irradiance                                        | CALCV+IRR           |
-| calculated value         | leakage                                           | CALCV+LEA           |
-| calculated value         | length                                            | CALCV+LEN           |
-| calculated value         | height                                            | CALCV+HEI           |
-| calculated value         | light colour                                      | CALCV+LI.COLO       |
-| calculated value         | luminous flux                                     | CALCV+LI.FLU        |
-| calculated value         | luminous intensity                                | CALCV+LI.INT        |
-| calculated value         | mass                                              | CALCV+M             |
-| calculated value         | mass flow                                         | CALCV+MF            |
-| calculated value         | mode                                              | CALCV+MOD           |
-| calculated value         | motion detector                                   | CALCV+MOT           |
-| calculated value         | movement command                                  | CALCV+COM.MOV       |
-| calculated value         | number of executions                              | CALCV+NEX           |
-| calculated value         | operating time                                    | CALCV+OPR.TIM       |
-| calculated value         | operative temperature                             | CALCV+T.OPR         |
-| calculated value         | PM10 Level                                        | CALCV+PM10          |
-| calculated value         | PM25 Level                                        | CALCV+PM25          |
-| calculated value         | position                                          | CALCV+POS           |
-| calculated value         | power                                             | CALCV+POW           |
-| calculated value         | power factor                                      | CALCV+PF            |
-| calculated value         | precipitation                                     | CALCV+PREC          |
-| calculated value         | presence                                          | CALCV+PRES          |
-| calculated value         | pressure                                          | CALCV+P             |
-| calculated value         | pressure difference                               | CALCV+P.DIF         |
-| calculated value         | quantity                                          | CALCV+QUA           |
-| calculated value         | radiant temperature                               | CALCV+T.RADI        |
-| calculated value         | radiation                                         | CALCV+RADI          |
-| calculated value         | rain                                              | CALCV+RAIN          |
-| calculated value         | red light intensity                               | CALCV+LI.INT.RED    |
-| calculated value         | relative humidity                                 | CALCV+HUM.REL       |
-| calculated value         | rotation speed                                    | CALCV+NROT          |
-| calculated value         | shading position                                  | CALCV+POS.SHA       |
-| calculated value         | smoke detector                                    | CALCV+SM            |
-| calculated value         | solar irradiance                                  | CALCV+SOL.IRR       |
-| calculated value         | solar radiation                                   | CALCV+SOL.RADI      |
-| calculated value         | sound                                             | CALCV+SOU           |
-| calculated value         | static pressure                                   | CALCV+P.STC         |
-| calculated value         | steam                                             | CALCV+STE           |
-| calculated value         | sunshine                                          | CALCV+SUNS          |
-| calculated value         | temperature                                       | CALCV+T             |
-| calculated value         | temperature difference                            | CALCV+T.DIF         |
-| calculated value         | time                                              | CALCV+TIM           |
-| calculated value         | time remaining                                    | CALCV+TIM.RMN       |
-| calculated value         | torque                                            | CALCV+TQ            |
-| calculated value         | total harmonic current distortion                 | CALCV+THDC          |
-| calculated value         | total volatile organic compounds                  | CALCV+TVOC          |
-| calculated value         | velocity                                          | CALCV+VC            |
-| calculated value         | voltage angle                                     | CALCV+V.AN          |
-| calculated value         | voltage imbalance                                 | CALCV+V.IMB         |
-| calculated value         | voltage magnitude                                 | CALCV+V.MAG         |
-| calculated value         | volume                                            | CALCV+VOL           |
-| calculated value         | volume flow                                       | CALCV+VF            |
-| calculated value         | water quantity                                    | CALCV+WS            |
-| calculated value         | wet bulb temperature                              | CALCV+T.WETB        |
-| calculated value         | wind                                              | CALCV+WIND          |
-| calculated value         | wind direction                                    | CALCV+WIND.DRCN     |
-| calculated value         | wind force                                        | CALCV+WIND.FOR      |
-| calculated value         | wind speed                                        | CALCV+WIND.SPE      |
-| measured value           | partition wall                                    | MEA+PAW             |
-| positioning command      | partition wall                                    | COM.POS+PAW         |
-| malfunction              | partition wall                                    | MALF+PAW            |
-| controlled value         | partition wall                                    | CV+PAW              |
-| measured value           | window                                            | MEA+WIN             |
-| positioning command      | window                                            | COM.POS+WIN         |
-| malfunction              | window                                            | MALF+WIN            |
-| controlled value         | window                                            | CV+WIN              |
-| malfunction              | feedback                                          | MALF+FB             |
-| malfunction              | remote acknowledgement                            | MALF+REM.ACK        |
-| status message           | operating principle                               | STAT+OPR.PRINC      |
-| status message           | not ready for operation                           | STAT+OPR.RDY.OFF    |
-| malfunction              | not ready for operation                           | MALF+OPR.RDY.OFF    |
-| malfunction              | gas alarm                                         | MALF+ALA.GAS        |
-| switching command        | ready for operation                               | COM.SWI+OPR.RDY     |
-| PID control              | direction of action                               | PID+DOA             |
-| allocation               | maintenance message                               | ALL+MM              |
-| status message           | button                                            | STAT+BT             |
-| feedback                 | signal                                            | FB+SIG              |
-| time program             | night reduction                                   | PRG.TIM+NIG.REDU    |
-| PID control              | malfunction                                       | PID+MALF            |
-| alarm                    | maintenance message                               | ALA+MM              |
-| switching command        | direction of action                               | COM.SWI+DOA         |
-| feedback                 | allocation                                        | FB+ALL              |
-| switching command        | remote acknowledgement                            | COM.SWI+REM.ACK     |
-| malfunction              | alarm                                             | MALF+ALA            |
-| time program             | anti-lock                                         | PRG.TIM+ANTL        |
-| feedback                 | remote acknowledgement                            | FB+REM.ACK          |
-| display                  | on                                                | DIS+ON              |
-| status message           | unlocking device                                  | STAT+UD             |
-| feedback                 | efficiency                                        | FB+EF               |
-| feedback                 | malfunction                                       | FB+MALF             |
-| feedback                 | cool down protection                              | FB+COOD.PT          |
-| feedback                 | switching command                                 | FB+COM.SWI          |
-| feedback                 | mode                                              | FB+MOD              |
-| alarm                    | off                                               | ALA+OFF             |
-| maintenance message      | release                                           | MM+RELE             |
-| alarm                    | collective fire safety                            | ALA+COL.FIRE        |
-| malfunction              | measured value                                    | MALF+MEA            |
-| alarm                    | collective malfunction message                    | ALA+COL             |
-| alarm                    | on                                                | ALA+ON              |
-| controlled value         | on                                                | CV+ON               |
-| controlled value         | off                                               | CV+OFF              |
-| switching command        | automatic                                         | COM.SWI+AUTO        |
-| controlled value         | humidity                                          | CV+HUM              |
-| control                  | modulating control                                | CTRL+MODU           |
-| control                  | ventilation                                       | CTRL+VENT           |
-| switching command        | maximum economy                                   | COM.SWI+ECO.MAX     |
-| calculated value         | load                                              | CALCV+LOA           |
-| controlled value         | load                                              | CV+LOA              |
-| malfunction              | load                                              | MALF+LOA            |
-| measured value           | load                                              | MEA+LOA             |
-| positioning command      | load                                              | COM.POS+LOA         |
-| controlled value         | power                                             | CV+POW              |
-| controlled value         | time program                                      | CV+PRG.TIM          |
-| control                  | communication                                     | CTRL+COMUC          |
-| switching command        | heating/cooling switchover                        | COM.SWI+H.C         |
-| control                  | start/stop control                                | CTRL+STRT.STOP      |
-| switching command        | cooling mode                                      | COM.SWI+MOD.C       |
-| switching command        | heating mode                                      | COM.SWI+MOD.H       |
-| measured value           | cooling mode                                      | MEA+MOD.C           |
-| measured value           | heating mode                                      | MEA+MOD.H           |
-| control                  | three-point control                               | CTRL+3PC            |
-| alarm                    | carbon monoxide (CO)                              | ALA+CO              |
-| alarm                    | carbon dioxide (CO2)                              | ALA+CO2             |
-| control                  | energy efficiency                                 | CTRL+EN.EF          |
-| control                  | two-point control                                 | CTRL+2PC            |
-| measured value           | switch-on operations                              | MEA+OPR.ON          |
-| measured value           | duty cycle                                        | MEA+DUT             |
-| controlled value         | level                                             | CV+LEV              |
-| malfunction              | level                                             | MALF+LEV            |
-| measured value           | level                                             | MEA+LEV             |
-| positioning command      | level                                             | COM.POS+LEV         |
-| monitored value          | position                                          | MONV+POS            |
-| monitored value          | pressure                                          | MONV+P              |
-| monitored value          | temperature                                       | MONV+T              |
-| monitored value          | humidity                                          | MONV+HUM            |
-| equipment signal         | cooling characteristic curve corner point         | EQ+CCC.CP           |
-| equipment signal         | cooling characteristic curve exponent             | EQ+CCC.EXP          |
-| equipment signal         | cooling characteristic curve parallel shift       | EQ+CCC.PSHI         |
-| equipment signal         | cooling characteristic curve steepness            | EQ+CCC.STPN         |
-| equipment signal         | cooling characteristic curve                      | EQ+CCC              |
-| equipment signal         | heating characteristic curve                      | EQ+HCC              |
-| status message           | start                                             | STAT+STRT           |
-| malfunction              | start                                             | MALF+STRT           |
-| switching command        | start                                             | COM.SWI+STRT        |
-| switching command        | holiday                                           | COM.SWI+HOLID1      |
-| switching command        | next operating mode                               | COM.SWI+OPR.MOD.NXT |
-| status message           | sequence control                                  | STAT+CTRL.SEQ       |
-| monitored value          | wind speed                                        | MONV+WIND.SPE       |
-| status message           | fire safety                                       | STAT+FIRE           |
-| feedback                 | operating mode                                    | FB+OPR.MOD          |
-| status message           | thermoelectric overload                           | STAT+THEL.OVL       |
-| alarm                    | pressure                                          | ALA+P               |
-| malfunction              | fuse outage                                       | MALF+FUSE           |
-| calculated value         | speed                                             | CALCV+SPE           |
-| controlled value         | speed                                             | CV+SPE              |
-| malfunction              | speed                                             | MALF+SPE            |
-| measured value           | speed                                             | MEA+SPE             |
-| positioning command      | speed                                             | COM.POS+SPE         |
-| switching command        | summer/winter switchover                          | COM.SWI+SU.WI       |
-| switching command        | summer/winter compensation                        | COM.SWI+SU.WI.CMPS  |
-| calculated value         | soil moisture                                     | CALCV+SMST          |
-| controlled value         | soil moisture                                     | CV+SMST             |
-| measured value           | soil moisture                                     | MEA+SMST            |
-| PID control              | controller input                                  | PID+CTRL.IN         |
-| alarm                    | button                                            | ALA+BT              |
-| status message           | remote acknowledgement                            | STAT+REM.ACK        |
-| control                  | controller output                                 | CTRL+CTRL.OUT       |
-| control                  | controller input                                  | CTRL+CTRL.IN        |
-| status message           | electrical                                        | STAT+EL             |
-| malfunction              | electrical                                        | MALF+EL             |
-| alarm                    | main                                              | ALA+MN              |
-| display                  | lamp                                              | DIS+LMP             |
-| maintenance message      | replacement                                       | MM+RPLC             |
-| button                   | reset                                             | BT+RST              |
-| status message           | sanitary message                                  | STAT+SAN            |
-| maintenance message      | sanitary message                                  | MM+SAN              |
-| alarm                    | interface                                         | ALA+IFC             |
-| display                  | button                                            | DIS+BT              |
-| calculated value         | thermoelectric contact                            | CALCV+COTC.THEL     |
-| controlled value         | thermoelectric contact                            | CV+COTC.THEL        |
-| malfunction              | thermoelectric contact                            | MALF+COTC.THEL      |
-| measured value           | thermoelectric contact                            | MEA+COTC.THEL       |
-| positioning command      | thermoelectric contact                            | COM.POS+COTC.THEL   |
-| status message           | additional message                                | STAT+ADD2           |
-| alarm                    | status message                                    | ALA+STAT            |
-| status message           | communication                                     | STAT+COMUC          |
-| alarm                    | smoke                                             | ALA+SM              |
-| calculated value         | air quality                                       | CALCV+AQ            |
-| controlled value         | air quality                                       | CV+AQ               |
-| malfunction              | air quality                                       | MALF+AQ             |
-| measured value           | air quality                                       | MEA+AQ              |
-| positioning command      | air quality                                       | COM.POS+AQ          |
-| monitored value          | air quality                                       | MONV+AQ             |
-| malfunction              | open                                              | MALF+OP             |
-| malfunction              | closed/close                                      | MALF+CL             |
-| alarm                    | open                                              | ALA+OP              |
-| alarm                    | closed/close                                      | ALA+CL              |
-| button                   | presence                                          | BT+PRES             |
-| display                  | tableau                                           | DIS+TAB             |
-| controlled value         | open                                              | CV+OP               |
-| controlled value         | closed/close                                      | CV+CL               |
-| feedback                 | remote access                                     | FB+REM.ACCS         |
-| calendar                 |                                                   | CAL+                |
-| program                  |                                                   | PRG+                |
-| unlocking device         |                                                   | UD+                 |
-| scheduler                |                                                   | SCH+                |
-| signal                   |                                                   | SIG+                |
-| automatic                |                                                   | AUTO+               |
-| command                  |                                                   | COM+                |
-| alarm                    |                                                   | ALA+                |
-| status message           |                                                   | STAT+               |
-| measured value           |                                                   | MEA+                |
-| switching command        |                                                   | COM.SWI+            |
-| positioning command      |                                                   | COM.POS+            |
-| malfunction              |                                                   | MALF+               |
-| object                   |                                                   | O+                  |
-| PID control              |                                                   | PID+                |
-| feedback                 |                                                   | FB+                 |
-| equipment signal         |                                                   | EQ+                 |
-| button                   |                                                   | BT+                 |
-| time program             |                                                   | PRG.TIM+            |
-| maintenance message      |                                                   | MM+                 |
-| allocation               |                                                   | ALL+                |
-| display                  |                                                   | DIS+                |
-| warning                  |                                                   | WARN+               |
-| control                  |                                                   | CTRL+               |
-| controlled value         |                                                   | CV+                 |
-| calculated value         |                                                   | CALCV+              |
-| monitored value          |                                                   | MONV+               |## signal type 2nd specification
+| signal type Assignment   | signal type Specification                         | BUDO               |
+|--------------------------|---------------------------------------------------|--------------------|
+| PID control              |                                                   | PID+               |
+| PID control              | PID controller (D component)                      | PID+DC             |
+| PID control              | PID controller (I component)                      | PID+IC             |
+| PID control              | PID controller (P component)                      | PID+PC             |
+| PID control              | control output                                    | PID+CTRL.OUT       |
+| PID control              | control parameter                                 | PID+CTRL.PRM       |
+| PID control              | controller input                                  | PID+CTRL.IN        |
+| PID control              | damping ratio                                     | PID+THETA          |
+| PID control              | dead time                                         | PID+Tt             |
+| PID control              | dead zone                                         | PID+DZ             |
+| PID control              | derivative action coefficient                     | PID+KD             |
+| PID control              | direction of action                               | PID+DOA            |
+| PID control              | integral action coefficient                       | PID+KI             |
+| PID control              | integral action time                              | PID+TI             |
+| PID control              | malfunction                                       | PID+MALF           |
+| PID control              | preprocessor                                      | PID+PRO.PRE        |
+| PID control              | process area                                      | PID+AR.PRO         |
+| PID control              | proportional action coefficient                   | PID+Kp             |
+| PID control              | rate time                                         | PID+Td             |
+| PID control              | reset time                                        | PID+Ti             |
+| PID control              | sampler                                           | PID+SAM            |
+| PID control              | saturation                                        | PID+SATU           |
+| PID control              | time constant                                     | PID+T1             |
+| PID control              | tune band                                         | PID+TUB            |
+| alarm                    |                                                   | ALA+               |
+| alarm                    | button                                            | ALA+BT             |
+| alarm                    | carbon dioxide (CO2)                              | ALA+CO2            |
+| alarm                    | carbon monoxide (CO)                              | ALA+CO             |
+| alarm                    | closed/close                                      | ALA+CL             |
+| alarm                    | collective fire safety                            | ALA+COL.FIRE       |
+| alarm                    | collective malfunction message                    | ALA+COL            |
+| alarm                    | collective pre-alarm                              | ALA+COL.PR         |
+| alarm                    | condensation                                      | ALA+COND           |
+| alarm                    | fire safety                                       | ALA+FIRE           |
+| alarm                    | gas                                               | ALA+GAS            |
+| alarm                    | interface                                         | ALA+IFC            |
+| alarm                    | main                                              | ALA+MN             |
+| alarm                    | maintenance message                               | ALA+MM             |
+| alarm                    | off                                               | ALA+OFF            |
+| alarm                    | on                                                | ALA+ON             |
+| alarm                    | open                                              | ALA+OP             |
+| alarm                    | pre-alarm                                         | ALA+PR             |
+| alarm                    | pressure                                          | ALA+P              |
+| alarm                    | smoke                                             | ALA+SM             |
+| alarm                    | status message                                    | ALA+STAT           |
+| allocation               |                                                   | ALL+               |
+| allocation               | maintenance message                               | ALL+MM             |
+| automatic                |                                                   | AUTO+              |
+| button                   |                                                   | BT+                |
+| button                   | presence                                          | BT+PRES            |
+| button                   | reset                                             | BT+RST             |
+| calculated value         |                                                   | CALC+              |
+| calculated value         | PM10 Level                                        | CALC+PM10          |
+| calculated value         | PM25 Level                                        | CALC+PM25          |
+| calculated value         | absolute humidity                                 | CALC+HUM.ABS       |
+| calculated value         | acceleration                                      | CALC+ACC           |
+| calculated value         | active power                                      | CALC+POW.ACT       |
+| calculated value         | air quality                                       | CALC+AQ            |
+| calculated value         | angle position                                    | CALC+POS.AN        |
+| calculated value         | apparent electrical power                         | CALC+POW.AP        |
+| calculated value         | area                                              | CALC+AR            |
+| calculated value         | atmospheric pressure                              | CALC+P.ATM         |
+| calculated value         | blue light intensity                              | CALC+LI.BLU        |
+| calculated value         | capacity sensor                                   | CALC+CAP           |
+| calculated value         | carbon dioxide (CO2)                              | CALC+CO2           |
+| calculated value         | carbon monoxide (CO)                              | CALC+CO            |
+| calculated value         | cloudiness                                        | CALC+CLOUD         |
+| calculated value         | complex power                                     | CALC+POW.CMX       |
+| calculated value         | conductivity                                      | CALC+CONDC         |
+| calculated value         | cooling energy                                    | CALC+EN.C          |
+| calculated value         | cooling power                                     | CALC+POW.C         |
+| calculated value         | counter                                           | CALC+CN            |
+| calculated value         | currency                                          | CALC+CURR          |
+| calculated value         | current angle                                     | CALC+CUR.AN        |
+| calculated value         | current imbalance                                 | CALC+CUR.IMB       |
+| calculated value         | current magnitude                                 | CALC+CUR.MAG       |
+| calculated value         | daytime                                           | CALC+DYT           |
+| calculated value         | degree day number                                 | CALC+DDN           |
+| calculated value         | degree of closure                                 | CALC+DEG.CLOS      |
+| calculated value         | degree of opening                                 | CALC+DEG.OP        |
+| calculated value         | delivery head                                     | CALC+DELH          |
+| calculated value         | density                                           | CALC+DEN           |
+| calculated value         | diffuse irradiance                                | CALC+IRR.DIFU      |
+| calculated value         | direct normal irradiance                          | CALC+DNI           |
+| calculated value         | direction                                         | CALC+DRC           |
+| calculated value         | dry bulb temperature                              | CALC+T.DRYB        |
+| calculated value         | duration                                          | CALC+DUR           |
+| calculated value         | electric current                                  | CALC+EL.CUR        |
+| calculated value         | electric voltage                                  | CALC+V             |
+| calculated value         | electrical contact                                | CALC+COTC.EL       |
+| calculated value         | electrical energy                                 | CALC+EN.EL         |
+| calculated value         | electrical power                                  | CALC+POW.EL        |
+| calculated value         | electrical reactive power                         | CALC+POW.REA       |
+| calculated value         | energy                                            | CALC+EN            |
+| calculated value         | energy level                                      | CALC+LVL.EN        |
+| calculated value         | enthalpy                                          | CALC+ENTA          |
+| calculated value         | entrophy                                          | CALC+ENTO          |
+| calculated value         | filling level                                     | CALC+LVL.FILL      |
+| calculated value         | force                                             | CALC+FOR           |
+| calculated value         | frequency                                         | CALC+FQ            |
+| calculated value         | gas quantity                                      | CALC+GAS           |
+| calculated value         | global horizontal irradiance                      | CALC+GHI           |
+| calculated value         | global radiation                                  | CALC+GL.RADI       |
+| calculated value         | global tilted irradiance                          | CALC+GTI           |
+| calculated value         | grains sensor                                     | CALC+GRAIN         |
+| calculated value         | green light intensity                             | CALC+LI.GRE        |
+| calculated value         | heating energy                                    | CALC+EN.H          |
+| calculated value         | heating power                                     | CALC+POW.H         |
+| calculated value         | heating/cooling power                             | CALC+POW.HC        |
+| calculated value         | height                                            | CALC+HEI           |
+| calculated value         | humidity                                          | CALC+HUM           |
+| calculated value         | illuminance                                       | CALC+LUX           |
+| calculated value         | irradiance                                        | CALC+IRR           |
+| calculated value         | leakage                                           | CALC+LEA           |
+| calculated value         | length                                            | CALC+LEN           |
+| calculated value         | light colour                                      | CALC+LI.COLO       |
+| calculated value         | load                                              | CALC+LOA           |
+| calculated value         | luminous flux                                     | CALC+LI.FLU        |
+| calculated value         | luminous intensity                                | CALC+LI.INT        |
+| calculated value         | mass                                              | CALC+M             |
+| calculated value         | mass flow                                         | CALC+MF            |
+| calculated value         | mode                                              | CALC+MOD           |
+| calculated value         | motion detector                                   | CALC+MOT           |
+| calculated value         | movement command                                  | CALC+COM.MOV       |
+| calculated value         | number of executions                              | CALC+NEX           |
+| calculated value         | operating time                                    | CALC+OPR.TIM       |
+| calculated value         | operative temperature                             | CALC+T.OPR         |
+| calculated value         | position                                          | CALC+POS           |
+| calculated value         | power                                             | CALC+POW           |
+| calculated value         | power factor                                      | CALC+PF            |
+| calculated value         | precipitation                                     | CALC+PREC          |
+| calculated value         | presence                                          | CALC+PRES          |
+| calculated value         | pressure                                          | CALC+P             |
+| calculated value         | pressure difference                               | CALC+P.DIF         |
+| calculated value         | quantity                                          | CALC+QUA           |
+| calculated value         | radiant temperature                               | CALC+T.RADI        |
+| calculated value         | radiation                                         | CALC+RADI          |
+| calculated value         | rain                                              | CALC+RAIN          |
+| calculated value         | red light intensity                               | CALC+LI.RED        |
+| calculated value         | relative humidity                                 | CALC+HUM.REL       |
+| calculated value         | rotation speed                                    | CALC+NROT          |
+| calculated value         | shading position                                  | CALC+POS.SHA       |
+| calculated value         | smoke detector                                    | CALC+SM            |
+| calculated value         | soil moisture                                     | CALC+SMST          |
+| calculated value         | solar irradiance                                  | CALC+SOL.IRR       |
+| calculated value         | solar radiation                                   | CALC+SOL.RADI      |
+| calculated value         | sound                                             | CALC+SOU           |
+| calculated value         | speed                                             | CALC+SPE           |
+| calculated value         | static pressure                                   | CALC+P.STC         |
+| calculated value         | steam                                             | CALC+STE           |
+| calculated value         | sunshine                                          | CALC+SUNS          |
+| calculated value         | temperature                                       | CALC+T             |
+| calculated value         | temperature difference                            | CALC+T.DIF         |
+| calculated value         | thermoelectric contact                            | CALC+COTC.THEL     |
+| calculated value         | time                                              | CALC+TIM           |
+| calculated value         | time remaining                                    | CALC+TIM.RMN       |
+| calculated value         | torque                                            | CALC+TQ            |
+| calculated value         | total harmonic current distortion                 | CALC+THDC          |
+| calculated value         | total volatile organic compounds                  | CALC+TVOC          |
+| calculated value         | velocity                                          | CALC+VC            |
+| calculated value         | voltage angle                                     | CALC+V.AN          |
+| calculated value         | voltage imbalance                                 | CALC+V.IMB         |
+| calculated value         | voltage magnitude                                 | CALC+V.MAG         |
+| calculated value         | volume                                            | CALC+VOL           |
+| calculated value         | volume flow                                       | CALC+VF            |
+| calculated value         | water quantity                                    | CALC+WS            |
+| calculated value         | wet bulb temperature                              | CALC+T.WETB        |
+| calculated value         | wind                                              | CALC+WIND          |
+| calculated value         | wind direction                                    | CALC+WIND.DRC      |
+| calculated value         | wind force                                        | CALC+WIND.FOR      |
+| calculated value         | wind speed                                        | CALC+WIND.SPE      |
+| calendar                 |                                                   | CAL+               |
+| command                  |                                                   | COM+               |
+| control                  |                                                   | CTRL+              |
+| control                  | adaptive tuning                                   | CTRL+ADAP          |
+| control                  | communication                                     | CTRL+COMUC         |
+| control                  | control loop                                      | CTRL+CTRL.LOO      |
+| control                  | controller input                                  | CTRL+CTRL.IN       |
+| control                  | controller output                                 | CTRL+CTRL.OUT      |
+| control                  | dehumidify                                        | CTRL+DE.HUM        |
+| control                  | differential gap                                  | CTRL+SV.GAP        |
+| control                  | direct acting                                     | CTRL+DIR.ACTG      |
+| control                  | direction of action                               | CTRL+DOA           |
+| control                  | dp constant                                       | CTRL+DPC           |
+| control                  | dp variable                                       | CTRL+DPV           |
+| control                  | energy efficiency                                 | CTRL+ENEF          |
+| control                  | humidify                                          | CTRL+HUM           |
+| control                  | lower controller limit                            | CTRL+LIM.LOW       |
+| control                  | lower switching value                             | CTRL+SV.LOW        |
+| control                  | modulating control                                | CTRL+MODU          |
+| control                  | pulse-width modulation                            | CTRL+PWM           |
+| control                  | remote access                                     | CTRL+REM.ACCS      |
+| control                  | remote acknowledgement                            | CTRL+REM.ACK       |
+| control                  | remote mode                                       | CTRL+REM.MOD       |
+| control                  | remote request                                    | CTRL+REM.REQ       |
+| control                  | simulation active                                 | CTRL+SIM.ACT       |
+| control                  | standstill control                                | CTRL+SST           |
+| control                  | start-up control                                  | CTRL+STUP          |
+| control                  | start/stop control                                | CTRL+STRT.STOP     |
+| control                  | three-point control                               | CTRL+3PC           |
+| control                  | two-point control                                 | CTRL+2PC           |
+| control                  | upper controller limit                            | CTRL+LIM.UP        |
+| control                  | upper switching value                             | CTRL+SV.UP         |
+| control                  | ventilation                                       | CTRL+VNT           |
+| controlled value         |                                                   | CV+                |
+| controlled value         | PM10 Level                                        | CV+PM10            |
+| controlled value         | PM25 Level                                        | CV+PM25            |
+| controlled value         | absolute humidity                                 | CV+HUM.ABS         |
+| controlled value         | active power                                      | CV+POW.ACT         |
+| controlled value         | air quality                                       | CV+AQ              |
+| controlled value         | angle position                                    | CV+POS.AN          |
+| controlled value         | apparent electrical power                         | CV+POW.AP          |
+| controlled value         | atmospheric pressure                              | CV+P.ATM           |
+| controlled value         | blue light intensity                              | CV+LI.BLU          |
+| controlled value         | capacity sensor                                   | CV+CAP             |
+| controlled value         | carbon dioxide (CO2)                              | CV+CO2             |
+| controlled value         | carbon monoxide (CO)                              | CV+CO              |
+| controlled value         | closed/close                                      | CV+CL              |
+| controlled value         | complex power                                     | CV+POW.CMX         |
+| controlled value         | conductivity                                      | CV+CONDC           |
+| controlled value         | cooling energy                                    | CV+EN.C            |
+| controlled value         | cooling power                                     | CV+POW.C           |
+| controlled value         | counter                                           | CV+CN              |
+| controlled value         | current angle                                     | CV+CUR.AN          |
+| controlled value         | current imbalance                                 | CV+CUR.IMB         |
+| controlled value         | current magnitude                                 | CV+CUR.MAG         |
+| controlled value         | degree of closure                                 | CV+DEG.CLOS        |
+| controlled value         | degree of opening                                 | CV+DEG.OP          |
+| controlled value         | delivery head                                     | CV+DELH            |
+| controlled value         | direction                                         | CV+DRC             |
+| controlled value         | dry bulb temperature                              | CV+T.DRYB          |
+| controlled value         | duration                                          | CV+DUR             |
+| controlled value         | electric current                                  | CV+EL.CUR          |
+| controlled value         | electric voltage                                  | CV+V               |
+| controlled value         | electrical contact                                | CV+COTC.EL         |
+| controlled value         | electrical energy                                 | CV+EN.EL           |
+| controlled value         | electrical power                                  | CV+POW.EL          |
+| controlled value         | electrical reactive power                         | CV+POW.REA         |
+| controlled value         | energy                                            | CV+EN              |
+| controlled value         | energy level                                      | CV+LVL.EN          |
+| controlled value         | enthalpy                                          | CV+ENTA            |
+| controlled value         | filling level                                     | CV+LVL.FILL        |
+| controlled value         | frequency                                         | CV+FQ              |
+| controlled value         | global radiation                                  | CV+GL.RADI         |
+| controlled value         | grains sensor                                     | CV+GRAIN           |
+| controlled value         | green light intensity                             | CV+LI.GRE          |
+| controlled value         | heating energy                                    | CV+EN.H            |
+| controlled value         | heating power                                     | CV+POW.H           |
+| controlled value         | heating/cooling power                             | CV+POW.HC          |
+| controlled value         | height                                            | CV+HEI             |
+| controlled value         | humidity                                          | CV+HUM             |
+| controlled value         | illuminance                                       | CV+LUX             |
+| controlled value         | light colour                                      | CV+LI.COLO         |
+| controlled value         | load                                              | CV+LOA             |
+| controlled value         | luminous flux                                     | CV+LI.FLU          |
+| controlled value         | luminous intensity                                | CV+LI.INT          |
+| controlled value         | mass flow                                         | CV+MF              |
+| controlled value         | movement command                                  | CV+COM.MOV         |
+| controlled value         | off                                               | CV+OFF             |
+| controlled value         | on                                                | CV+ON              |
+| controlled value         | open                                              | CV+OP              |
+| controlled value         | operating time                                    | CV+OPR.TIM         |
+| controlled value         | partition wall                                    | CV+PAW             |
+| controlled value         | position                                          | CV+POS             |
+| controlled value         | power                                             | CV+POW             |
+| controlled value         | power factor                                      | CV+PF              |
+| controlled value         | precipitation                                     | CV+PREC            |
+| controlled value         | presence                                          | CV+PRES            |
+| controlled value         | pressure                                          | CV+P               |
+| controlled value         | pressure difference                               | CV+P.DIF           |
+| controlled value         | rain                                              | CV+RAIN            |
+| controlled value         | red light intensity                               | CV+LI.RED          |
+| controlled value         | relative humidity                                 | CV+HUM.REL         |
+| controlled value         | rotation speed                                    | CV+NROT            |
+| controlled value         | shading position                                  | CV+POS.SHA         |
+| controlled value         | soil moisture                                     | CV+SMST            |
+| controlled value         | speed                                             | CV+SPE             |
+| controlled value         | static pressure                                   | CV+P.STC           |
+| controlled value         | step                                              | CV+LVL             |
+| controlled value         | temperature                                       | CV+T               |
+| controlled value         | temperature difference                            | CV+T.DIF           |
+| controlled value         | thermoelectric contact                            | CV+COTC.THEL       |
+| controlled value         | time program                                      | CV+PRG.TIM         |
+| controlled value         | total harmonic current distortion                 | CV+THDC            |
+| controlled value         | total volatile organic compounds                  | CV+TVOC            |
+| controlled value         | velocity                                          | CV+VC              |
+| controlled value         | volume flow                                       | CV+VF              |
+| controlled value         | water quantity                                    | CV+WS              |
+| controlled value         | wind                                              | CV+WIND            |
+| controlled value         | wind direction                                    | CV+WIND.DRC        |
+| controlled value         | wind force                                        | CV+WIND.FOR        |
+| controlled value         | wind speed                                        | CV+WIND.SPE        |
+| controlled value         | window                                            | CV+WIN             |
+| display                  |                                                   | DIS+               |
+| display                  | button                                            | DIS+BT             |
+| display                  | lamp                                              | DIS+LMP            |
+| display                  | on                                                | DIS+ON             |
+| display                  | tableau                                           | DIS+TAB            |
+| equipment signal         |                                                   | EQ+                |
+| equipment signal         | anti-lock                                         | EQ+ANTL            |
+| equipment signal         | cooling characteristic curve                      | EQ+CCC             |
+| equipment signal         | cooling characteristic curve corner point         | EQ+CCC.CP          |
+| equipment signal         | cooling characteristic curve exponent             | EQ+CCC.EXP         |
+| equipment signal         | cooling characteristic curve parallel shift       | EQ+CCC.PSHI        |
+| equipment signal         | cooling characteristic curve steepness            | EQ+CCC.STPN        |
+| equipment signal         | dead zone                                         | EQ+DZ              |
+| equipment signal         | efficiency                                        | EQ+EF              |
+| equipment signal         | follow-up time                                    | EQ+TIM.FU          |
+| equipment signal         | heating characteristic curve                      | EQ+HCC             |
+| equipment signal         | heating characteristic curve corner point         | EQ+HCC.CP          |
+| equipment signal         | heating characteristic curve exponent             | EQ+HCC.EXP         |
+| equipment signal         | heating characteristic curve parallel shift       | EQ+HCC.PSHI        |
+| equipment signal         | heating characteristic curve steepness            | EQ+HCC.STPN        |
+| equipment signal         | hysteresis                                        | EQ+HYS             |
+| equipment signal         | night reduction                                   | EQ+NIG.REDU        |
+| equipment signal         | operating principle                               | EQ+OPR.PRINC       |
+| equipment signal         | setting                                           | EQ+SETT            |
+| feedback                 |                                                   | FB+                |
+| feedback                 | allocation                                        | FB+ALL             |
+| feedback                 | cool down protection                              | FB+COOD.PT         |
+| feedback                 | efficiency                                        | FB+EF              |
+| feedback                 | malfunction                                       | FB+MALF            |
+| feedback                 | mode                                              | FB+MOD             |
+| feedback                 | operating mode                                    | FB+OPR.MOD         |
+| feedback                 | remote acknowledgement                            | FB+REM.ACK         |
+| feedback                 | signal                                            | FB+SIG             |
+| feedback                 | switching command                                 | FB+COM.SWI         |
+| maintenance message      |                                                   | MM+                |
+| maintenance message      | collective maintenance                            | MM+COL.MNT         |
+| maintenance message      | release                                           | MM+RELE            |
+| maintenance message      | replacement                                       | MM+RPLC            |
+| maintenance message      | sanitary message                                  | MM+SAN             |
+| malfunction              |                                                   | MALF+              |
+| malfunction              | PM10 Level                                        | MALF+PM10          |
+| malfunction              | PM25 Level                                        | MALF+PM25          |
+| malfunction              | absolute humidity                                 | MALF+HUM.ABS       |
+| malfunction              | acceleration                                      | MALF+ACC           |
+| malfunction              | active power                                      | MALF+POW.ACT       |
+| malfunction              | air quality                                       | MALF+AQ            |
+| malfunction              | alarm                                             | MALF+ALA           |
+| malfunction              | angle position                                    | MALF+POS.AN        |
+| malfunction              | anti-freezing function                            | MALF+AFF           |
+| malfunction              | apparent electrical power                         | MALF+POW.AP        |
+| malfunction              | area                                              | MALF+AR            |
+| malfunction              | blue light intensity                              | MALF+LI.BLU        |
+| malfunction              | capacity sensor                                   | MALF+CAP           |
+| malfunction              | carbon dioxide (CO2)                              | MALF+CO2           |
+| malfunction              | carbon monoxide (CO)                              | MALF+CO            |
+| malfunction              | closed/close                                      | MALF+CL            |
+| malfunction              | cloudiness                                        | MALF+CLOUD         |
+| malfunction              | collective malfunction message                    | MALF+COL           |
+| malfunction              | complex power                                     | MALF+POW.CMX       |
+| malfunction              | conductivity                                      | MALF+CONDC         |
+| malfunction              | cooling energy                                    | MALF+EN.C          |
+| malfunction              | cooling power                                     | MALF+POW.C         |
+| malfunction              | counter                                           | MALF+CN            |
+| malfunction              | current angle                                     | MALF+CUR.AN        |
+| malfunction              | current imbalance                                 | MALF+CUR.IMB       |
+| malfunction              | current magnitude                                 | MALF+CUR.MAG       |
+| malfunction              | degree of closure                                 | MALF+DEG.CLOS      |
+| malfunction              | degree of opening                                 | MALF+DEG.OP        |
+| malfunction              | delivery head                                     | MALF+DELH          |
+| malfunction              | density                                           | MALF+DEN           |
+| malfunction              | direction                                         | MALF+DRC           |
+| malfunction              | dry bulb temperature                              | MALF+T.DRYB        |
+| malfunction              | duration                                          | MALF+DUR           |
+| malfunction              | electric current                                  | MALF+EL.CUR        |
+| malfunction              | electric voltage                                  | MALF+V             |
+| malfunction              | electrical                                        | MALF+EL            |
+| malfunction              | electrical contact                                | MALF+COTC.EL       |
+| malfunction              | electrical energy                                 | MALF+EN.EL         |
+| malfunction              | electrical power                                  | MALF+POW.EL        |
+| malfunction              | electrical reactive power                         | MALF+POW.REA       |
+| malfunction              | emergency off                                     | MALF+EMR           |
+| malfunction              | energy                                            | MALF+EN            |
+| malfunction              | energy level                                      | MALF+LVL.EN        |
+| malfunction              | enthalpy                                          | MALF+ENTA          |
+| malfunction              | entrophy                                          | MALF+ENTO          |
+| malfunction              | feedback                                          | MALF+FB            |
+| malfunction              | feedback error                                    | MALF+FB.ERR        |
+| malfunction              | filling level                                     | MALF+LVL.FILL      |
+| malfunction              | final error                                       | MALF+ERR.FNL       |
+| malfunction              | force                                             | MALF+FOR           |
+| malfunction              | frequency                                         | MALF+FQ            |
+| malfunction              | frost protection                                  | MALF+FROS          |
+| malfunction              | fuse outage                                       | MALF+FUSE          |
+| malfunction              | gas                                               | MALF+GAS           |
+| malfunction              | gas alarm                                         | MALF+ALA.GAS       |
+| malfunction              | grains sensor                                     | MALF+GRAIN         |
+| malfunction              | green light intensity                             | MALF+LI.GRE        |
+| malfunction              | heating energy                                    | MALF+EN.H          |
+| malfunction              | heating power                                     | MALF+POW.H         |
+| malfunction              | heating/cooling power                             | MALF+POW.HC        |
+| malfunction              | height                                            | MALF+HEI           |
+| malfunction              | humidity                                          | MALF+HUM           |
+| malfunction              | illuminance                                       | MALF+LUX           |
+| malfunction              | irradiance                                        | MALF+IRR           |
+| malfunction              | leakage                                           | MALF+LEA           |
+| malfunction              | length                                            | MALF+LEN           |
+| malfunction              | light colour                                      | MALF+LI.COLO       |
+| malfunction              | load                                              | MALF+LOA           |
+| malfunction              | luminous flux                                     | MALF+LI.FLU        |
+| malfunction              | luminous intensity                                | MALF+LI.INT        |
+| malfunction              | maintenance message                               | MALF+MM            |
+| malfunction              | malfunction shut-down                             | MALF+SHDO          |
+| malfunction              | mass                                              | MALF+M             |
+| malfunction              | mass flow                                         | MALF+MF            |
+| malfunction              | measured value                                    | MALF+MEA           |
+| malfunction              | mode                                              | MALF+MOD           |
+| malfunction              | motion detector                                   | MALF+MOT           |
+| malfunction              | movement command                                  | MALF+COM.MOV       |
+| malfunction              | not ready for operation                           | MALF+RDY.NOT       |
+| malfunction              | open                                              | MALF+OP            |
+| malfunction              | operating mode                                    | MALF+OPR.MOD       |
+| malfunction              | operative temperature                             | MALF+T.OPR         |
+| malfunction              | partition wall                                    | MALF+PAW           |
+| malfunction              | position                                          | MALF+POS           |
+| malfunction              | power                                             | MALF+POW           |
+| malfunction              | power factor                                      | MALF+PF            |
+| malfunction              | precipitation                                     | MALF+PREC          |
+| malfunction              | presence                                          | MALF+PRES          |
+| malfunction              | pressure                                          | MALF+P             |
+| malfunction              | pressure difference                               | MALF+P.DIF         |
+| malfunction              | quantity                                          | MALF+QUA           |
+| malfunction              | radiant temperature                               | MALF+T.RADI        |
+| malfunction              | radiation                                         | MALF+RADI          |
+| malfunction              | rain                                              | MALF+RAIN          |
+| malfunction              | red light intensity                               | MALF+LI.RED        |
+| malfunction              | relative humidity                                 | MALF+HUM.REL       |
+| malfunction              | remote acknowledgement                            | MALF+REM.ACK       |
+| malfunction              | repair switch                                     | MALF+REP           |
+| malfunction              | rotation speed                                    | MALF+NROT          |
+| malfunction              | runtime error                                     | MALF+RUN.ERR       |
+| malfunction              | shading position                                  | MALF+POS.SHA       |
+| malfunction              | smoke detector                                    | MALF+SM            |
+| malfunction              | sound                                             | MALF+SOU           |
+| malfunction              | speed                                             | MALF+SPE           |
+| malfunction              | start                                             | MALF+STRT          |
+| malfunction              | static pressure                                   | MALF+P.STC         |
+| malfunction              | steam quantity                                    | MALF+STE           |
+| malfunction              | step                                              | MALF+LVL           |
+| malfunction              | stop                                              | MALF+STOP          |
+| malfunction              | sunshine                                          | MALF+SUNS          |
+| malfunction              | switch-on error                                   | MALF+SWI.ERR       |
+| malfunction              | temperature                                       | MALF+T             |
+| malfunction              | temperature difference                            | MALF+T.DIF         |
+| malfunction              | thermoelectric contact                            | MALF+COTC.THEL     |
+| malfunction              | time                                              | MALF+TIM           |
+| malfunction              | torque                                            | MALF+TQ            |
+| malfunction              | total harmonic current distortion                 | MALF+THDC          |
+| malfunction              | total volatile organic compounds                  | MALF+TVOC          |
+| malfunction              | velocity                                          | MALF+VC            |
+| malfunction              | voltage angle                                     | MALF+V.AN          |
+| malfunction              | voltage imbalance                                 | MALF+V.IMB         |
+| malfunction              | voltage magnitude                                 | MALF+V.MAG         |
+| malfunction              | volume                                            | MALF+VOL           |
+| malfunction              | volume flow                                       | MALF+VF            |
+| malfunction              | water quantity                                    | MALF+WS            |
+| malfunction              | wet bulb temperature                              | MALF+T.WETB        |
+| malfunction              | wind                                              | MALF+WIND          |
+| malfunction              | wind direction                                    | MALF+WIND.DRC      |
+| malfunction              | wind force                                        | MALF+WIND.FOR      |
+| malfunction              | wind speed                                        | MALF+WIND.SPE      |
+| malfunction              | window                                            | MALF+WIN           |
+| malfunction              | wire breakage                                     | MALF+WIR.BREAK     |
+| measured value           |                                                   | MEA+               |
+| measured value           | PM10 Level                                        | MEA+PM10           |
+| measured value           | PM25 Level                                        | MEA+PM25           |
+| measured value           | absolute humidity                                 | MEA+HUM.ABS        |
+| measured value           | acceleration                                      | MEA+ACC            |
+| measured value           | active power                                      | MEA+POW.ACT        |
+| measured value           | air quality                                       | MEA+AQ             |
+| measured value           | angle position                                    | MEA+POS.AN         |
+| measured value           | apparent electrical power                         | MEA+POW.AP         |
+| measured value           | area                                              | MEA+AR             |
+| measured value           | atmospheric pressure                              | MEA+P.ATM          |
+| measured value           | blue light intensity                              | MEA+LI.BLU         |
+| measured value           | capacity sensor                                   | MEA+CAP            |
+| measured value           | carbon dioxide (CO2)                              | MEA+CO2            |
+| measured value           | carbon monoxide (CO)                              | MEA+CO             |
+| measured value           | cloudiness                                        | MEA+CLOUD          |
+| measured value           | complex power                                     | MEA+POW.CMX        |
+| measured value           | conductivity                                      | MEA+CONDC          |
+| measured value           | cooling energy                                    | MEA+EN.C           |
+| measured value           | cooling mode                                      | MEA+MOD.C          |
+| measured value           | cooling power                                     | MEA+POW.C          |
+| measured value           | counter                                           | MEA+CN             |
+| measured value           | currency                                          | MEA+CURR           |
+| measured value           | current angle                                     | MEA+CUR.AN         |
+| measured value           | current imbalance                                 | MEA+CUR.IMB        |
+| measured value           | current magnitude                                 | MEA+CUR.MAG        |
+| measured value           | daytime                                           | MEA+DYT            |
+| measured value           | degree day number                                 | MEA+DDN            |
+| measured value           | degree of closure                                 | MEA+DEG.CLOS       |
+| measured value           | degree of opening                                 | MEA+DEG.OP         |
+| measured value           | delivery head                                     | MEA+DELH           |
+| measured value           | density                                           | MEA+DEN            |
+| measured value           | diffuse irradiance                                | MEA+IRR.DIFU       |
+| measured value           | direct normal irradiance                          | MEA+DNI            |
+| measured value           | direction                                         | MEA+DRC            |
+| measured value           | dry bulb temperature                              | MEA+T.DRYB         |
+| measured value           | duration                                          | MEA+DUR            |
+| measured value           | duty cycle                                        | MEA+DUT            |
+| measured value           | electric current                                  | MEA+EL.CUR         |
+| measured value           | electric voltage                                  | MEA+V              |
+| measured value           | electrical contact                                | MEA+COTC.EL        |
+| measured value           | electrical energy                                 | MEA+EN.EL          |
+| measured value           | electrical power                                  | MEA+POW.EL         |
+| measured value           | electrical reactive power                         | MEA+POW.REA        |
+| measured value           | energy                                            | MEA+EN             |
+| measured value           | energy level                                      | MEA+LVL.EN         |
+| measured value           | enthalpy                                          | MEA+ENTA           |
+| measured value           | entrophy                                          | MEA+ENTO           |
+| measured value           | filling level                                     | MEA+LVL.FILL       |
+| measured value           | force                                             | MEA+FOR            |
+| measured value           | frequency                                         | MEA+FQ             |
+| measured value           | gas quantity                                      | MEA+GAS            |
+| measured value           | global horizontal irradiance                      | MEA+GHI            |
+| measured value           | global radiation                                  | MEA+GL.RADI        |
+| measured value           | global tilted irradiance                          | MEA+GTI            |
+| measured value           | grains sensor                                     | MEA+GRAIN          |
+| measured value           | green light intensity                             | MEA+LI.GRE         |
+| measured value           | heating energy                                    | MEA+EN.H           |
+| measured value           | heating mode                                      | MEA+MOD.H          |
+| measured value           | heating power                                     | MEA+POW.H          |
+| measured value           | heating/cooling power                             | MEA+POW.HC         |
+| measured value           | height                                            | MEA+HEI            |
+| measured value           | humidity                                          | MEA+HUM            |
+| measured value           | illuminance                                       | MEA+LUX            |
+| measured value           | irradiance                                        | MEA+IRR            |
+| measured value           | leakage                                           | MEA+LEA            |
+| measured value           | length                                            | MEA+LEN            |
+| measured value           | light colour                                      | MEA+LI.COLO        |
+| measured value           | load                                              | MEA+LOA            |
+| measured value           | luminous flux                                     | MEA+LI.FLU         |
+| measured value           | luminous intensity                                | MEA+LI.INT         |
+| measured value           | mass                                              | MEA+M              |
+| measured value           | mass flow                                         | MEA+MF             |
+| measured value           | mode                                              | MEA+MOD            |
+| measured value           | motion detector                                   | MEA+MOT            |
+| measured value           | movement command                                  | MEA+COM.MOV        |
+| measured value           | number of executions                              | MEA+NEX            |
+| measured value           | operating time                                    | MEA+OPR.TIM        |
+| measured value           | operative temperature                             | MEA+T.OPR          |
+| measured value           | partition wall                                    | MEA+PAW            |
+| measured value           | position                                          | MEA+POS            |
+| measured value           | power                                             | MEA+POW            |
+| measured value           | power factor                                      | MEA+PF             |
+| measured value           | precipitation                                     | MEA+PREC           |
+| measured value           | presence                                          | MEA+PRES           |
+| measured value           | pressure                                          | MEA+P              |
+| measured value           | pressure difference                               | MEA+P.DIF          |
+| measured value           | quantity                                          | MEA+QUA            |
+| measured value           | radiant temperature                               | MEA+T.RADI         |
+| measured value           | radiation                                         | MEA+RADI           |
+| measured value           | rain                                              | MEA+RAIN           |
+| measured value           | red light intensity                               | MEA+LI.RED         |
+| measured value           | relative humidity                                 | MEA+HUM.REL        |
+| measured value           | rotation speed                                    | MEA+NROT           |
+| measured value           | shading position                                  | MEA+POS.SHA        |
+| measured value           | smoke detector                                    | MEA+SM             |
+| measured value           | soil moisture                                     | MEA+SMST           |
+| measured value           | solar irradiance                                  | MEA+SOL.IRR        |
+| measured value           | solar radiation                                   | MEA+SOL.RADI       |
+| measured value           | sound                                             | MEA+SOU            |
+| measured value           | speed                                             | MEA+SPE            |
+| measured value           | static pressure                                   | MEA+P.STC          |
+| measured value           | steam quantity                                    | MEA+STE            |
+| measured value           | step                                              | MEA+LVL            |
+| measured value           | sunshine                                          | MEA+SUNS           |
+| measured value           | switch-on operations                              | MEA+OPR.ON         |
+| measured value           | temperature                                       | MEA+T              |
+| measured value           | temperature difference                            | MEA+T.DIF          |
+| measured value           | thermoelectric contact                            | MEA+COTC.THEL      |
+| measured value           | time                                              | MEA+TIM            |
+| measured value           | time remaining                                    | MEA+TIM.RMN        |
+| measured value           | torque                                            | MEA+TQ             |
+| measured value           | total harmonic current distortion                 | MEA+THDC           |
+| measured value           | total volatile organic compounds                  | MEA+TVOC           |
+| measured value           | velocity                                          | MEA+VC             |
+| measured value           | voltage angle                                     | MEA+V.AN           |
+| measured value           | voltage imbalance                                 | MEA+V.IMB          |
+| measured value           | voltage magnitude                                 | MEA+V.MAG          |
+| measured value           | volume                                            | MEA+VOL            |
+| measured value           | volume flow                                       | MEA+VF             |
+| measured value           | water quantity                                    | MEA+WS             |
+| measured value           | wet bulb temperature                              | MEA+T.WETB         |
+| measured value           | wind                                              | MEA+WIND           |
+| measured value           | wind direction                                    | MEA+WIND.DRC       |
+| measured value           | wind force                                        | MEA+WIND.FOR       |
+| measured value           | wind speed                                        | MEA+WIND.SPE       |
+| measured value           | window                                            | MEA+WIN            |
+| monitored value          |                                                   | MONV+              |
+| monitored value          | air quality                                       | MONV+AQ            |
+| monitored value          | humidity                                          | MONV+HUM           |
+| monitored value          | position                                          | MONV+POS           |
+| monitored value          | pressure                                          | MONV+P             |
+| monitored value          | temperature                                       | MONV+T             |
+| monitored value          | wind speed                                        | MONV+WIND.SPE      |
+| object                   |                                                   | O+                 |
+| object                   | calendar object                                   | O+CAL              |
+| object                   | command object                                    | O+COM              |
+| object                   | event enrollment object                           | O+EE               |
+| object                   | group object                                      | O+GR               |
+| object                   | loop object                                       | O+LOO              |
+| object                   | notification class object                         | O+NC               |
+| object                   | trend log multiple object                         | O+TLM              |
+| object                   | trend log object                                  | O+TL               |
+| positioning command      |                                                   | COM.POS+           |
+| positioning command      | PM10 Level                                        | COM.POS+PM10       |
+| positioning command      | PM25 Level                                        | COM.POS+PM25       |
+| positioning command      | absolute humidity                                 | COM.POS+HUM.ABS    |
+| positioning command      | acceleration                                      | COM.POS+ACC        |
+| positioning command      | active power                                      | COM.POS+POW.ACT    |
+| positioning command      | air quality                                       | COM.POS+AQ         |
+| positioning command      | angle position                                    | COM.POS+POS.AN     |
+| positioning command      | apparent electrical power                         | COM.POS+POW.AP     |
+| positioning command      | area                                              | COM.POS+AR         |
+| positioning command      | blue light intensity                              | COM.POS+LI.BLU     |
+| positioning command      | capacity sensor                                   | COM.POS+CAP        |
+| positioning command      | carbon dioxide (CO2)                              | COM.POS+CO2        |
+| positioning command      | carbon monoxide (CO)                              | COM.POS+CO         |
+| positioning command      | complex power                                     | COM.POS+POW.CMX    |
+| positioning command      | conductivity                                      | COM.POS+CONDC      |
+| positioning command      | cooling energy                                    | COM.POS+EN.C       |
+| positioning command      | cooling power                                     | COM.POS+POW.C      |
+| positioning command      | counter                                           | COM.POS+CN         |
+| positioning command      | currency                                          | COM.POS+CURR       |
+| positioning command      | current angle                                     | COM.POS+CUR.AN     |
+| positioning command      | current imbalance                                 | COM.POS+CUR.IMB    |
+| positioning command      | current magnitude                                 | COM.POS+CUR.MAG    |
+| positioning command      | degree of closure                                 | COM.POS+DEG.CLOS   |
+| positioning command      | degree of opening                                 | COM.POS+DEG.OP     |
+| positioning command      | delivery head                                     | COM.POS+DELH       |
+| positioning command      | density                                           | COM.POS+DEN        |
+| positioning command      | direction                                         | COM.POS+DRC        |
+| positioning command      | dry bulb temperature                              | COM.POS+T.DRYB     |
+| positioning command      | duration                                          | COM.POS+DUR        |
+| positioning command      | electric current                                  | COM.POS+EL.CUR     |
+| positioning command      | electric voltage                                  | COM.POS+V          |
+| positioning command      | electrical contact                                | COM.POS+COTC.EL    |
+| positioning command      | electrical energy                                 | COM.POS+EN.EL      |
+| positioning command      | electrical power                                  | COM.POS+POW.EL     |
+| positioning command      | electrical reactive power                         | COM.POS+POW.REA    |
+| positioning command      | energy                                            | COM.POS+EN         |
+| positioning command      | energy level                                      | COM.POS+LVL.EN     |
+| positioning command      | enthalpy                                          | COM.POS+ENTA       |
+| positioning command      | entrophy                                          | COM.POS+ENTO       |
+| positioning command      | filling level                                     | COM.POS+LVL.FILL   |
+| positioning command      | force                                             | COM.POS+FOR        |
+| positioning command      | frequency                                         | COM.POS+FQ         |
+| positioning command      | gas quantity                                      | COM.POS+GAS        |
+| positioning command      | grains sensor                                     | COM.POS+GRAIN      |
+| positioning command      | green light intensity                             | COM.POS+LI.GRE     |
+| positioning command      | heating energy                                    | COM.POS+EN.H       |
+| positioning command      | heating power                                     | COM.POS+POW.H      |
+| positioning command      | heating/cooling power                             | COM.POS+POW.HC     |
+| positioning command      | height                                            | COM.POS+HEI        |
+| positioning command      | humidity                                          | COM.POS+HUM        |
+| positioning command      | illuminance                                       | COM.POS+LUX        |
+| positioning command      | leakage                                           | COM.POS+LEA        |
+| positioning command      | length                                            | COM.POS+LEN        |
+| positioning command      | light colour                                      | COM.POS+LI.COLO    |
+| positioning command      | load                                              | COM.POS+LOA        |
+| positioning command      | luminous flux                                     | COM.POS+LI.FLU     |
+| positioning command      | luminous intensity                                | COM.POS+LI.INT     |
+| positioning command      | mass                                              | COM.POS+M          |
+| positioning command      | mass flow                                         | COM.POS+MF         |
+| positioning command      | mode                                              | COM.POS+MOD        |
+| positioning command      | motion detector                                   | COM.POS+MOT        |
+| positioning command      | movement command                                  | COM.POS+COM.MOV    |
+| positioning command      | operating time                                    | COM.POS+OPR.TIM    |
+| positioning command      | operative temperature                             | COM.POS+T.OPR      |
+| positioning command      | partition wall                                    | COM.POS+PAW        |
+| positioning command      | position                                          | COM.POS+POS        |
+| positioning command      | power                                             | COM.POS+POW        |
+| positioning command      | power factor                                      | COM.POS+PF         |
+| positioning command      | pressure                                          | COM.POS+P          |
+| positioning command      | pressure difference                               | COM.POS+P.DIF      |
+| positioning command      | radiant temperature                               | COM.POS+T.RADI     |
+| positioning command      | radiation                                         | COM.POS+RADI       |
+| positioning command      | red light intensity                               | COM.POS+LI.RED     |
+| positioning command      | relative humidity                                 | COM.POS+HUM.REL    |
+| positioning command      | rotation speed                                    | COM.POS+NROT       |
+| positioning command      | shading position                                  | COM.POS+POS.SHA    |
+| positioning command      | smoke detector                                    | COM.POS+SM         |
+| positioning command      | solar radiation                                   | COM.POS+SOL.RADI   |
+| positioning command      | sound                                             | COM.POS+SOU        |
+| positioning command      | speed                                             | COM.POS+SPE        |
+| positioning command      | static pressure                                   | COM.POS+P.STC      |
+| positioning command      | steam quantity                                    | COM.POS+STE        |
+| positioning command      | step                                              | COM.POS+LVL        |
+| positioning command      | temperature                                       | COM.POS+T          |
+| positioning command      | temperature difference                            | COM.POS+T.DIF      |
+| positioning command      | thermoelectric contact                            | COM.POS+COTC.THEL  |
+| positioning command      | time                                              | COM.POS+TIM        |
+| positioning command      | torque                                            | COM.POS+TQ         |
+| positioning command      | total harmonic current distortion                 | COM.POS+THDC       |
+| positioning command      | total volatile organic compounds                  | COM.POS+TVOC       |
+| positioning command      | velocity                                          | COM.POS+VC         |
+| positioning command      | voltage angle                                     | COM.POS+V.AN       |
+| positioning command      | voltage imbalance                                 | COM.POS+V.IMB      |
+| positioning command      | voltage magnitude                                 | COM.POS+V.MAG      |
+| positioning command      | volume                                            | COM.POS+VOL        |
+| positioning command      | volume flow                                       | COM.POS+VF         |
+| positioning command      | water quantity                                    | COM.POS+WS         |
+| positioning command      | wet bulb temperature                              | COM.POS+T.WETB     |
+| positioning command      | window                                            | COM.POS+WIN        |
+| program                  |                                                   | PRG+               |
+| scheduler                |                                                   | SCH+               |
+| signal                   |                                                   | SIG+               |
+| status message           |                                                   | STAT+              |
+| status message           | additional message                                | STAT+ADD2          |
+| status message           | automatic                                         | STAT+AUTO          |
+| status message           | button                                            | STAT+BT            |
+| status message           | closed/close                                      | STAT+CL            |
+| status message           | collective maintenance                            | STAT+COL.MNT       |
+| status message           | communication                                     | STAT+COMUC         |
+| status message           | danger alarm                                      | STAT+ALA.DAN       |
+| status message           | day operation                                     | STAT+OPR.DAY       |
+| status message           | electrical                                        | STAT+EL            |
+| status message           | fire safety                                       | STAT+FIRE          |
+| status message           | local priority and operating units manual message | STAT+LPO           |
+| status message           | mains operation                                   | STAT+OPR.MAIN      |
+| status message           | maintenance message                               | STAT+MM            |
+| status message           | mode                                              | STAT+MOD           |
+| status message           | night operation                                   | STAT+OPR.NIG       |
+| status message           | not ready for operation                           | STAT+RDY.NOT       |
+| status message           | off                                               | STAT+OFF           |
+| status message           | on                                                | STAT+ON            |
+| status message           | on/off                                            | STAT+ON.OFF        |
+| status message           | open                                              | STAT+OP            |
+| status message           | operating mode                                    | STAT+OPR.MOD       |
+| status message           | operating principle                               | STAT+OPR.PRINC     |
+| status message           | position                                          | STAT+POS           |
+| status message           | ready for operation                               | STAT+OPR.RDY       |
+| status message           | release                                           | STAT+RELE          |
+| status message           | remote acknowledgement                            | STAT+REM.ACK       |
+| status message           | sanitary message                                  | STAT+SAN           |
+| status message           | sequence control                                  | STAT+CTRL.SEQ      |
+| status message           | standby operation                                 | STAT+OPR.STB       |
+| status message           | start                                             | STAT+STRT          |
+| status message           | step 1                                            | STAT+STEP1         |
+| status message           | step 10                                           | STAT+STEP10        |
+| status message           | step 2                                            | STAT+STEP2         |
+| status message           | step 3                                            | STAT+STEP3         |
+| status message           | step 4                                            | STAT+STEP4         |
+| status message           | step 5                                            | STAT+STEP5         |
+| status message           | step 6                                            | STAT+STEP6         |
+| status message           | step 7                                            | STAT+STEP7         |
+| status message           | step 8                                            | STAT+STEP8         |
+| status message           | step 9                                            | STAT+STEP9         |
+| status message           | stop                                              | STAT+STOP          |
+| status message           | synchronization                                   | STAT+SYNC          |
+| status message           | thermoelectric overload                           | STAT+THEL.OVL      |
+| status message           | time program                                      | STAT+PRG.TIM       |
+| status message           | unlocking device                                  | STAT+UD            |
+| switching command        |                                                   | COM.SWI+           |
+| switching command        | automatic                                         | COM.SWI+AUTO       |
+| switching command        | closed/close                                      | COM.SWI+CL         |
+| switching command        | cool down protection                              | COM.SWI+COOD.PT    |
+| switching command        | cooling mode                                      | COM.SWI+MOD.C      |
+| switching command        | day operation                                     | COM.SWI+OPR.DAY    |
+| switching command        | direction of action                               | COM.SWI+DOA        |
+| switching command        | energy mode                                       | COM.SWI+MOD.EN     |
+| switching command        | heating mode                                      | COM.SWI+MOD.H      |
+| switching command        | heating/cooling switchover                        | COM.SWI+HC         |
+| switching command        | holiday                                           | COM.SWI+HOLID1     |
+| switching command        | main switching command                            | COM.SWI+MN         |
+| switching command        | mains operation                                   | COM.SWI+OPR.MAIN   |
+| switching command        | maximum economy                                   | COM.SWI+ECO.MAX    |
+| switching command        | mode                                              | COM.SWI+MOD        |
+| switching command        | next operating mode                               | COM.SWI+MOD.NXT    |
+| switching command        | night operation                                   | COM.SWI+OPR.NIG    |
+| switching command        | off                                               | COM.SWI+OFF        |
+| switching command        | on                                                | COM.SWI+ON         |
+| switching command        | on/off                                            | COM.SWI+ON.OFF     |
+| switching command        | open                                              | COM.SWI+OP         |
+| switching command        | operating mode                                    | COM.SWI+OPR.MOD    |
+| switching command        | ready for operation                               | COM.SWI+OPR.RDY    |
+| switching command        | release                                           | COM.SWI+RELE       |
+| switching command        | remote acknowledgement                            | COM.SWI+REM.ACK    |
+| switching command        | sequence control                                  | COM.SWI+CTRL.SEQ   |
+| switching command        | smoke extraction                                  | COM.SWI+SM.ETA     |
+| switching command        | standby operation                                 | COM.SWI+OPR.STB    |
+| switching command        | start                                             | COM.SWI+STRT       |
+| switching command        | step 1                                            | COM.SWI+STEP1      |
+| switching command        | step 10                                           | COM.SWI+STEP10     |
+| switching command        | step 2                                            | COM.SWI+STEP2      |
+| switching command        | step 3                                            | COM.SWI+STEP3      |
+| switching command        | step 4                                            | COM.SWI+STEP4      |
+| switching command        | step 5                                            | COM.SWI+STEP5      |
+| switching command        | step 6                                            | COM.SWI+STEP6      |
+| switching command        | step 7                                            | COM.SWI+STEP7      |
+| switching command        | step 8                                            | COM.SWI+STEP8      |
+| switching command        | step 9                                            | COM.SWI+STEP9      |
+| switching command        | stop                                              | COM.SWI+STOP       |
+| switching command        | summer/winter compensation                        | COM.SWI+SU.WI.CMPS |
+| switching command        | summer/winter switchover                          | COM.SWI+SU.WI      |
+| time program             |                                                   | PRG.TIM+           |
+| time program             | anti-lock                                         | PRG.TIM+ANTL       |
+| time program             | follow-up time                                    | PRG.TIM+TIM.FU     |
+| time program             | night reduction                                   | PRG.TIM+NIG.REDU   |
+| time program             | presence release                                  | PRG.TIM+PRES.RELE  |
+| unlocking device         |                                                   | UD+                |
+| warning                  |                                                   | WARN+              |
+| warning                  | collective warning                                | WARN+COL           |## signal type 2nd specification
 
 | signal type 2nd specification Assignment    | signal type 2nd specification Specification   | BUDO              |
 |---------------------------------------------|-----------------------------------------------|-------------------|
-| malfunction                                 | absolute humidity                             | MALF+HUM.ABS      |
-| malfunction                                 | illuminance                                   | MALF+LUX          |
-| malfunction                                 | pressure                                      | MALF+P            |
-| malfunction                                 | pressure difference                           | MALF+P.DIF        |
-| malfunction                                 | electrical power                              | MALF+POW.EL       |
-| malfunction                                 | frost protection                              | MALF+FROS         |
-| malfunction                                 | filling level                                 | MALF+LEV.FILL     |
-| malfunction                                 | gas                                           | MALF+GAS          |
-| malfunction                                 | heating power                                 | MALF+POW.H        |
-| malfunction                                 | heating/cooling power                         | MALF+POW.HC       |
-| malfunction                                 | cooling energy                                | MALF+EN.C         |
-| malfunction                                 | carbon dioxide (CO2)                          | MALF+CO2          |
-| malfunction                                 | carbon monoxide (CO)                          | MALF+CO           |
-| malfunction                                 | cooling power                                 | MALF+POW.C        |
-| malfunction                                 | mass flow                                     | MALF+MF           |
-| malfunction                                 | mode                                          | MALF+MOD          |
-| malfunction                                 | emergency off                                 | MALF+EMR          |
-| malfunction                                 | presence                                      | MALF+PRES         |
-| malfunction                                 | rain                                          | MALF+RAIN         |
-| malfunction                                 | relative humidity                             | MALF+HUM.REL      |
-| malfunction                                 | repair switch                                 | MALF+REP          |
-| malfunction                                 | electrical energy                             | MALF+EN.EL        |
-| malfunction                                 | temperature                                   | MALF+T            |
-| malfunction                                 | temperature difference                        | MALF+T.DIF        |
-| malfunction                                 | volume flow                                   | MALF+VF           |
-| malfunction                                 | heating energy                                | MALF+EN.H         |
-| malfunction                                 | maintenance message                           | MALF+MM           |
-| smoke extraction                            | natural                                       | SM.ETA+NAT        |
-| smoke extraction                            | mechanical                                    | SM.ETA+MEC        |
-| malfunction                                 | switch-on error                               | MALF+SWI.ERR      |
-| malfunction                                 | runtime error                                 | MALF+RUN.ERR      |
-| malfunction                                 | feedback error                                | MALF+FB.ERR       |
-| malfunction                                 | frequency                                     | MALF+FQ           |
-| malfunction                                 | energy                                        | MALF+EN           |
-| malfunction                                 | enthalpy                                      | MALF+ENTA         |
-| malfunction                                 | power factor                                  | MALF+PF           |
-| malfunction                                 | PM10 Level                                    | MALF+PM10         |
-| malfunction                                 | PM25 Level                                    | MALF+PM25         |
-| malfunction                                 | active power                                  | MALF+POW.ACT      |
-| malfunction                                 | capacity sensor                               | MALF+CAP          |
-| malfunction                                 | conductivity sensor                           | MALF+CONDC        |
-| malfunction                                 | electric current                              | MALF+EL.CUR       |
-| malfunction                                 | current angle                                 | MALF+CUR.AN       |
-| malfunction                                 | current imbalance                             | MALF+CUR.IMB      |
-| malfunction                                 | current magnitude                             | MALF+CUR.MAG      |
-| malfunction                                 | total harmonic current distortion             | MALF+THDC         |
-| malfunction                                 | direction                                     | MALF+DRCN         |
-| malfunction                                 | grains sensor                                 | MALF+GRAIN        |
-| malfunction                                 | luminous flux                                 | MALF+LI.FLU       |
-| malfunction                                 | luminous intensity                            | MALF+LI.INT       |
-| malfunction                                 | complex power                                 | MALF+POW.CMX      |
-| malfunction                                 | precipitation                                 | MALF+PREC         |
-| malfunction                                 | static pressure                               | MALF+P.STC        |
-| malfunction                                 | velocity                                      | MALF+VC           |
-| malfunction                                 | dry bulb temperature                          | MALF+T.DRYB       |
-| malfunction                                 | operative temperature                         | MALF+T.OPR        |
-| malfunction                                 | radiant temperature                           | MALF+T.RADI       |
-| malfunction                                 | wet bulb temperature                          | MALF+T.WETB       |
-| malfunction                                 | voltage angle                                 | MALF+V.AN         |
-| malfunction                                 | voltage imbalance                             | MALF+V.IMB        |
-| malfunction                                 | voltage magnitude                             | MALF+V.MAG        |
-| malfunction                                 | irradiance                                    | MALF+IRR          |
-| malfunction                                 | acceleration                                  | MALF+ACC          |
-| malfunction                                 | density                                       | MALF+DEN          |
-| malfunction                                 | entrophy                                      | MALF+ENTO         |
-| malfunction                                 | force                                         | MALF+FOR          |
-| malfunction                                 | humidity                                      | MALF+HUM          |
-| malfunction                                 | length                                        | MALF+LEN          |
-| malfunction                                 | mass                                          | MALF+M            |
-| malfunction                                 | power                                         | MALF+POW          |
-| malfunction                                 | radiation                                     | MALF+RADI         |
-| malfunction                                 | sound                                         | MALF+SOU          |
-| malfunction                                 | time                                          | MALF+TIM          |
-| malfunction                                 | torque                                        | MALF+TQ           |
-| malfunction                                 | area                                          | MALF+AR           |
-| malfunction                                 | volume                                        | MALF+VOL          |
-| malfunction                                 | motion detector                               | MALF+MOT          |
-| malfunction                                 | smoke detector                                | MALF+SM           |
-| malfunction                                 | leakage                                       | MALF+LEA          |
-| malfunction                                 | steam quantity                                | MALF+STE          |
-| malfunction                                 | wind                                          | MALF+WIND         |
-| malfunction                                 | wind speed                                    | MALF+WIND.SPE     |
-| malfunction                                 | wind direction                                | MALF+WIND.DRCN    |
-| malfunction                                 | electrical reactive power                     | MALF+POW.EL.REA   |
-| malfunction                                 | apparent electrical power                     | MALF+POW.EL.AP    |
-| malfunction                                 | electric voltage                              | MALF+V            |
-| malfunction                                 | electrical contact                            | MALF+COTC.EL      |
-| malfunction                                 | wind force                                    | MALF+WIND.FOR     |
-| malfunction                                 | water quantity                                | MALF+WS           |
-| malfunction                                 | total volatile organic compounds              | MALF+TVOC         |
-| malfunction                                 | light colour                                  | MALF+LI.COLO      |
-| malfunction                                 | degree of closure                             | MALF+DEG.CLOS     |
-| malfunction                                 | degree of opening                             | MALF+DEG.OP       |
-| malfunction                                 | rotation speed                                | MALF+NROT         |
-| malfunction                                 | delivery head                                 | MALF+DELH         |
-| malfunction                                 | position                                      | MALF+POS          |
-| malfunction                                 | red light intensity                           | MALF+LI.INT.RED   |
-| malfunction                                 | green light intensity                         | MALF+LI.INT.GRE   |
-| malfunction                                 | blue light intensity                          | MALF+LI.INT.BLU   |
-| malfunction                                 | angle position                                | MALF+POS.AN       |
-| malfunction                                 | shading position                              | MALF+POS.SHA      |
-| malfunction                                 | movement command                              | MALF+COM.MOV      |
-| malfunction                                 | collective malfunction message                | MALF+COL          |
-| malfunction                                 | stop                                          | MALF+STOP         |
-| alarm                                       | gas                                           | ALA+GAS           |
-| alarm                                       | pre-alarm                                     | ALA+PR            |
-| alarm                                       | collective pre-alarm                          | ALA+COL.PR        |
-| malfunction                                 | malfunction shut-down                         | MALF+SHDO         |
-| alarm                                       | fire safety                                   | ALA+FIRE          |
-| smoke extraction                            | cold smoke extraction                         | SM.ETA+SM.ETA.C   |
-| malfunction                                 | sunshine                                      | MALF+SUNS         |
-| malfunction                                 | cloudiness                                    | MALF+CLOUD        |
-| malfunction                                 | quantity                                      | MALF+QUA          |
-| time program                                | presence release                              | PRG.TIM+PRES.RELE |
-| malfunction                                 | counter                                       | MALF+CN           |
-| time program                                | follow-up time                                | PRG.TIM+TIM.FU    |
-| malfunction                                 | energy level                                  | MALF+LEV.EN       |
-| malfunction                                 | height                                        | MALF+HEI          |
-| malfunction                                 | duration                                      | MALF+DUR          |
-| alarm                                       | condensation                                  | ALA+COND          |
-| malfunction                                 | anti-freezing function                        | MALF+AFF          |
-| malfunction                                 | wire breakage                                 | MALF+WIR.BREAK    |
-| malfunction                                 | operating mode                                | MALF+OPR.MOD      |
-| malfunction                                 | final error                                   | MALF+ERR.FNL      |
-| malfunction                                 | partition wall                                | MALF+PAW          |
-| malfunction                                 | window                                        | MALF+WIN          |
-| malfunction                                 | feedback                                      | MALF+FB           |
-| malfunction                                 | remote acknowledgement                        | MALF+REM.ACK      |
-| malfunction                                 | not ready for operation                       | MALF+OPR.RDY.OFF  |
-| malfunction                                 | gas alarm                                     | MALF+ALA.GAS      |
-| allocation                                  | maintenance message                           | ALL+MM            |
-| time program                                | night reduction                               | PRG.TIM+NIG.REDU  |
-| alarm                                       | maintenance message                           | ALA+MM            |
-| malfunction                                 | alarm                                         | MALF+ALA          |
-| time program                                | anti-lock                                     | PRG.TIM+ANTL      |
-| display                                     | on                                            | DIS+ON            |
-| alarm                                       | off                                           | ALA+OFF           |
-| alarm                                       | collective fire safety                        | ALA+COL.FIRE      |
-| malfunction                                 | measured value                                | MALF+MEA          |
-| alarm                                       | collective malfunction message                | ALA+COL           |
-| alarm                                       | on                                            | ALA+ON            |
-| release                                     | main switching command                        | RELE+MN           |
-| malfunction                                 | load                                          | MALF+LOA          |
-| alarm                                       | carbon monoxide (CO)                          | ALA+CO            |
-| alarm                                       | carbon dioxide (CO2)                          | ALA+CO2           |
-| malfunction                                 | level                                         | MALF+LEV          |
-| demand                                      | cooling                                       | DEM+C             |
-| demand                                      | electrical                                    | DEM+EL            |
-| demand                                      | gas                                           | DEM+GAS           |
-| demand                                      | heating                                       | DEM+H             |
-| demand                                      | steam                                         | DEM+STE           |
-| demand                                      | water                                         | DEM+WS            |
-| demand                                      | heating/cooling                               | DEM+HC            |
-| demand                                      | compressed air                                | DEM+COMP          |
-| demand                                      | fuel oil                                      | DEM+FUEL          |
-| malfunction                                 | start                                         | MALF+STRT         |
-| demand                                      | humidify                                      | DEM+HUM           |
-| alarm                                       | pressure                                      | ALA+P             |
-| malfunction                                 | fuse outage                                   | MALF+FUSE         |
-| malfunction                                 | speed                                         | MALF+SPE          |
+| 1-step                                      |                                               | 1STEP+            |
+| 2-step                                      |                                               | 2STEP+            |
+| 24h operation                               |                                               | OPR.24H+          |
+| 3-step                                      |                                               | 3STEP+            |
+| 4-step                                      |                                               | 4STEP+            |
+| 5-step                                      |                                               | 5STEP+            |
+| 6-step                                      |                                               | 6STEP+            |
+| 7-step                                      |                                               | 7STEP+            |
+| 8-step                                      |                                               | 8STEP+            |
+| absolute                                    |                                               | ABS+              |
+| active                                      |                                               | ACT+              |
+| actual value                                |                                               | ACV+              |
+| adaptive tuning                             |                                               | ADAP+             |
+| additional function                         |                                               | ADD1+             |
+| after power failure                         |                                               | AF.V.FAI+         |
+| alarm                                       |                                               | ALA+              |
 | alarm                                       | button                                        | ALA+BT            |
-| malfunction                                 | electrical                                    | MALF+EL           |
-| alarm                                       | main                                          | ALA+MN            |
-| display                                     | lamp                                          | DIS+LMP           |
-| alarm                                       | interface                                     | ALA+IFC           |
-| display                                     | button                                        | DIS+BT            |
-| malfunction                                 | thermoelectric contact                        | MALF+COTC.THEL    |
-| alarm                                       | status message                                | ALA+STAT          |
-| alarm                                       | smoke                                         | ALA+SM            |
-| malfunction                                 | air quality                                   | MALF+AQ           |
-| malfunction                                 | open                                          | MALF+OP           |
-| malfunction                                 | closed/close                                  | MALF+CL           |
-| alarm                                       | open                                          | ALA+OP            |
+| alarm                                       | carbon dioxide (CO2)                          | ALA+CO2           |
+| alarm                                       | carbon monoxide (CO)                          | ALA+CO            |
 | alarm                                       | closed/close                                  | ALA+CL            |
-| display                                     | tableau                                       | DIS+TAB           |
-| raise                                       |                                               | RAI+              |
-| hold                                        |                                               | HOL+              |
-| reduce                                      |                                               | REDU+             |
-| limit                                       |                                               | LIM+              |
-| maximum limit                               |                                               | LIM.MAX+          |
-| minimum limit                               |                                               | LIM.MIN+          |
+| alarm                                       | collective fire safety                        | ALA+COL.FIRE      |
+| alarm                                       | collective malfunction message                | ALA+COL           |
+| alarm                                       | collective pre-alarm                          | ALA+COL.PR        |
+| alarm                                       | condensation                                  | ALA+COND          |
+| alarm                                       | fire safety                                   | ALA+FIRE          |
+| alarm                                       | gas                                           | ALA+GAS           |
+| alarm                                       | interface                                     | ALA+IFC           |
+| alarm                                       | main                                          | ALA+MN            |
+| alarm                                       | maintenance message                           | ALA+MM            |
+| alarm                                       | off                                           | ALA+OFF           |
+| alarm                                       | on                                            | ALA+ON            |
+| alarm                                       | open                                          | ALA+OP            |
+| alarm                                       | pre-alarm                                     | ALA+PR            |
+| alarm                                       | pressure                                      | ALA+P             |
+| alarm                                       | smoke                                         | ALA+SM            |
+| alarm                                       | status message                                | ALA+STAT          |
+| algorithm                                   |                                               | ALG+              |
+| allocation                                  |                                               | ALL+              |
+| allocation                                  | maintenance message                           | ALL+MM            |
+| amplification                               |                                               | AMP+              |
+| anti-freezing function                      |                                               | AFF+              |
+| automatic                                   |                                               | AUTO+             |
 | average                                     |                                               | AVE+              |
-| setpoint                                    |                                               | SP+               |
-| summed/cumulated                            |                                               | SUM+              |
-| maximum                                     |                                               | MAX+              |
-| minimum                                     |                                               | MIN+              |
-| summer                                      |                                               | SU+               |
-| winter                                      |                                               | WI+               |
-| dew point                                   |                                               | DEW+              |
-| request                                     |                                               | REQ+              |
-| execution control                           |                                               | CTRL.EX+          |
+| balance                                     |                                               | BLNC+             |
+| basis                                       |                                               | BSS+              |
 | calculated limit value                      |                                               | LIM.CALC+         |
 | calculated setpoint                         |                                               | SP.CALC+          |
-| night limit                                 |                                               | LIM.NIG+          |
-| day limit                                   |                                               | LIM.DAY+          |
-| night setpoint                              |                                               | SP.NIG+           |
-| day setpoint                                |                                               | SP.DAY+           |
-| setpoint, maximum                           |                                               | SP.MAX+           |
-| setpoint, mechanical                        |                                               | SP.MEC+           |
-| setpoint, minimum                           |                                               | SP.MIN+           |
-| heating setpoint                            |                                               | SP.H+             |
-| cooling setpoint                            |                                               | SP.C+             |
-| loop MAX limit                              |                                               | LOO.LIM.MAX+      |
-| loop MIN limit                              |                                               | LOO.LIM.MIN+      |
-| setpoint adjustment                         |                                               | SP.ADJ+           |
-| night                                       |                                               | NIG+              |
-| external                                    |                                               | EXT+              |
-| internal                                    |                                               | INTE+             |
-| night cooling                               |                                               | C.NIG+            |
-| automatic                                   |                                               | AUTO+             |
-| user specification                          |                                               | USE.SPEC+         |
-| user                                        |                                               | USE+              |
-| heating mode                                |                                               | MOD.H+            |
-| cooling mode                                |                                               | MOD.C+            |
-| request cooling                             |                                               | REQ.C+            |
-| request heating                             |                                               | REQ.H+            |
-| request ventilation                         |                                               | REQ.FAN+          |
-| manual operation                            |                                               | OPR.MANU+         |
-| prediction                                  |                                               | PRED+             |
-| impulses                                    |                                               | IMP+              |
-| nominal                                     |                                               | NOM+              |
-| relative                                    |                                               | REL+              |
-| setpoint adjustment, pre-comfort            |                                               | SP.ADJ.PCOMF+     |
-| setpoint adjustment, comfort                |                                               | SP.ADJ.COMF+      |
-| setpoint adjustment, economy                |                                               | SP.ADJ.ECO+       |
-| loop control                                |                                               | LOO+              |
-| calculated setpoint, heating                |                                               | SP.CALC.H+        |
 | calculated setpoint, cooling                |                                               | SP.CALC.C+        |
-| setpoint, night cooling                     |                                               | SP.C.NIG+         |
-| interval                                    |                                               | INV+              |
-| reset                                       |                                               | RST+              |
-| setpoint, relative                          |                                               | SP.REL+           |
-| absolute                                    |                                               | ABS+              |
-| excitation                                  |                                               | EXC+              |
-| reduction value                             |                                               | RV+               |
-| local                                       |                                               | LOC+              |
-| compulsive                                  |                                               | COMPUL+           |
-| frost protection                            |                                               | FROS+             |
-| effective                                   |                                               | EFF+              |
-| higher                                      |                                               | HIG1+             |
-| lower                                       |                                               | LOW1+             |
-| mode                                        |                                               | MOD+              |
-| actual value                                |                                               | ACV+              |
-| estimated                                   |                                               | ESTM+             |
-| override                                    |                                               | OVER+             |
-| setpoint, deviation                         |                                               | SP.DEV+           |
-| setpoint, out of range                      |                                               | SP.OOR+           |
-| difference                                  |                                               | DIF+              |
-| anti-freezing function                      |                                               | AFF+              |
-| hysteresis                                  |                                               | HYS+              |
-| start                                       |                                               | STRT+             |
-| stop                                        |                                               | STOP+             |
-| start/stop                                  |                                               | STRT.STOP+        |
-| test                                        |                                               | TEST+             |
-| fail-safe                                   |                                               | FAI.SAF+          |
-| preset                                      |                                               | PRS+              |
-| timeout                                     |                                               | TIM.OUT+          |
-| on                                          |                                               | ON+               |
-| maximum limit exceeded                      |                                               | LIM.MAX.EXCE+     |
-| minimum limit undercut                      |                                               | LIM.MIN.UND+      |
-| day                                         |                                               | DAY+              |
-| today                                       |                                               | TOD+              |
-| remote acknowledgement                      |                                               | REM.ACK+          |
-| manual service operation                    |                                               | OPR.MANU.SERV+    |
-| user release                                |                                               | RELE.USE+         |
-| dp constant                                 |                                               | DPC+              |
-| dp variable                                 |                                               | DPV+              |
-| dehumidify                                  |                                               | DE.HUM+           |
-| humidify                                    |                                               | HUM+              |
-| setpoint, internal                          |                                               | SP.INTE+          |
-| setpoint, test                              |                                               | SP.TEST+          |
-| setpoint, deviation test                    |                                               | SP.DEV.TEST+      |
-| setpoint, external                          |                                               | SP.EXT+           |
-| on/off                                      |                                               | ON.OFF+           |
-| off                                         |                                               | OFF+              |
-| day operation                               |                                               | OPR.DAY+          |
-| night reduction                             |                                               | NIG.REDU+         |
-| night operation                             |                                               | OPR.NIG+          |
-| minimum limit day                           |                                               | LIM.MIN.DAY+      |
-| maximum limit day                           |                                               | LIM.MAX.DAY+      |
-| continuous control                          |                                               | CONT+             |
-| coordination                                |                                               | COO+              |
-| modulating control                          |                                               | MODU+             |
+| calculated setpoint, cooling, maximum       |                                               | SP.CALC.C.MAX+    |
+| calculated setpoint, cooling, minimum       |                                               | SP.CALC.C.MIN+    |
+| calculated setpoint, heating                |                                               | SP.CALC.H+        |
+| calculated setpoint, heating, maximum       |                                               | SP.CALC.H.MAX+    |
+| calculated setpoint, heating, minimum       |                                               | SP.CALC.H.MIN+    |
+| calculated setpoint, maximum                |                                               | SP.CALC.MAX+      |
+| calculated setpoint, minimum                |                                               | SP.CALC.MIN+      |
 | cascade control                             |                                               | CASC+             |
-| optimize                                    |                                               | OPTI+             |
-| protection                                  |                                               | PT+               |
-| cost                                        |                                               | COST+             |
-| weighting                                   |                                               | WEIG+             |
-| maximum economy                             |                                               | ECO.MAX+          |
-| flush                                       |                                               | FLUSH+            |
-| heat recovery                               |                                               | HRC+              |
-| request exhaust air                         |                                               | REQ.EHA+          |
-| request room                                |                                               | REQ.R+            |
-| 1-step                                      |                                               | 1.STEP+           |
-| 2-step                                      |                                               | 2.STEP+           |
-| 3-step                                      |                                               | 3.STEP+           |
-| 4-step                                      |                                               | 4.STEP+           |
-| 5-step                                      |                                               | 5.STEP+           |
-| 6-step                                      |                                               | 6.STEP+           |
-| 7-step                                      |                                               | 7.STEP+           |
-| 8-step                                      |                                               | 8.STEP+           |
-| stepped                                     |                                               | STEP+             |
-| solar                                       |                                               | SOL+              |
-| legionella protection                       |                                               | PT.LEG+           |
-| recooling                                   |                                               | C.RE+             |
-| additional function                         |                                               | ADD1+             |
-| power recovery                              |                                               | POW.RECV+         |
-| diagnosis                                   |                                               | DIAG+             |
-| integrated                                  |                                               | INTG+             |
-| get data                                    |                                               | GET+              |
-| provide data                                |                                               | PVD+              |
-| summer/winter switchover                    |                                               | SU.WI+            |
-| three-point control                         |                                               | 3PC+              |
-| energy efficiency                           |                                               | EN.EF+            |
-| two-point control                           |                                               | 2PC+              |
-| mean                                        |                                               | MEAN+             |
-| switch-on operations                        |                                               | OPR.ON+           |
-| duty cycle                                  |                                               | DUT+              |
-| superior                                    |                                               | SUPR+             |
-| delay                                       |                                               | DEL+              |
-| transition                                  |                                               | TRNS+             |
-| upshift                                     |                                               | SHI.UP+           |
-| downshift                                   |                                               | SHI.DOW+          |
-| amplification                               |                                               | AMP+              |
-| quick heating                               |                                               | H.QUI+            |
+| characteristic curve                        |                                               | CCU+              |
+| chill                                       |                                               | CH+               |
+| closed/close                                |                                               | CL+               |
+| common                                      |                                               | CMN+              |
+| compulsive                                  |                                               | COMPUL+           |
+| contamination                               |                                               | CTMN+             |
+| continuous control                          |                                               | CONT+             |
+| control                                     |                                               | CTRL+             |
+| control                                     | adaptive tuning                               | CTRL+ADAP         |
+| control                                     | communication                                 | CTRL+COMUC        |
+| control                                     | control loop                                  | CTRL+CTRL.LOO     |
+| control                                     | controller input                              | CTRL+CTRL.IN      |
+| control                                     | controller output                             | CTRL+CTRL.OUT     |
+| control                                     | dehumidify                                    | CTRL+DE.HUM       |
+| control                                     | differential gap                              | CTRL+SV.GAP       |
+| control                                     | direct acting                                 | CTRL+DIR.ACTG     |
+| control                                     | direction of action                           | CTRL+DOA          |
+| control                                     | dp constant                                   | CTRL+DPC          |
+| control                                     | dp variable                                   | CTRL+DPV          |
+| control                                     | energy efficiency                             | CTRL+ENEF         |
+| control                                     | humidify                                      | CTRL+HUM          |
+| control                                     | lower controller limit                        | CTRL+LIM.LOW      |
+| control                                     | lower switching value                         | CTRL+SV.LOW       |
+| control                                     | modulating control                            | CTRL+MODU         |
+| control                                     | pulse-width modulation                        | CTRL+PWM          |
+| control                                     | remote access                                 | CTRL+REM.ACCS     |
+| control                                     | remote acknowledgement                        | CTRL+REM.ACK      |
+| control                                     | remote mode                                   | CTRL+REM.MOD      |
+| control                                     | remote request                                | CTRL+REM.REQ      |
+| control                                     | simulation active                             | CTRL+SIM.ACT      |
+| control                                     | standstill control                            | CTRL+SST          |
+| control                                     | start-up control                              | CTRL+STUP         |
+| control                                     | start/stop control                            | CTRL+STRT.STOP    |
+| control                                     | three-point control                           | CTRL+3PC          |
+| control                                     | two-point control                             | CTRL+2PC          |
+| control                                     | upper controller limit                        | CTRL+LIM.UP       |
+| control                                     | upper switching value                         | CTRL+SV.UP        |
+| control                                     | ventilation                                   | CTRL+VNT          |
+| cooling characteristic curve                |                                               | CCC+              |
+| cooling characteristic curve basis          |                                               | CCC.BSS+          |
 | cooling characteristic curve corner point   |                                               | CCC.CP+           |
 | cooling characteristic curve exponent       |                                               | CCC.EXP+          |
 | cooling characteristic curve parallel shift |                                               | CCC.PSHI+         |
 | cooling characteristic curve steepness      |                                               | CCC.STPN+         |
-| cooling characteristic curve                |                                               | CCC+              |
+| cooling limit                               |                                               | LIM.C+            |
+| cooling mode                                |                                               | MOD.C+            |
+| cooling release                             |                                               | RELE.C+           |
+| cooling setpoint                            |                                               | SP.C+             |
+| cooling setpoint, deviation                 |                                               | SP.C.DEV+         |
+| coordination                                |                                               | COO+              |
+| corner point                                |                                               | CP+               |
+| cost                                        |                                               | COST+             |
+| cycle mode                                  |                                               | CYC+              |
+| daily                                       |                                               | d+                |
+| day                                         |                                               | DAY+              |
+| day limit                                   |                                               | LIM.DAY+          |
+| day operation                               |                                               | OPR.DAY+          |
+| day setpoint                                |                                               | SP.DAY+           |
+| default                                     |                                               | DFLT+             |
+| default setpoint                            |                                               | SP.DFLT+          |
+| dehumidify                                  |                                               | DE.HUM+           |
+| delay                                       |                                               | DEL+              |
+| demand                                      |                                               | DEM+              |
+| demand                                      | compressed air                                | DEM+COMP          |
+| demand                                      | cooling                                       | DEM+C             |
+| demand                                      | electrical                                    | DEM+EL            |
+| demand                                      | fuel oil                                      | DEM+FUEL          |
+| demand                                      | gas                                           | DEM+GAS           |
+| demand                                      | heating                                       | DEM+H             |
+| demand                                      | heating/cooling                               | DEM+HC            |
+| demand                                      | humidify                                      | DEM+HUM           |
+| demand                                      | steam                                         | DEM+STE           |
+| demand                                      | water                                         | DEM+WS            |
+| design                                      |                                               | DSG+              |
+| design setpoint                             |                                               | SP.DSG+           |
+| deviation                                   |                                               | DEV+              |
+| dew point                                   |                                               | DEW+              |
+| diagnosis                                   |                                               | DIAG+             |
+| difference                                  |                                               | DIF+              |
+| direct acting                               |                                               | DIR.ACTG+         |
+| direction of action                         |                                               | DOA+              |
+| display                                     |                                               | DIS+              |
+| display                                     | button                                        | DIS+BT            |
+| display                                     | lamp                                          | DIS+LMP           |
+| display                                     | on                                            | DIS+ON            |
+| display                                     | tableau                                       | DIS+TAB           |
+| downshift                                   |                                               | SHI.DOW+          |
+| downshift switch-off point                  |                                               | DOW.OFF+          |
+| downshift switch-on point                   |                                               | SHI.DOW.ON+       |
+| dp constant                                 |                                               | DPC+              |
+| dp variable                                 |                                               | DPV+              |
+| duty cycle                                  |                                               | DUT+              |
+| effective                                   |                                               | EFF+              |
+| encrypted                                   |                                               | ENCR+             |
+| energy efficiency                           |                                               | ENEF+             |
+| enthalpy effective                          |                                               | EFF.ENTA+         |
+| estimated                                   |                                               | ESTM+             |
+| event operation                             |                                               | EVNT+             |
+| excitation                                  |                                               | EXC+              |
+| execution control                           |                                               | CTRL.EX+          |
+| exponent                                    |                                               | EXP+              |
+| external                                    |                                               | EXT+              |
+| fail-safe                                   |                                               | FAI.SAF+          |
+| filtered                                    |                                               | FIL+              |
+| flush                                       |                                               | FLUSH+            |
+| frost protection                            |                                               | FROS+             |
+| fuse outage                                 |                                               | FUSE+             |
+| get data                                    |                                               | GET+              |
+| heat recovery                               |                                               | HRC+              |
+| heating                                     |                                               | H+                |
 | heating characteristic curve                |                                               | HCC+              |
+| heating characteristic curve basis          |                                               | HCC.BSS+          |
 | heating characteristic curve corner point   |                                               | HCC.CP+           |
 | heating characteristic curve exponent       |                                               | HCC.EXP+          |
 | heating characteristic curve parallel shift |                                               | HCC.PSHI+         |
 | heating characteristic curve steepness      |                                               | HCC.STPN+         |
-| cycle mode                                  |                                               | CYC+              |
-| adaptive tuning                             |                                               | ADAP+             |
-| setpoint adjustment, comfort/economy        |                                               | SP.ADJ.COMF.ECO+  |
-| holiday                                     |                                               | HOLID1+           |
-| algorithm                                   |                                               | ALG+              |
 | heating limit                               |                                               | LIM.H+            |
-| cooling limit                               |                                               | LIM.C+            |
+| heating mode                                |                                               | MOD.H+            |
 | heating release                             |                                               | RELE.H+           |
-| cooling release                             |                                               | RELE.C+           |
-| moving average                              |                                               | AV.MOV+           |
-| next operating mode                         |                                               | OPR.MOD.NXT+      |
-| prolongation                                |                                               | PRLG+             |
+| heating setpoint                            |                                               | SP.H+             |
+| heating setpoint, deviation                 |                                               | SP.H.DEV+         |
+| high                                        |                                               | HIG2+             |
+| higher                                      |                                               | HIG1+             |
+| hold                                        |                                               | HOL+              |
+| holiday                                     |                                               | HOLID1+           |
+| hourly                                      |                                               | h+                |
+| humidify                                    |                                               | HUM+              |
+| hysteresis                                  |                                               | HYS+              |
+| impulses                                    |                                               | IMP+              |
+| integrated                                  |                                               | INTG+             |
+| interface                                   |                                               | IFC+              |
+| internal                                    |                                               | INTE+             |
+| interval                                    |                                               | INV+              |
+| lamp                                        |                                               | LMP+              |
+| legionella protection                       |                                               | PT.LEG+           |
+| limit                                       |                                               | LIM+              |
+| limit reached                               |                                               | LIM RCD+          |
+| load                                        |                                               | LOA+              |
+| local                                       |                                               | LOC+              |
+| loop MAX limit                              |                                               | LOO.MAX+          |
+| loop MIN limit                              |                                               | LOO.MIN+          |
+| loop control                                |                                               | LOO+              |
+| low                                         |                                               | LOW2+             |
+| lower                                       |                                               | LOW1+             |
 | lower controller limit                      |                                               | LIM.LOW+          |
 | lower switching value                       |                                               | SV.LOW+           |
+| main                                        |                                               | MN+               |
+| malfunction                                 |                                               | MALF+             |
+| malfunction                                 | PM10 Level                                    | MALF+PM10         |
+| malfunction                                 | PM25 Level                                    | MALF+PM25         |
+| malfunction                                 | absolute humidity                             | MALF+HUM.ABS      |
+| malfunction                                 | acceleration                                  | MALF+ACC          |
+| malfunction                                 | active power                                  | MALF+POW.ACT      |
+| malfunction                                 | air quality                                   | MALF+AQ           |
+| malfunction                                 | alarm                                         | MALF+ALA          |
+| malfunction                                 | angle position                                | MALF+POS.AN       |
+| malfunction                                 | anti-freezing function                        | MALF+AFF          |
+| malfunction                                 | apparent electrical power                     | MALF+POW.AP       |
+| malfunction                                 | area                                          | MALF+AR           |
+| malfunction                                 | blue light intensity                          | MALF+LI.BLU       |
+| malfunction                                 | capacity sensor                               | MALF+CAP          |
+| malfunction                                 | carbon dioxide (CO2)                          | MALF+CO2          |
+| malfunction                                 | carbon monoxide (CO)                          | MALF+CO           |
+| malfunction                                 | closed/close                                  | MALF+CL           |
+| malfunction                                 | cloudiness                                    | MALF+CLOUD        |
+| malfunction                                 | collective malfunction message                | MALF+COL          |
+| malfunction                                 | complex power                                 | MALF+POW.CMX      |
+| malfunction                                 | conductivity                                  | MALF+CONDC        |
+| malfunction                                 | cooling energy                                | MALF+EN.C         |
+| malfunction                                 | cooling power                                 | MALF+POW.C        |
+| malfunction                                 | counter                                       | MALF+CN           |
+| malfunction                                 | current angle                                 | MALF+CUR.AN       |
+| malfunction                                 | current imbalance                             | MALF+CUR.IMB      |
+| malfunction                                 | current magnitude                             | MALF+CUR.MAG      |
+| malfunction                                 | degree of closure                             | MALF+DEG.CLOS     |
+| malfunction                                 | degree of opening                             | MALF+DEG.OP       |
+| malfunction                                 | delivery head                                 | MALF+DELH         |
+| malfunction                                 | density                                       | MALF+DEN          |
+| malfunction                                 | direction                                     | MALF+DRC          |
+| malfunction                                 | dry bulb temperature                          | MALF+T.DRYB       |
+| malfunction                                 | duration                                      | MALF+DUR          |
+| malfunction                                 | electric current                              | MALF+EL.CUR       |
+| malfunction                                 | electric voltage                              | MALF+V            |
+| malfunction                                 | electrical                                    | MALF+EL           |
+| malfunction                                 | electrical contact                            | MALF+COTC.EL      |
+| malfunction                                 | electrical energy                             | MALF+EN.EL        |
+| malfunction                                 | electrical power                              | MALF+POW.EL       |
+| malfunction                                 | electrical reactive power                     | MALF+POW.REA      |
+| malfunction                                 | emergency off                                 | MALF+EMR          |
+| malfunction                                 | energy                                        | MALF+EN           |
+| malfunction                                 | energy level                                  | MALF+LVL.EN       |
+| malfunction                                 | enthalpy                                      | MALF+ENTA         |
+| malfunction                                 | entrophy                                      | MALF+ENTO         |
+| malfunction                                 | feedback                                      | MALF+FB           |
+| malfunction                                 | feedback error                                | MALF+FB.ERR       |
+| malfunction                                 | filling level                                 | MALF+LVL.FILL     |
+| malfunction                                 | final error                                   | MALF+ERR.FNL      |
+| malfunction                                 | force                                         | MALF+FOR          |
+| malfunction                                 | frequency                                     | MALF+FQ           |
+| malfunction                                 | frost protection                              | MALF+FROS         |
+| malfunction                                 | fuse outage                                   | MALF+FUSE         |
+| malfunction                                 | gas                                           | MALF+GAS          |
+| malfunction                                 | gas alarm                                     | MALF+ALA.GAS      |
+| malfunction                                 | grains sensor                                 | MALF+GRAIN        |
+| malfunction                                 | green light intensity                         | MALF+LI.GRE       |
+| malfunction                                 | heating energy                                | MALF+EN.H         |
+| malfunction                                 | heating power                                 | MALF+POW.H        |
+| malfunction                                 | heating/cooling power                         | MALF+POW.HC       |
+| malfunction                                 | height                                        | MALF+HEI          |
+| malfunction                                 | humidity                                      | MALF+HUM          |
+| malfunction                                 | illuminance                                   | MALF+LUX          |
+| malfunction                                 | irradiance                                    | MALF+IRR          |
+| malfunction                                 | leakage                                       | MALF+LEA          |
+| malfunction                                 | length                                        | MALF+LEN          |
+| malfunction                                 | light colour                                  | MALF+LI.COLO      |
+| malfunction                                 | load                                          | MALF+LOA          |
+| malfunction                                 | luminous flux                                 | MALF+LI.FLU       |
+| malfunction                                 | luminous intensity                            | MALF+LI.INT       |
+| malfunction                                 | maintenance message                           | MALF+MM           |
+| malfunction                                 | malfunction shut-down                         | MALF+SHDO         |
+| malfunction                                 | mass                                          | MALF+M            |
+| malfunction                                 | mass flow                                     | MALF+MF           |
+| malfunction                                 | measured value                                | MALF+MEA          |
+| malfunction                                 | mode                                          | MALF+MOD          |
+| malfunction                                 | motion detector                               | MALF+MOT          |
+| malfunction                                 | movement command                              | MALF+COM.MOV      |
+| malfunction                                 | not ready for operation                       | MALF+RDY.NOT      |
+| malfunction                                 | open                                          | MALF+OP           |
+| malfunction                                 | operating mode                                | MALF+OPR.MOD      |
+| malfunction                                 | operative temperature                         | MALF+T.OPR        |
+| malfunction                                 | partition wall                                | MALF+PAW          |
+| malfunction                                 | position                                      | MALF+POS          |
+| malfunction                                 | power                                         | MALF+POW          |
+| malfunction                                 | power factor                                  | MALF+PF           |
+| malfunction                                 | precipitation                                 | MALF+PREC         |
+| malfunction                                 | presence                                      | MALF+PRES         |
+| malfunction                                 | pressure                                      | MALF+P            |
+| malfunction                                 | pressure difference                           | MALF+P.DIF        |
+| malfunction                                 | quantity                                      | MALF+QUA          |
+| malfunction                                 | radiant temperature                           | MALF+T.RADI       |
+| malfunction                                 | radiation                                     | MALF+RADI         |
+| malfunction                                 | rain                                          | MALF+RAIN         |
+| malfunction                                 | red light intensity                           | MALF+LI.RED       |
+| malfunction                                 | relative humidity                             | MALF+HUM.REL      |
+| malfunction                                 | remote acknowledgement                        | MALF+REM.ACK      |
+| malfunction                                 | repair switch                                 | MALF+REP          |
+| malfunction                                 | rotation speed                                | MALF+NROT         |
+| malfunction                                 | runtime error                                 | MALF+RUN.ERR      |
+| malfunction                                 | shading position                              | MALF+POS.SHA      |
+| malfunction                                 | smoke detector                                | MALF+SM           |
+| malfunction                                 | sound                                         | MALF+SOU          |
+| malfunction                                 | speed                                         | MALF+SPE          |
+| malfunction                                 | start                                         | MALF+STRT         |
+| malfunction                                 | static pressure                               | MALF+P.STC        |
+| malfunction                                 | steam quantity                                | MALF+STE          |
+| malfunction                                 | step                                          | MALF+LVL          |
+| malfunction                                 | stop                                          | MALF+STOP         |
+| malfunction                                 | sunshine                                      | MALF+SUNS         |
+| malfunction                                 | switch-on error                               | MALF+SWI.ERR      |
+| malfunction                                 | temperature                                   | MALF+T            |
+| malfunction                                 | temperature difference                        | MALF+T.DIF        |
+| malfunction                                 | thermoelectric contact                        | MALF+COTC.THEL    |
+| malfunction                                 | time                                          | MALF+TIM          |
+| malfunction                                 | torque                                        | MALF+TQ           |
+| malfunction                                 | total harmonic current distortion             | MALF+THDC         |
+| malfunction                                 | total volatile organic compounds              | MALF+TVOC         |
+| malfunction                                 | velocity                                      | MALF+VC           |
+| malfunction                                 | voltage angle                                 | MALF+V.AN         |
+| malfunction                                 | voltage imbalance                             | MALF+V.IMB        |
+| malfunction                                 | voltage magnitude                             | MALF+V.MAG        |
+| malfunction                                 | volume                                        | MALF+VOL          |
+| malfunction                                 | volume flow                                   | MALF+VF           |
+| malfunction                                 | water quantity                                | MALF+WS           |
+| malfunction                                 | wet bulb temperature                          | MALF+T.WETB       |
+| malfunction                                 | wind                                          | MALF+WIND         |
+| malfunction                                 | wind direction                                | MALF+WIND.DRC     |
+| malfunction                                 | wind force                                    | MALF+WIND.FOR     |
+| malfunction                                 | wind speed                                    | MALF+WIND.SPE     |
+| malfunction                                 | window                                        | MALF+WIN          |
+| malfunction                                 | wire breakage                                 | MALF+WIR.BREAK    |
+| manual operation                            |                                               | OPR.MANU+         |
+| manual service operation                    |                                               | OPR.MANUS+        |
+| maximum                                     |                                               | MAX+              |
+| maximum economy                             |                                               | ECO.MAX+          |
+| maximum limit                               |                                               | LIM.MAX+          |
+| maximum limit day                           |                                               | MAX.DAY+          |
+| maximum limit exceeded                      |                                               | MAX.EXCE+         |
+| maximum limit night                         |                                               | MAX.NIG+          |
+| mean                                        |                                               | MEAN+             |
+| minimum                                     |                                               | MIN+              |
+| minimum limit                               |                                               | LIM.MIN+          |
+| minimum limit day                           |                                               | MIN.DAY+          |
+| minimum limit night                         |                                               | MIN.NIG+          |
+| minimum limit undercut                      |                                               | MIN.UND+          |
+| minutely                                    |                                               | min+              |
+| mode                                        |                                               | MOD+              |
+| modulating control                          |                                               | MODU+             |
+| moving average                              |                                               | AV.MOV+           |
+| next operating mode                         |                                               | MOD.NXT+          |
+| night                                       |                                               | NIG+              |
+| night cooling                               |                                               | C.NIG+            |
+| night limit                                 |                                               | LIM.NIG+          |
+| night operation                             |                                               | OPR.NIG+          |
+| night reduction                             |                                               | NIG.REDU+         |
+| night setpoint                              |                                               | SP.NIG+           |
+| nominal                                     |                                               | NOM+              |
+| off                                         |                                               | OFF+              |
+| on                                          |                                               | ON+               |
+| on/off                                      |                                               | ON.OFF+           |
+| open                                        |                                               | OP+               |
+| operating mode                              |                                               | OPR.MOD+          |
+| optimize                                    |                                               | OPTI+             |
+| out of service                              |                                               | OOS+              |
+| override                                    |                                               | OVER+             |
+| parallel shift                              |                                               | PSHI+             |
+| power recovery                              |                                               | POW.RECV+         |
+| prediction                                  |                                               | PRED+             |
+| preset                                      |                                               | PRS+              |
+| prevention                                  |                                               | PREV+             |
+| priority                                    |                                               | PRIO+             |
+| profile                                     |                                               | PROF+             |
+| prolongation                                |                                               | PRLG+             |
+| protection                                  |                                               | PT+               |
+| protection mode                             |                                               | PT.MOD+           |
+| provide data                                |                                               | PVD+              |
+| public holiday                              |                                               | HOLID2+           |
 | pulse-width modulation                      |                                               | PWM+              |
-| standstill control                          |                                               | SST+              |
-| start-up control                            |                                               | STUP+             |
-| upper controller limit                      |                                               | LIM.UP+           |
-| upper switching value                       |                                               | SV.UP+            |
-| high                                        |                                               | HIG2+             |
-| low                                         |                                               | LOW2+             |
-| filtered                                    |                                               | FIL+              |
-| design                                      |                                               | DSG+              |
-| heating characteristic curve basis          |                                               | HCC.BSS+          |
-| cooling characteristic curve basis          |                                               | CCC.BSS+          |
-| support                                     |                                               | SPPT+             |
-| suppression                                 |                                               | SPPN+             |
-| direct acting                               |                                               | DIR.ACTG+         |
-| direction of action                         |                                               | DOA+              |
-| active                                      |                                               | ACT+              |
-| balance                                     |                                               | BLNC+             |
-| basis                                       |                                               | BSS+              |
+| quarter-hourly                              |                                               | qmin+             |
+| quick cooling                               |                                               | C.QUI+            |
+| quick heating                               |                                               | H.QUI+            |
+| raise                                       |                                               | RAI+              |
+| reason                                      |                                               | RSN+              |
+| recooling                                   |                                               | C.RE+             |
+| reduce                                      |                                               | REDU+             |
+| reduction value                             |                                               | RV+               |
+| registration                                |                                               | REG+              |
+| relative                                    |                                               | REL+              |
+| release                                     |                                               | RELE+             |
+| release                                     | main switching command                        | RELE+MN           |
+| remote access                               |                                               | REM.ACCS+         |
+| remote acknowledgement                      |                                               | REM.ACK+          |
+| remote mode                                 |                                               | REM.MOD+          |
+| remote request                              |                                               | REM.REQ+          |
+| request                                     |                                               | REQ+              |
+| request cooling                             |                                               | REQ.C+            |
+| request exhaust air                         |                                               | REQ.EHA+          |
+| request heating                             |                                               | REQ.H+            |
+| request humidification                      |                                               | REQ.HUM+          |
+| request maintenance                         |                                               | REQ.MNT+          |
+| request room                                |                                               | REQ.R+            |
 | request room cooling                        |                                               | REQ.R.C+          |
 | request room heating                        |                                               | REQ.R.H+          |
-| characteristic curve                        |                                               | CCU+              |
-| common                                      |                                               | CMN+              |
-| encrypted                                   |                                               | ENCR+             |
-| default                                     |                                               | DFLT+             |
-| exponent                                    |                                               | EXP+              |
-| out of service                              |                                               | OOS+              |
-| thermoelectric overload                     |                                               | THEL.OVL+         |
-| prevention                                  |                                               | PREV+             |
-| profile                                     |                                               | PROF+             |
-| priority                                    |                                               | PRIO+             |
-| switch-on point                             |                                               | SWI.ON.CP+        |
-| corner point                                |                                               | CP+               |
-| parallel shift                              |                                               | PSHI+             |
-| steepness                                   |                                               | STPN+             |
-| switch-off point                            |                                               | SWI.OFF.CP+       |
-| room influence                              |                                               | R.INFL+           |
-| registration                                |                                               | REG+              |
-| quick cooling                               |                                               | C.QUI+            |
-| setting                                     |                                               | SETT+             |
-| reason                                      |                                               | RSN+              |
-| robust operation                            |                                               | OPR.RB+           |
-| summer/winter compensation                  |                                               | SU.WI.CMPS+       |
-| enthalpy effective                          |                                               | EFF.ENTA+         |
-| threshold                                   |                                               | THLD+             |
-| open                                        |                                               | OP+               |
-| closed/close                                |                                               | CL+               |
-| ventilation                                 |                                               | VENT+             |
-| heating                                     |                                               | H+                |
-| chill                                       |                                               | CH+               |
-| 24h operation                               |                                               | OPR.24H+          |
-| deviation                                   |                                               | DEV+              |
-| start-up and operation delayer              |                                               | STUP.DEL+         |
-| public holiday                              |                                               | HOLID2+           |
-| main                                        |                                               | MN+               |
-| limit reached                               |                                               | LIM RCD+          |
-| lamp                                        |                                               | LMP+              |
-| after power failure                         |                                               | AF.V.FAI+         |
-| switching point                             |                                               | SWI.CP+           |
-| interface                                   |                                               | IFC+              |
-| protection mode                             |                                               | PT.MOD+           |
-| setpoint rise                               |                                               | SP.RAI+           |
-| standby                                     |                                               | STB+              |
-| secondly                                    |                                               | s+                |
-| minutely                                    |                                               | min+              |
-| quarter-hourly                              |                                               | qmin+             |
-| hourly                                      |                                               | h+                |
-| daily                                       |                                               | d+                |
-| synchronization                             |                                               | SYNC+             |
-| event operation                             |                                               | EVNT+             |
-| contamination                               |                                               | CTMN+             |
-| request maintenance                         |                                               | REQ.MNT+          |
-| design setpoint                             |                                               | SP.DSG+           |
-| request humidification                      |                                               | REQ.HUM+          |
 | request room humidification                 |                                               | REQ.R.HUM+        |
-| operating mode                              |                                               | OPR.MOD+          |
-| maximum limit night                         |                                               | LIM.MAX.NIG+      |
-| minimum limit night                         |                                               | LIM.MIN.NIG+      |
-| cooling setpoint, deviation                 |                                               | SP.C.DEV+         |
-| heating setpoint, deviation                 |                                               | SP.H.DEV+         |
-| load                                        |                                               | LOA+              |
-| default setpoint                            |                                               | SP.DFLT+          |
-| calculated setpoint, cooling, minimum       |                                               | SP.CALC.C.MIN+    |
-| calculated setpoint, heating, minimum       |                                               | SP.CALC.H.MIN+    |
-| calculated setpoint, cooling, maximum       |                                               | SP.CALC.C.MAX+    |
-| calculated setpoint, heating, maximum       |                                               | SP.CALC.H.MAX+    |
-| calculated setpoint, minimum                |                                               | SP.CALC.MIN+      |
-| calculated setpoint, maximum                |                                               | SP.CALC.MAX+      |
+| request ventilation                         |                                               | REQ.FAN+          |
+| reset                                       |                                               | RST+              |
+| robust operation                            |                                               | OPR.RB+           |
+| room influence                              |                                               | R.INFL+           |
+| secondly                                    |                                               | s+                |
+| setpoint                                    |                                               | SP+               |
+| setpoint adjustment                         |                                               | SP.ADJ+           |
+| setpoint adjustment, comfort                |                                               | SP.COMF+          |
+| setpoint adjustment, comfort/economy        |                                               | SP.COEC+          |
+| setpoint adjustment, economy                |                                               | SP.ECO+           |
+| setpoint adjustment, pre-comfort            |                                               | SP.PCOMF+         |
+| setpoint rise                               |                                               | SP.RAI+           |
+| setpoint, deviation                         |                                               | SP.DEV+           |
+| setpoint, deviation test                    |                                               | SP.DEV2+          |
+| setpoint, external                          |                                               | SP.EXT+           |
+| setpoint, internal                          |                                               | SP.INTE+          |
+| setpoint, maximum                           |                                               | SP.MAX+           |
+| setpoint, mechanical                        |                                               | SP.MEC+           |
+| setpoint, minimum                           |                                               | SP.MIN+           |
+| setpoint, night cooling                     |                                               | SP.C.NIG+         |
+| setpoint, out of range                      |                                               | SP.OOR+           |
+| setpoint, relative                          |                                               | SP.REL+           |
+| setpoint, test                              |                                               | SP.TST+           |
+| setting                                     |                                               | SETT+             |
+| smoke extraction                            |                                               | SM.ETA+           |
+| smoke extraction                            | cold smoke extraction                         | SM.ETA+SM.ETA.C   |
+| smoke extraction                            | mechanical                                    | SM.ETA+MEC        |
+| smoke extraction                            | natural                                       | SM.ETA+NAT        |
+| solar                                       |                                               | SOL+              |
+| standby                                     |                                               | STB+              |
+| standstill control                          |                                               | SST+              |
+| start                                       |                                               | STRT+             |
+| start-up and operation delayer              |                                               | STUP.DEL+         |
+| start-up control                            |                                               | STUP+             |
+| start/stop                                  |                                               | STRT.STOP+        |
+| steepness                                   |                                               | STPN+             |
+| stepped                                     |                                               | STEP+             |
+| stop                                        |                                               | STOP+             |
+| summed/cumulated                            |                                               | SUM+              |
+| summer                                      |                                               | SU+               |
+| summer/winter compensation                  |                                               | SU.WI.CMPS+       |
+| summer/winter switchover                    |                                               | SU.WI+            |
+| superior                                    |                                               | SUPR+             |
+| support                                     |                                               | SPPT+             |
+| suppression                                 |                                               | SPPN+             |
+| switch-off point                            |                                               | SWI.OFF.CP+       |
+| switch-off point maximum                    |                                               | OFF.MAX+          |
+| switch-off point minimum                    |                                               | OFF.MIN+          |
+| switch-on operations                        |                                               | OPR.ON+           |
+| switch-on point                             |                                               | SWI.ON.CP+        |
 | switch-on point maximum                     |                                               | SWI.ON.MAX+       |
 | switch-on point minimum                     |                                               | SWI.ON.MIN+       |
-| switch-off point maximum                    |                                               | SWI.OFF.MAX+      |
-| switch-off point minimum                    |                                               | SWI.OFF.MIN+      |
-| upshift switch-on point                     |                                               | SHI.UP.ON+        |
-| downshift switch-on point                   |                                               | SHI.DOW.ON+       |
-| upshift switch-off point                    |                                               | SHI.UP.OFF+       |
-| downshift switch-off point                  |                                               | SHI.DOW.OFF+      |
-| allocation                                  |                                               | ALL+              |
+| switching point                             |                                               | SWI.CP+           |
+| synchronization                             |                                               | SYNC+             |
+| test                                        |                                               | TST+              |
+| thermoelectric overload                     |                                               | THEL.OVL+         |
+| three-point control                         |                                               | 3PC+              |
+| threshold                                   |                                               | THLD+             |
 | time program                                |                                               | PRG.TIM+          |
-| smoke extraction                            |                                               | SM.ETA+           |
-| release                                     |                                               | RELE+             |
-| alarm                                       |                                               | ALA+              |
-| display                                     |                                               | DIS+              |
-| demand                                      |                                               | DEM+              |
-| malfunction                                 |                                               | MALF+             |## function type
+| time program                                | anti-lock                                     | PRG.TIM+ANTL      |
+| time program                                | follow-up time                                | PRG.TIM+TIM.FU    |
+| time program                                | night reduction                               | PRG.TIM+NIG.REDU  |
+| time program                                | presence release                              | PRG.TIM+PRES.RELE |
+| timeout                                     |                                               | TIM.OUT+          |
+| today                                       |                                               | TOD+              |
+| transition                                  |                                               | TRNS+             |
+| two-point control                           |                                               | 2PC+              |
+| upper controller limit                      |                                               | LIM.UP+           |
+| upper switching value                       |                                               | SV.UP+            |
+| upshift                                     |                                               | SHI.UP+           |
+| upshift switch-off point                    |                                               | SHI.UP.OFF+       |
+| upshift switch-on point                     |                                               | SHI.UP.ON+        |
+| user                                        |                                               | USE+              |
+| user release                                |                                               | RELE.USE+         |
+| user specification                          |                                               | USE.SPEC+         |
+| ventilation                                 |                                               | VNT+              |
+| weighting                                   |                                               | WEIG+             |
+| winter                                      |                                               | WI+               |## function type
 
 | function type Assignment     | function type Specification   | BUDO   |
 |------------------------------|-------------------------------|--------|
 | analog input                 |                               | AI+    |
 | analog output                |                               | AO+    |
-| digital input                |                               | DI+    |
-| digital output               |                               | DO+    |
-| virtual analog input         |                               | VAI+   |
-| virtual analog output        |                               | VAO+   |
-| virtual digital input        |                               | VDI+   |
-| virtual digital output       |                               | VDO+   |
-| simulated analog input       |                               | SAI+   |
-| simulated analog output      |                               | SAO+   |
-| simulated digital input      |                               | SDI+   |
-| simulated digital output     |                               | SDO+   |
+| analog value                 |                               | AV+    |
 | binary input                 |                               | BI+    |
 | binary output                |                               | BO+    |
 | binary value                 |                               | BV+    |
-| analog value                 |                               | AV+    |
+| digital input                |                               | DI+    |
+| digital output               |                               | DO+    |
+| input                        |                               | IN+    |
+| input/output                 |                               | IO+    |
 | multi-state input            |                               | MSI+   |
 | multi-state output           |                               | MSO+   |
 | multi-state value            |                               | MSV+   |
+| output                       |                               | OUT+   |
+| simulated analog input       |                               | SAI+   |
+| simulated analog output      |                               | SAO+   |
 | simulated binary input       |                               | SBI+   |
 | simulated binary output      |                               | SBO+   |
+| simulated digital input      |                               | SDI+   |
+| simulated digital output     |                               | SDO+   |
 | simulated multi-state input  |                               | SMSI+  |
 | simulated multi-state output |                               | SMSO+  |
 | simulated multi-state value  |                               | SMSV+  |
-| input/output                 |                               | IO+    |
-| input                        |                               | IN+    |
-| output                       |                               | OUT+   |
+| virtual analog input         |                               | VAI+   |
+| virtual analog output        |                               | VAO+   |
+| virtual binary input         |                               | VBI+   |
+| virtual binary output        |                               | VBO+   |
+| virtual binary value         |                               | VBV+   |
+| virtual digital input        |                               | VDI+   |
+| virtual digital output       |                               | VDO+   |

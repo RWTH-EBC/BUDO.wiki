@@ -2,67 +2,67 @@
 | Category Name                 | Parent Category Name          |
 |-------------------------------|-------------------------------|
 |                               |                               |
-| system                        |                               |
-| subsystem                     | system                        |
+| accounting entity             |                               |
+| automation focus              |                               |
+| auxiliary category            |                               |
+| axis                          |                               |
+| building                      |                               |
+| city                          |                               |
+| company                       |                               |
+| control cabinet               |                               |
+| control device                |                               |
+| control group                 |                               |
+| counter number                |                               |
+| country                       |                               |
+| data source                   |                               |
+| document type                 | plan type                     |
+| factory                       |                               |
+| feeding system                | system                        |
+| floor                         |                               |
+| floor control cabinet         | floor                         |
+| floor device                  | floor                         |
+| function type                 |                               |
+| location                      |                               |
+| maintenance group             |                               |
+| manufacturer                  |                               |
 | medium                        |                               |
 | medium 2nd specification      |                               |
 | medium 3rd specification      | medium 2nd specification      |
+| medium, controlled            | medium                        |
+| network number                |                               |
+| network protocol              |                               |
+| plan type                     |                               |
+| production line               |                               |
+| property                      |                               |
+| quarter                       |                               |
+| room                          |                               |
+| room automation focus         |                               |
+| room control cabinet          | room                          |
+| room control device           | control device                |
+| room device                   | room                          |
+| section                       |                               |
+| section control cabinet       | section                       |
+| section device                | section                       |
+| server name                   |                               |
 | signal type                   |                               |
 | signal type 2nd specification |                               |
-| function type                 |                               |
-| building                      |                               |
-| location                      |                               |
-| maintenance group             |                               |
-| room device                   | room                          |
-| floor device                  | floor                         |
-| section device                | section                       |
-| zone                          |                               |
-| production line               |                               |
-| automation focus              |                               |
-| accounting entity             |                               |
-| country                       |                               |
-| network protocol              |                               |
-| network number                |                               |
-| room control cabinet          | room                          |
-| floor control cabinet         | floor                         |
-| section control cabinet       | section                       |
-| document type                 | plan type                     |
-| company                       |                               |
-| manufacturer                  |                               |
-| server name                   |                               |
-| control group                 |                               |
+| signal type 3rd specification | signal type 2nd specification |
 | size                          |                               |
-| counter number                |                               |
-| axis                          |                               |
+| space                         |                               |
 | street                        |                               |
 | street number                 |                               |
-| unit                          |                               |
-| supplied room                 | room                          |
-| supplied floor                | floor                         |
-| supplied zone                 | zone                          |
-| supplied section              | section                       |
-| supplied building             | building                      |
-| data source                   |                               |
 | subsubsystem                  | system                        |
-| room                          |                               |
-| city                          |                               |
-| floor                         |                               |
-| space                         |                               |
-| wing                          |                               |
-| section                       |                               |
-| control cabinet               |                               |
-| version                       |                               |
-| zone room                     | zone                          |
-| auxiliary category            |                               |
-| type of cost                  |                               |
-| control device                |                               |
+| subsystem                     | system                        |
+| supplied building             | building                      |
+| supplied floor                | floor                         |
+| supplied room                 | room                          |
+| supplied section              | section                       |
 | supplied system               | system                        |
-| feeding system                | system                        |
-| signal type 3rd specification | signal type 2nd specification |
-| property                      |                               |
-| factory                       |                               |
-| room automation focus         |                               |
-| medium, controlled            | medium                        |
-| room control device           | control device                |
-| plan type                     |                               |
-| quarter                       |                               |
+| supplied zone                 | zone                          |
+| system                        |                               |
+| type of cost                  |                               |
+| unit                          |                               |
+| version                       |                               |
+| wing                          |                               |
+| zone                          |                               |
+| zone room                     | zone                          |

@@ -3,67 +3,67 @@
 | Kategorie Name                  | Übergeordnete Kategorie Name   |
 |---------------------------------|--------------------------------|
 |                                 |                                |
-| System                          |                                |
-| Subsystem                       | System                         |
+| Achse                           |                                |
+| Automationsschwerpunkt          |                                |
+| Datenquelle                     |                                |
+| Dokumentenart                   | Planart                        |
+| Einheit                         |                                |
+| Fabrik                          |                                |
+| Fabrikat/Hersteller             |                                |
+| Fertigungsinsel/Fertigungslinie |                                |
+| Funktionsart                    |                                |
+| Gebäude                         |                                |
+| Gebäudeflügel                   |                                |
+| Gebäudeteil                     |                                |
+| Gebäudeteil Gerät               | Gebäudeteil                    |
+| Gebäudeteil Schaltschrank       | Gebäudeteil                    |
+| Geschoss                        |                                |
+| Geschoss Gerät                  | Geschoss                       |
+| Geschoss Schaltschrank          | Geschoss                       |
+| Gewerk                          |                                |
+| Größe                           |                                |
+| Hausnummer                      |                                |
+| Hilfskategorie                  |                                |
+| Kostengruppe                    |                                |
+| Land                            |                                |
+| Liegenschaft                    |                                |
 | Medium                          |                                |
 | Medium 2. Spezifizierung        |                                |
 | Medium 3. Spezifizierung        | Medium 2. Spezifizierung       |
-| Signaltyp                       |                                |
-| Signaltyp 2. Spezifizierung     |                                |
-| Funktionsart                    |                                |
-| Gebäude                         |                                |
-| Standort                        |                                |
-| Gewerk                          |                                |
-| Raum Gerät                      | Raum                           |
-| Geschoss Gerät                  | Geschoss                       |
-| Gebäudeteil Gerät               | Gebäudeteil                    |
-| Zone                            |                                |
-| Fertigungsinsel/Fertigungslinie |                                |
-| Automationsschwerpunkt          |                                |
-| Wirtschaftseinheit              |                                |
-| Land                            |                                |
-| Typ der Netzwerkanbindung       |                                |
-| Netzwerknummer                  |                                |
-| Raum Schaltschrank              | Raum                           |
-| Geschoss Schaltschrank          | Geschoss                       |
-| Gebäudeteil Schaltschrank       | Gebäudeteil                    |
-| Dokumentenart                   | Planart                        |
-| Unternehmen                     |                                |
-| Fabrikat/Hersteller             |                                |
-| Servername                      |                                |
-| Steuerungsgruppe                |                                |
-| Größe                           |                                |
-| Zählernummer                    |                                |
-| Achse                           |                                |
-| Straße                          |                                |
-| Hausnummer                      |                                |
-| Einheit                         |                                |
-| Versorgter Raum                 | Raum                           |
-| Versorgtes Geschoss             | Geschoss                       |
-| Versorgte Zone                  | Zone                           |
-| Versorgter Gebäudeteil          | Gebäudeteil                    |
-| Versorgtes Gebäude              | Gebäude                        |
-| Datenquelle                     |                                |
-| Subsubsystem                    | System                         |
-| Raum                            |                                |
-| Stadt                           |                                |
-| Geschoss                        |                                |
-| Zwischenraum                    |                                |
-| Gebäudeflügel                   |                                |
-| Gebäudeteil                     |                                |
-| Schaltschrank                   |                                |
-| Version                         |                                |
-| Zone Raum                       | Zone                           |
-| Hilfskategorie                  |                                |
-| Kostengruppe                    |                                |
-| Steuerungsgerät                 |                                |
-| Versorgtes System               | System                         |
-| Versorgendes System             | System                         |
-| Signaltyp 3. Spezifizierung     | Signaltyp 2. Spezifizierung    |
-| Liegenschaft                    |                                |
-| Fabrik                          |                                |
-| Raumautomationsschwerpunkt      |                                |
 | Medium, geregelt                | Medium                         |
-| Raumsteuerungsgerät             | Steuerungsgerät                |
+| Netzwerknummer                  |                                |
 | Planart                         |                                |
 | Quartier                        |                                |
+| Raum                            |                                |
+| Raum Gerät                      | Raum                           |
+| Raum Schaltschrank              | Raum                           |
+| Raumautomationsschwerpunkt      |                                |
+| Raumsteuerungsgerät             | Steuerungsgerät                |
+| Schaltschrank                   |                                |
+| Servername                      |                                |
+| Signaltyp                       |                                |
+| Signaltyp 2. Spezifizierung     |                                |
+| Signaltyp 3. Spezifizierung     | Signaltyp 2. Spezifizierung    |
+| Stadt                           |                                |
+| Standort                        |                                |
+| Steuerungsgerät                 |                                |
+| Steuerungsgruppe                |                                |
+| Straße                          |                                |
+| Subsubsystem                    | System                         |
+| Subsystem                       | System                         |
+| System                          |                                |
+| Typ der Netzwerkanbindung       |                                |
+| Unternehmen                     |                                |
+| Version                         |                                |
+| Versorgendes System             | System                         |
+| Versorgte Zone                  | Zone                           |
+| Versorgter Gebäudeteil          | Gebäudeteil                    |
+| Versorgter Raum                 | Raum                           |
+| Versorgtes Gebäude              | Gebäude                        |
+| Versorgtes Geschoss             | Geschoss                       |
+| Versorgtes System               | System                         |
+| Wirtschaftseinheit              |                                |
+| Zone                            |                                |
+| Zone Raum                       | Zone                           |
+| Zwischenraum                    |                                |
+| Zählernummer                    |                                |
