@@ -1,5 +1,7 @@
 # Vocabulary of BUDO
 
+
+
 ## system
 
 | system Assignment                                       | system Specification                                         | BUDO            |
@@ -242,7 +244,7 @@
 | fan                                                     | smoke extraction                                             | FAN+SM.ETA      |
 | fan                                                     | standby fan                                                  | FAN+STB         |
 | fan                                                     | vent                                                         | FAN+VE          |
-| façade heating                                          |                                                              | FAC.H+          |
+| faÃ§ade heating                                          |                                                              | FAC.H+          |
 | feeder line                                             |                                                              | FEL+            |
 | free cooling                                            |                                                              | C.FREE+         |
 | freezer                                                 |                                                              | FRE+            |
@@ -642,7 +644,9 @@
 | weather station                                         | World Meteorological Organization                            | WST+WMO         |
 | weather station                                         | national ID                                                  | WST+NID         |
 | window                                                  |                                                              | WIN+            |
-| window                                                  | vent                                                         | WIN+VE          |## medium
+| window                                                  | vent                                                         | WIN+VE          |
+
+## medium
 
 | medium Assignment          | medium Specification                         | BUDO          |
 |----------------------------|----------------------------------------------|---------------|
@@ -899,7 +903,9 @@
 | water                      | secondary                                    | WS+SEC        |
 | water                      | sewage                                       | WS+SEW        |
 | water                      | surface water                                | WS+SURF       |
-| water                      | water drainage                               | WS+DRAI       |## medium 2nd specification
+| water                      | water drainage                               | WS+DRAI       |
+
+## medium 2nd specification
 
 | medium 2nd specification Assignment   | medium 2nd specification Specification   | BUDO        |
 |---------------------------------------|------------------------------------------|-------------|
@@ -970,7 +976,9 @@
 | sorption                              |                                          | SPT+        |
 | top                                   |                                          | TOP+        |
 | transferred                           |                                          | TRA+        |
-| water drainage                        |                                          | DRAI+       |## signal type
+| water drainage                        |                                          | DRAI+       |
+
+## signal type
 
 | signal type Assignment   | signal type Specification                         | BUDO               |
 |--------------------------|---------------------------------------------------|--------------------|
@@ -1780,7 +1788,9 @@
 | time program             | presence release                                  | PRG.TIM+PRES.RELE  |
 | unlocking device         |                                                   | UD+                |
 | warning                  |                                                   | WARN+              |
-| warning                  | collective warning                                | WARN+COL           |## signal type 2nd specification
+| warning                  | collective warning                                | WARN+COL           |
+
+## signal type 2nd specification
 
 | signal type 2nd specification Assignment    | signal type 2nd specification Specification   | BUDO              |
 |---------------------------------------------|-----------------------------------------------|-------------------|
@@ -2270,7 +2280,9 @@
 | user specification                          |                                               | USE.SPEC+         |
 | ventilation                                 |                                               | VNT+              |
 | weighting                                   |                                               | WEIG+             |
-| winter                                      |                                               | WI+               |## function type
+| winter                                      |                                               | WI+               |
+
+## function type
 
 | function type Assignment     | function type Specification   | BUDO   |
 |------------------------------|-------------------------------|--------|

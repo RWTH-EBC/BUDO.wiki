@@ -145,10 +145,10 @@
 | building                      | building for trade and services                                 | pharmacy                                                                    | TRA.SERV+PHARM      |
 | building                      | building for trade and services                                 | store                                                                       | TRA.SERV+STORE      |
 | building                      | building for trade and services                                 | supermarket                                                                 | TRA.SERV+SUPM       |
-| building                      | building for trade and services                                 | trade food over 300 m²                                                      | TRA.SERV+TRA.FOOD2  |
-| building                      | building for trade and services                                 | trade food up to 300 m²                                                     | TRA.SERV+TRA.FOOD1  |
-| building                      | building for trade and services                                 | trade non-food over 300 m²                                                  | TRA.SERV+TRA.NONF2  |
-| building                      | building for trade and services                                 | trade non-food up to 300 m²                                                 | TRA.SERV+TRA.NONF1  |
+| building                      | building for trade and services                                 | trade food over 300 mÂ²                                                      | TRA.SERV+TRA.FOOD2  |
+| building                      | building for trade and services                                 | trade food up to 300 mÂ²                                                     | TRA.SERV+TRA.FOOD1  |
+| building                      | building for trade and services                                 | trade non-food over 300 mÂ²                                                  | TRA.SERV+TRA.NONF2  |
+| building                      | building for trade and services                                 | trade non-food up to 300 mÂ²                                                 | TRA.SERV+TRA.NONF1  |
 | building                      | building for trade and services with a residential area         |                                                                             | TRA.SERV+           |
 | building                      | building on underground lines                                   |                                                                             | LINE.UDG+           |
 | building                      | building supply equipment                                       |                                                                             | SUP.EQ+             |
@@ -279,8 +279,8 @@
 | building                      | traffic building                                                | parking building                                                            | TRAF+PKG            |
 | building                      | traffic building                                                | parking level                                                               | TRAF+PKG.LVL        |
 | building                      | traffic building                                                | railway premises                                                            | TRAF+RAIL.PREM      |
-| building                      | traffic building                                                | railway station over 5000 m²                                                | TRAF+RAILS.5001     |
-| building                      | traffic building                                                | railway station up to 5000 m²                                               | TRAF+RAILS.5000     |
+| building                      | traffic building                                                | railway station over 5000 mÂ²                                                | TRAF+RAILS.5001     |
+| building                      | traffic building                                                | railway station up to 5000 mÂ²                                               | TRAF+RAILS.5000     |
 | building                      | traffic building                                                | reception building shipping                                                 | TRAF+RECEP.SHIP     |
 | building                      | traffic building                                                | road maintenance depot                                                      | TRAF+ROAD           |
 | building                      | traffic building                                                | service building for the cable car                                          | TRAF+SERV.CABC      |
@@ -627,7 +627,7 @@
 | country                       | Costa Rica                                                      |                                                                             | CRI+                |
 | country                       | Croatia                                                         |                                                                             | HRV+                |
 | country                       | Cuba                                                            |                                                                             | CUB+                |
-| country                       | Curaçao                                                         |                                                                             | CUW+                |
+| country                       | CuraÃ§ao                                                         |                                                                             | CUW+                |
 | country                       | Cyprus                                                          |                                                                             | CYP+                |
 | country                       | Czech Republic                                                  |                                                                             | CZE+                |
 | country                       | Denmark                                                         |                                                                             | DNK+                |
@@ -757,14 +757,14 @@
 | country                       | Romania                                                         |                                                                             | ROU+                |
 | country                       | Russia Federation                                               |                                                                             | RUS+                |
 | country                       | Rwanda                                                          |                                                                             | RWA+                |
-| country                       | Réunion                                                         |                                                                             | REU+                |
+| country                       | RÃ©union                                                         |                                                                             | REU+                |
 | country                       | Saint Helena, Ascension and Tristan da Cunha                    |                                                                             | SHN+                |
 | country                       | Saint Kitts and Nevis                                           |                                                                             | KNA+                |
 | country                       | Saint Lucia                                                     |                                                                             | LCA+                |
 | country                       | Saint Martin (French part)                                      |                                                                             | MAF+                |
 | country                       | Saint Pierre and Miquelon                                       |                                                                             | SPM+                |
 | country                       | Saint Vincent and the Grenadines                                |                                                                             | VCT+                |
-| country                       | Saint-Barthélemy                                                |                                                                             | BLM+                |
+| country                       | Saint-BarthÃ©lemy                                                |                                                                             | BLM+                |
 | country                       | Samoa                                                           |                                                                             | WSM+                |
 | country                       | San Marino                                                      |                                                                             | SMR+                |
 | country                       | Sao Tome and Principe                                           |                                                                             | STP+                |
@@ -821,7 +821,7 @@
 | country                       | Yemen                                                           |                                                                             | YEM+                |
 | country                       | Zambia                                                          |                                                                             | ZMB+                |
 | country                       | Zimbabwe                                                        |                                                                             | ZWE+                |
-| country                       | Åland Islands                                                   |                                                                             | AX+                 |
+| country                       | Ã…land Islands                                                   |                                                                             | AX+                 |
 | data source                   | building automation system                                      |                                                                             | BAS+                |
 | data source                   | building management system                                      |                                                                             | BMS+                |
 | data source                   | central control system                                          |                                                                             | CCS+                |
@@ -1674,7 +1674,7 @@
 | room                          | living and staying                                              | canteen                                                                     | LIV.STAY+CANTE      |
 | room                          | living and staying                                              | clubroom                                                                    | LIV.STAY+CLUB       |
 | room                          | living and staying                                              | common room                                                                 | LIV.STAY+COMN       |
-| room                          | living and staying                                              | dance café                                                                  | LIV.STAY+DANC       |
+| room                          | living and staying                                              | dance cafÃ©                                                                  | LIV.STAY+DANC       |
 | room                          | living and staying                                              | day room                                                                    | LIV.STAY+DAYR       |
 | room                          | living and staying                                              | detention area                                                              | LIV.STAY+DETE       |
 | room                          | living and staying                                              | dining room                                                                 | LIV.STAY+DINI       |
@@ -3433,7 +3433,7 @@
 | system                        | fan                                                             | smoke extraction                                                            | FAN+SM.ETA          |
 | system                        | fan                                                             | standby fan                                                                 | FAN+STB             |
 | system                        | fan                                                             | vent                                                                        | FAN+VE              |
-| system                        | façade heating                                                  |                                                                             | FAC.H+              |
+| system                        | faÃ§ade heating                                                  |                                                                             | FAC.H+              |
 | system                        | feeder line                                                     |                                                                             | FEL+                |
 | system                        | free cooling                                                    |                                                                             | C.FREE+             |
 | system                        | freezer                                                         |                                                                             | FRE+                |

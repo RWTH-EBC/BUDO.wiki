@@ -1,6 +1,6 @@
 # Kategorien von BUDO
 
-| Kategorie Name                  | ‹bergeordnete Kategorie Name   |
+| Kategorie Name                  | √úbergeordnete Kategorie Name   |
 |---------------------------------|--------------------------------|
 |                                 |                                |
 | Achse                           |                                |
@@ -12,16 +12,16 @@
 | Fabrikat/Hersteller             |                                |
 | Fertigungsinsel/Fertigungslinie |                                |
 | Funktionsart                    |                                |
-| Geb‰ude                         |                                |
-| Geb‰udefl¸gel                   |                                |
-| Geb‰udeteil                     |                                |
-| Geb‰udeteil Ger‰t               | Geb‰udeteil                    |
-| Geb‰udeteil Schaltschrank       | Geb‰udeteil                    |
+| Geb√§ude                         |                                |
+| Geb√§udefl√ºgel                   |                                |
+| Geb√§udeteil                     |                                |
+| Geb√§udeteil Ger√§t               | Geb√§udeteil                    |
+| Geb√§udeteil Schaltschrank       | Geb√§udeteil                    |
 | Geschoss                        |                                |
-| Geschoss Ger‰t                  | Geschoss                       |
+| Geschoss Ger√§t                  | Geschoss                       |
 | Geschoss Schaltschrank          | Geschoss                       |
 | Gewerk                          |                                |
-| Grˆﬂe                           |                                |
+| Gr√∂√üe                           |                                |
 | Hausnummer                      |                                |
 | Hilfskategorie                  |                                |
 | Kostengruppe                    |                                |
@@ -35,10 +35,10 @@
 | Planart                         |                                |
 | Quartier                        |                                |
 | Raum                            |                                |
-| Raum Ger‰t                      | Raum                           |
+| Raum Ger√§t                      | Raum                           |
 | Raum Schaltschrank              | Raum                           |
 | Raumautomationsschwerpunkt      |                                |
-| Raumsteuerungsger‰t             | Steuerungsger‰t                |
+| Raumsteuerungsger√§t             | Steuerungsger√§t                |
 | Schaltschrank                   |                                |
 | Servername                      |                                |
 | Signaltyp                       |                                |
@@ -46,9 +46,9 @@
 | Signaltyp 3. Spezifizierung     | Signaltyp 2. Spezifizierung    |
 | Stadt                           |                                |
 | Standort                        |                                |
-| Steuerungsger‰t                 |                                |
+| Steuerungsger√§t                 |                                |
 | Steuerungsgruppe                |                                |
-| Straﬂe                          |                                |
+| Stra√üe                          |                                |
 | Subsubsystem                    | System                         |
 | Subsystem                       | System                         |
 | System                          |                                |
@@ -57,13 +57,13 @@
 | Version                         |                                |
 | Versorgendes System             | System                         |
 | Versorgte Zone                  | Zone                           |
-| Versorgter Geb‰udeteil          | Geb‰udeteil                    |
+| Versorgter Geb√§udeteil          | Geb√§udeteil                    |
 | Versorgter Raum                 | Raum                           |
-| Versorgtes Geb‰ude              | Geb‰ude                        |
+| Versorgtes Geb√§ude              | Geb√§ude                        |
 | Versorgtes Geschoss             | Geschoss                       |
 | Versorgtes System               | System                         |
 | Wirtschaftseinheit              |                                |
 | Zone                            |                                |
 | Zone Raum                       | Zone                           |
 | Zwischenraum                    |                                |
-| Z‰hlernummer                    |                                |
+| Z√§hlernummer                    |                                |
