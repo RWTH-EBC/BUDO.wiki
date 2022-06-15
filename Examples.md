@@ -1,15 +1,79 @@
 # Examples (with images)
 
-## E.ON ERC
+## Sorted by explanation of BUDO Schema
 
-### Example of room
+### Free categories
 
-[Room automation](Room-example)
+[Building topology](examples/Building-topology)
 
-### Example of heat exchanger H03
+### System/subsystem/subsubsystem
 
-[Heat exchanger H03](EONERC-Heat-Exchanger-H03)
+[District monitoring](examples/District-monitoring)
 
-### Example of heat pump K12
+[Combined heat and power](examples/Combined-heat-and-power)
 
-[Heat pump K12](EONERC-Heat-Pump-K12)
+### Medium/Position
+
+[Air types](examples/Air-types)
+
+[Air handling unit](examples/Air-handling-unit)
+
+[Combined heat and power](examples/Combined-heat-and-power)
+
+[Heat exchanger](examples/Heat-exchanger)
+
+### Signal type
+
+[Energy monitoring](examples/Energy-monitoring)
+
+[Weather station](examples/Weather-station)
+
+[Room automation](examples/Room-example)
+
+### Function type
+
+[Geothermal field](examples/Geothermal-field)
+
+## Sorted by type of use
+
+### Building topology
+
+[Building topology](examples/Building-topology)
+
+### Room
+
+[Room automation](examples/Room-example)
+
+### Monitoring
+
+[Energy monitoring](examples/Energy-monitoring)
+
+[District monitoring](examples/District-monitoring)
+
+### Weather
+
+[Weather station](examples/Weather-station)
+
+### Air handling unit
+
+[Air types](examples/Air-types)
+
+[Air handling unit](examples/Air-handling-unit)
+
+### Devices
+
+[Combined heat and power](examples/Combined-heat-and-power)
+
+[Heat exchanger](examples/Heat-exchanger)
+
+[Geothermal field](examples/Geothermal-field)
+
+<!---
+## Example of heat exchanger H03
+
+[Heat exchanger H03](examples/EONERC-Heat-Exchanger-H03)
+
+## Example of heat pump K12
+
+[Heat pump K12](examples/EONERC-Heat-Pump-K12)
+-->
