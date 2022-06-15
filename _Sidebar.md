@@ -14,5 +14,4 @@
   * [Examples of VDI 3814](https://github.com/RWTH-EBC/BUDO/wiki/Beispiele-VDI-3814)
 * [Papers using BUDO](https://github.com/RWTH-EBC/BUDO/wiki/Papers)
 * [Considered standards/recommendations](https://github.com/RWTH-EBC/BUDO/wiki/Considered-standards)
-* [Contribute to BUDO](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
-* [Workflow with GIT](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
+* [Contribute to BUDO](https://github.com/RWTH-EBC/BUDO/wiki/GIT-workflow)
