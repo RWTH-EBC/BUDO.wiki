@@ -4,76 +4,76 @@
 
 ### Free categories
 
-[Building topology](examples-articles/Building-topology)
+[Building topology](Example-Building-topology)
 
 ### System/subsystem/subsubsystem
 
-[District monitoring](examples-articles/District-monitoring)
+[District monitoring](Example-District-monitoring)
 
-[Combined heat and power](examples-articles/Combined-heat-and-power)
+[Combined heat and power](Example-Combined-heat-and-power)
 
 ### Medium/Position
 
-[Air types](examples-articles/Air-types)
+[Air types](Example-Air-types)
 
-[Air handling unit](examples-articles/Air-handling-unit)
+[Air handling unit](Example-Air-handling-unit)
 
-[Combined heat and power](examples-articles/Combined-heat-and-power)
+[Combined heat and power](Example-Combined-heat-and-power)
 
-[Heat exchanger](examples-articles/Heat-exchanger)
+[Heat exchanger](Example-Heat-exchanger)
 
 ### Signal type
 
-[Energy monitoring](examples-articles/Energy-monitoring)
+[Energy monitoring](Example-Energy-monitoring)
 
-[Weather station](examples-articles/Weather-station)
+[Weather station](Example-Weather-station)
 
-[Room automation](examples-articles/Room-example)
+[Room automation](Example-Room-example)
 
 ### Function type
 
-[Geothermal field](examples-articles/Geothermal-field)
+[Geothermal field](Example-Geothermal-field)
 
 ## Sorted by type of use
 
 ### Building topology
 
-[Building topology](examples-articles/Building-topology)
+[Building topology](Example-Building-topology)
 
 ### Room
 
-[Room automation](examples-articles/Room-example)
+[Room automation](Example-Room-example)
 
 ### Monitoring
 
-[Energy monitoring](examples-articles/Energy-monitoring)
+[Energy monitoring](Example-Energy-monitoring)
 
-[District monitoring](examples-articles/District-monitoring)
+[District monitoring](Example-District-monitoring)
 
 ### Weather
 
-[Weather station](examples-articles/Weather-station)
+[Weather station](Example-Weather-station)
 
 ### Air handling unit
 
-[Air types](examples-articles/Air-types)
+[Air types](Example-Air-types)
 
-[Air handling unit](examples-articles/Air-handling-unit)
+[Air handling unit](Example-Air-handling-unit)
 
 ### Devices
 
-[Combined heat and power](examples-articles/Combined-heat-and-power)
+[Combined heat and power](Example-Combined-heat-and-power)
 
-[Heat exchanger](examples-articles/Heat-exchanger)
+[Heat exchanger](Example-Heat-exchanger)
 
-[Geothermal field](examples-articles/Geothermal-field)
+[Geothermal field](Example-Geothermal-field)
 
 <!---
 ## Example of heat exchanger H03
 
-[Heat exchanger H03](examples-articles/EONERC-Heat-Exchanger-H03)
+[Heat exchanger H03](Example-EONERC-Heat-Exchanger-H03)
 
 ## Example of heat pump K12
 
-[Heat pump K12](examples-articles/EONERC-Heat-Pump-K12)
+[Heat pump K12](Example-EONERC-Heat-Pump-K12)
 -->
