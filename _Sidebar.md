@@ -5,7 +5,7 @@
   <!---* [Installation BUDO Creator](https://github.com/RWTH-EBC/BUDO/wiki/Installation-BUDO-creator)-->
   * [Usage of BUDO Creator](https://github.com/RWTH-EBC/BUDO/wiki/Usage-BUDO-creator)
   * [Google spreadsheet version of BUDO Creator](https://github.com/RWTH-EBC/BUDO/wiki/Google-spreadsheet-tool)
-  * [Examples of BUDO with images](Examples)
+  * [Examples of BUDO with images](https://github.com/RWTH-EBC/BUDO/wiki/Examples-BUDO)
 * [Documentation](https://github.com/RWTH-EBC/BUDO/wiki/Documentation)
   * [Documentation of BUDO vocabulary in standard categories (English)](https://github.com/RWTH-EBC/BUDO/wiki/Documentation-BUDO-vocabulary)
   * [Documentation of BUDO vocabulary in free categories (English)](https://github.com/RWTH-EBC/BUDO/wiki/Documentation-free-categories)
