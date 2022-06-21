@@ -1,5 +1,9 @@
 # Examples (with images)
 
+## How to use BUDO
+
+[How to compose a BUDO key label](Example-BUDO-label)
+
 ## Sorted by explanation of BUDO Schema
 
 ### Free categories
