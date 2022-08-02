@@ -50,6 +50,8 @@
 
 ①_②_③_④_⑤\$⑥_⑦_⑧_⑨_⑩_⑪\$⑫_⑬_⑭_⑮_⑯
 
+BUDO key:
+
 B+HIG.SCHO-1_Z+EAST_FL+1_R+LIBR_R.CD-5\$__SEN+MUL-1_AIR+IDA+MID_MEA+T_AV-1\$U+.C
 
 ---

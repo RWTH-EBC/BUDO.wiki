@@ -1,4 +1,4 @@
-# Air handling unit
+# Weather station
 
 ![Image of weather station](./images/examples-weather_station.png "Image of weather station")
 

@@ -26,8 +26,8 @@
 | 6 (example 4) | signal type | status message | open | STAT+OP |
 | 6 (example 5) | signal type | alarm | closed/close | AL+CL |
 | 6 (example 6) | signal type | alarm | open | AL+OP |
-| 6 (example 7) | signal type | measured value | degree of opening | STAT+DEG.OP |
-| 6 (example 8) | signal type | controlled value | degree of opening | STAT+DEG.OP |
+| 6 (example 7) | signal type | measured value | degree of opening | MEA+DEG.OP |
+| 6 (example 8) | signal type | controlled value | degree of opening | CV+DEG.OP |
 | 7 | subsubsystem | sensor | relative humidity | SEN+HUM.REL |
 | 7 | signal type | measured value | relative humidity | MEA+HUM.REL |
 | 8 | subsubsystem | sensor | carbon dioxide (CO2) | SEN+CO2 |
