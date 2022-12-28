@@ -44,6 +44,9 @@
 | Signaltyp                       |                                |
 | Signaltyp 2. Spezifizierung     |                                |
 | Signaltyp 3. Spezifizierung     | Signaltyp 2. Spezifizierung    |
+| Signaltyp gemessen              | Signaltyp                      |
+| Signaltyp geregelt              | Signaltyp                      |
+| Signaltyp überwacht             | Signaltyp                      |
 | Stadt                           |                                |
 | Standort                        |                                |
 | Steuerungsgerät                 |                                |
@@ -55,12 +58,17 @@
 | Typ der Netzwerkanbindung       |                                |
 | Unternehmen                     |                                |
 | Version                         |                                |
+| Versorgendes Subsubsystem       | System                         |
+| Versorgendes Subsystem          | System                         |
 | Versorgendes System             | System                         |
 | Versorgte Zone                  | Zone                           |
 | Versorgter Gebäudeteil          | Gebäudeteil                    |
 | Versorgter Raum                 | Raum                           |
 | Versorgtes Gebäude              | Gebäude                        |
 | Versorgtes Geschoss             | Geschoss                       |
+| Versorgtes Medium               | Medium                         |
+| Versorgtes Subsubsystem         | System                         |
+| Versorgtes Subsystem            | System                         |
 | Versorgtes System               | System                         |
 | Wirtschaftseinheit              |                                |
 | Zone                            |                                |

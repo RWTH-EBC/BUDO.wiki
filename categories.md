@@ -17,6 +17,8 @@
 | data source                   |                               |
 | document type                 | plan type                     |
 | factory                       |                               |
+| feeding subsubsystem          | system                        |
+| feeding subsystem             | system                        |
 | feeding system                | system                        |
 | floor                         |                               |
 | floor control cabinet         | floor                         |
@@ -47,6 +49,9 @@
 | signal type                   |                               |
 | signal type 2nd specification |                               |
 | signal type 3rd specification | signal type 2nd specification |
+| signal type controlled        | signal type                   |
+| signal type measured          | signal type                   |
+| signal type monitored         | signal type                   |
 | size                          |                               |
 | space                         |                               |
 | street                        |                               |
@@ -55,8 +60,11 @@
 | subsystem                     | system                        |
 | supplied building             | building                      |
 | supplied floor                | floor                         |
+| supplied medium               | medium                        |
 | supplied room                 | room                          |
 | supplied section              | section                       |
+| supplied subsubsystem         | system                        |
+| supplied subsystem            | system                        |
 | supplied system               | system                        |
 | supplied zone                 | zone                          |
 | system                        |                               |
